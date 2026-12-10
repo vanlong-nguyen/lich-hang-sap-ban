@@ -54,12 +54,16 @@ def mkdate(y, m, d, today):
         y = int(y)
     else:
         y = today.year
-        if m < today.month - 2:  # tháng nhỏ hơn nhiều so với hiện tại => năm sau
-            y += 1
     try:
-        return date(y, m, d)
+        dt = date(y, m, d)
     except ValueError:
         return None
+    # không ghi năm: chọn năm sao cho ngày gần hôm nay nhất
+    for alt in (dt.replace(year=y + 1) if not (m == 2 and d == 29) else dt,
+                dt.replace(year=y - 1) if not (m == 2 and d == 29) else dt):
+        if abs((alt - today).days) < abs((dt - today).days):
+            dt = alt
+    return dt
 
 
 def events_from(lines, today):
@@ -83,7 +87,8 @@ def events_from(lines, today):
             m = ms[0]
             kind = "release"
         d = mkdate(m.group(1), m.group(2), m.group(3), today)
-        if not d or abs((d - today).days) > 400:
+        # bỏ ngày cũ (lịch sử phát hành trong bài) và ngày quá xa
+        if not d or (d - today).days < -7 or (d - today).days > 240:
             continue
         what = ctx[:90]
         k = (d.isoformat(), kind)
