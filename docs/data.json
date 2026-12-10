@@ -1,63 +1,190 @@
 {
- "updated": "2026-12-10 11:40",
+ "updated": "2026-12-10 13:35",
  "items": [
   {
-   "id": "yoshida-co-x-pokemon",
-   "name": "POTR x Pokémon 30th",
-   "short": "POTR Pokémon",
-   "price": "¥3,850 – ¥99,000",
-   "level": 3,
-   "note": "Key charm ¥3,850, Tee ¥9,350, daypack mini ¥42,900, backpack ¥99,000. Chỉ bán ở PORTER STORE, POTR STORE và web 吉田カバン.",
-   "resale": "Chưa có giá bán lại. Đoán: key charm và túi nhỏ dễ lên giá.",
-   "url": "https://uptodate.tokyo/yoshida-co-x-pokemon/",
-   "q": "POTR ポケモン",
+   "id": "nike-g-t-future",
+   "name": "Nike G.T. Future の新作が国内12月10日より発売［FZ5591-004 / FZ5591-601 / FZ5591-900 / FZ5591-002 / IR0149-001］",
+   "short": "Nike G.T. Future の",
+   "price": "¥28,600 – ¥29,700",
+   "level": 1,
+   "note": "atmosオンライン（Metallic Red Bronze） WEB抽選 1/29 12:00〜2/3 8:59",
+   "resale": "",
+   "url": "https://uptodate.tokyo/nike-g-t-future/",
+   "q": "Nike G.T. Future の",
    "events": [
     {
-     "date": "2026-12-15",
-     "time": "12:00",
+     "date": "2027-02-03",
+     "time": "8:59",
      "kind": "lottery",
-     "what": "Hạn 抽選 web 吉田カバン (mở từ 12/9 12:00)"
+     "what": "atmosオンライン（Metallic Red Bronze） WEB抽選 1/29 12:00〜2/3 8:59"
     },
     {
-     "date": "2026-12-17",
-     "time": "",
-     "kind": "result",
-     "what": "Báo kết quả 抽選"
-    },
-    {
-     "date": "2026-12-23",
+     "date": "2026-12-10",
      "time": "",
      "kind": "release",
-     "what": "Bán ở PORTER STORE, POTR STORE"
+     "what": "発売予定日: 2026年12月10日（国内）"
+    },
+    {
+     "date": "2026-10-16",
+     "time": "",
+     "kind": "release",
+     "what": "発売予定日: 2026年10月16日（国内）"
+    },
+    {
+     "date": "2026-05-22",
+     "time": "",
+     "kind": "release",
+     "what": "発売予定日: 2026年5月22日（国内）"
+    },
+    {
+     "date": "2026-03-30",
+     "time": "",
+     "kind": "release",
+     "what": "販売価格: $210 / -円（税込） 発売予定日: 2026年3月30日"
+    },
+    {
+     "date": "2026-02-13",
+     "time": "",
+     "kind": "release",
+     "what": "販売価格: $230 / -円（税込） 発売予定日: 2026年2月13日（海外）"
     }
-   ],
-   "manual": true
+   ]
   },
   {
-   "id": "tekke-x-nike-air-max-1-low-poly-combo-iw1290-001",
-   "name": "Tekken x Nike Air Max 1 \"King\"",
-   "short": "Tekken AM1",
-   "price": "¥22,000",
-   "level": 2,
-   "note": "IW1290-001 / IW1296-900. Pop-up atmos 千駄ヶ谷 ngày nào cũng 抽選, có dress code.",
-   "resale": "Chưa có giá bán lại. Collab game, số lượng ít.",
-   "url": "https://uptodate.tokyo/tekke-x-nike-air-max-1-low-poly-combo-iw1290-001/",
-   "q": "鉄拳 エアマックス1",
+   "id": "new-balance-abzorb-1890-snakeskin",
+   "name": "モカシンxスニーカー New Balance『1890A』の新作が国内12月10日より発売［U189043B / U18909VF / U18901T0 / U18906M2 / U18905JK / U18907P8］",
+   "short": "モカシンxスニーカー New Bal",
+   "price": "¥29,150",
+   "level": 3,
+   "note": "販売店舗・オンラインリンク・WEB抽選情報（随時更新） / Uptown Deluxe WEB抽選 12/3〜12/9 16:00 / the Apartment WEB抽選 12/3〜12/8",
+   "resale": "",
+   "url": "https://uptodate.tokyo/new-balance-abzorb-1890-snakeskin/",
+   "q": "モカシンxスニーカー New Bal",
    "events": [
     {
-     "date": "2026-12-13",
+     "date": "2026-07-01",
      "time": "",
-     "kind": "lottery",
-     "what": "Ngày cuối 抽選 pop-up atmos 千駄ヶ谷 (12/10–12/13)"
+     "kind": "release",
+     "what": "ニューバランス モカシンxスニーカーの新型フットウェア『U1890A』が登場。ブラックレザーやスネークスキンなど各カラーが順次展開［U18901T0 / U18906M2 / U1"
     },
     {
-     "date": "2026-12-18",
-     "time": "9:00",
-     "kind": "release",
-     "what": "SNKRS JP, cả giày và quần áo"
+     "date": "2026-12-09",
+     "time": "16:00",
+     "kind": "lottery",
+     "what": "Uptown Deluxe WEB抽選 12/3〜12/9 16:00"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "",
+     "kind": "lottery",
+     "what": "the Apartment WEB抽選 12/3〜12/8"
+    },
+    {
+     "date": "2026-10-21",
+     "time": "",
+     "kind": "lottery",
+     "what": "the Apartment WEB抽選 10/13〜10/21"
+    },
+    {
+     "date": "2026-10-07",
+     "time": "8:59",
+     "kind": "lottery",
+     "what": "atmosオンライン WEB抽選 10/2〜10/7 8:59"
+    },
+    {
+     "date": "2027-09-14",
+     "time": "19:00",
+     "kind": "lottery",
+     "what": "mita sneakers 店舗&WEB抽選 9/9〜9/14 19:00"
     }
-   ],
-   "manual": true
+   ]
+  },
+  {
+   "id": "rofj-by-jump-shop-knit-sweater",
+   "name": "RofJ BY JUMP SHOP 人気漫画作品の公式クルーネックセーターが国内12月16日より再販",
+   "short": "RofJ BY JUMP SHOP ",
+   "price": "¥24,200",
+   "level": 1,
+   "note": "※ RofJ BY JUMP SHOP in SHIBUYA ／ RofJ BY JUMP SHOP in SHINSAIBASHI にて12月16日（水）より一部アイテムが再販。事前WEB抽選 12/7 12:00〜12/12 23:59 / RofJ BY JUMP SHOP in SHIBUYA 事前WEB抽選 12/7 12:00〜12/12 23:59 / RofJ BY JUMP SH",
+   "resale": "",
+   "url": "https://uptodate.tokyo/rofj-by-jump-shop-knit-sweater/",
+   "q": "RofJ BY JUMP SHOP ",
+   "events": [
+    {
+     "date": "2026-11-13",
+     "time": "",
+     "kind": "release",
+     "what": "『アールオブジェイ バイ ジャンプショップ』から、HxH（ハンターハンター）、ドラゴンボール、ナルト、ワンピース、デスノートのカラー絵をジャカード織りで表現した公式ニットセーターが"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "23:59",
+     "kind": "lottery",
+     "what": "※ RofJ BY JUMP SHOP in SHIBUYA ／ RofJ BY JUMP SHOP in SHINSAIBASHI にて12月16日（水）より一部アイテムが再販。"
+    }
+   ]
+  },
+  {
+   "id": "kith-x-nike-air-max-95-sp-2026fw",
+   "name": "Kith x Nike Air Max 95 Big Bubble OG SP が国内12月11日より発売［IX3071-410 / IX3071-300 / IX3071-201］",
+   "short": "Kith x Nike Air Ma",
+   "price": "¥20,350",
+   "level": 3,
+   "note": "KITH TOKYO & OSAKA 12/11 8:30〜9:00 店舗抽選 / Kith APP WEB抽選 12/10 23:59まで / ▼ 店頭抽選取り扱いアイテム",
+   "resale": "",
+   "url": "https://uptodate.tokyo/kith-x-nike-air-max-95-sp-2026fw/",
+   "q": "Kith x Nike Air Ma",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "time": "",
+     "kind": "release",
+     "what": "キス x ナイキ AM95（エアマックス95）ビッグバブル 2026年秋冬の新作コラボモデルが登場。［IX3071-410 / IX3071-300］ Ronnie Fieg（ロニ"
+    },
+    {
+     "date": "2026-12-11",
+     "time": "8:30",
+     "kind": "lottery",
+     "what": "販売店舗・オンラインリンク（随時更新） KITH TOKYO & OSAKA 12/11 8:30〜9:00 店舗抽選"
+    },
+    {
+     "date": "2026-12-10",
+     "time": "23:59",
+     "kind": "lottery",
+     "what": "Kith APP WEB抽選 12/10 23:59まで"
+    },
+    {
+     "date": "2026-11-30",
+     "time": "",
+     "kind": "release",
+     "what": "*一般リリースに先駆け、2026 年 11 月 30 日（月） から 12 月 6 日（日） まで無料で手に入れられる プレゼントキャンペーン が開催。"
+    }
+   ]
+  },
+  {
+   "id": "jjjjound-x-hanwag-lhasa-2",
+   "name": "JJJJound x Hanwag 初コラボブーツ『Lhasa II』が国内12月10日より発売",
+   "short": "JJJJound x Hanwag ",
+   "price": "¥81,400",
+   "level": 2,
+   "note": "COVERCHORD Nakameguro 12/10 10:00〜10:15抽選",
+   "resale": "",
+   "url": "https://uptodate.tokyo/jjjjound-x-hanwag-lhasa-2/",
+   "q": "JJJJound x Hanwag ",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "time": "",
+     "kind": "release",
+     "what": "ジョウンド x ハンワグ 2026年秋冬 コラボブーツ『ラサ2』が登場。【2026FW】 Justin Saunders（ジャスティン・サンダース）が主宰するデザインスタジオ「 J"
+    },
+    {
+     "date": "2026-12-10",
+     "time": "10:00",
+     "kind": "lottery",
+     "what": "販売店舗・オンラインリンク（随時更新） COVERCHORD Nakameguro 12/10 10:00〜10:15抽選"
+    }
+   ]
   },
   {
    "id": "adidas-x-rick-owens-mstdn-pro-model-reissue-lm9662",
@@ -75,32 +202,6 @@
      "time": "",
      "kind": "release",
      "what": "Phát hành, các shop bán dần"
-    }
-   ],
-   "manual": true
-  },
-  {
-   "id": "denim-tears-x-timberland-26fw-6-inch-boot-field-boot-denim",
-   "name": "Denim Tears x Timberland 26FW",
-   "short": "Denim Tears Timb",
-   "price": "¥37,400 – ¥41,800",
-   "level": 2,
-   "note": "Boot 6 inch ¥41,800, Field Boot ¥37,400. Màu Wheat chỉ bán ở Denim Tears.",
-   "resale": "Chưa có giá. Đoán: màu Wheat là món lời.",
-   "url": "https://uptodate.tokyo/denim-tears-x-timberland-26fw-6-inch-boot-field-boot-denim/",
-   "q": "デニムティアーズ ティンバーランド",
-   "events": [
-    {
-     "date": "2026-12-11",
-     "time": "12:00",
-     "kind": "release",
-     "what": "Pop-up Denim Tears (TRES Omotesando), web Denim Tears, DSM Ginza"
-    },
-    {
-     "date": "2026-12-16",
-     "time": "",
-     "kind": "release",
-     "what": "Timberland online và cửa hàng (màu Black, Field Boot)"
     }
    ],
    "manual": true
@@ -132,6 +233,101 @@
    "manual": true
   },
   {
+   "id": "timberland-x-fragment-6inch-premium-boots",
+   "name": "Timberland x FRAGMENT 初コラボ『6inch Premium Boots & 3-Eye Classic Lug』が国内12月10日／12月14日／12月16日より発売",
+   "short": "Timberland x FRAGM",
+   "price": "¥41,800",
+   "level": 3,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/timberland-x-fragment-6inch-premium-boots/",
+   "q": "Timberland x FRAGM",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "time": "",
+     "kind": "release",
+     "what": "ティンバーランド x フラグメントデザイン 初コラボシューズ『6インチプレミアムブーツ & 3アイクラシックラグ』が登場。 1973年に誕生したアウトドア・ライフスタイルブランド「"
+    },
+    {
+     "date": "2026-12-14",
+     "time": "",
+     "kind": "release",
+     "what": "12月14日（月）一般発売： Timberland 公式オンラインストア 、Timberland一部直営店、 COVERCHORD 、Kith Tokyo、 Dover Stree"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "",
+     "kind": "release",
+     "what": "12月16日（水）発売： V.A. OSAKA"
+    }
+   ]
+  },
+  {
+   "id": "girls-dont-cry-fall-2026-collection",
+   "name": "Girls Don’t Cry Fall 2026 Collection が国内12月10日より発売",
+   "short": "Girls Don’t Cry Fa",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/girls-dont-cry-fall-2026-collection/",
+   "q": "Girls Don’t Cry Fa",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "time": "",
+     "kind": "release",
+     "what": "VERDY ガールズドントクライ（GDC）2026年秋コレクションが登場。 グラフィックアーティスト VERDY（ヴェルディ） が手がけるブランド「 Girls Don’t Cry"
+    }
+   ]
+  },
+  {
+   "id": "action-bronson-x-new-balance-2811-raindance-juice-juice-u281",
+   "name": "Action Bronson x New Balance『2811 “Raindance” & “Juice Juice”』が12月10日より発売［U28111IV / U28118NQ］",
+   "short": "Action Bronson x N",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/action-bronson-x-new-balance-2811-raindance-juice-juice-u28111iv-u28118nq/",
+   "q": "Action Bronson x N",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "time": "",
+     "kind": "release",
+     "what": "アクション・ブロンソン x ニューバランス コラボスニーカー『2811』に新色“レインダンス” & “ジュースジュース”が登場。［U28111IV / U28118NQ］ ニューヨ"
+    }
+   ]
+  },
+  {
+   "id": "denim-tears-x-timberland-26fw-6-inch-boot-field-boot-denim",
+   "name": "Denim Tears x Timberland 26FW",
+   "short": "Denim Tears Timb",
+   "price": "¥37,400 – ¥41,800",
+   "level": 2,
+   "note": "Boot 6 inch ¥41,800, Field Boot ¥37,400. Màu Wheat chỉ bán ở Denim Tears.",
+   "resale": "Chưa có giá. Đoán: màu Wheat là món lời.",
+   "url": "https://uptodate.tokyo/denim-tears-x-timberland-26fw-6-inch-boot-field-boot-denim/",
+   "q": "デニムティアーズ ティンバーランド",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "time": "12:00",
+     "kind": "release",
+     "what": "Pop-up Denim Tears (TRES Omotesando), web Denim Tears, DSM Ginza"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "",
+     "kind": "release",
+     "what": "Timberland online và cửa hàng (màu Black, Field Boot)"
+    }
+   ],
+   "manual": true
+  },
+  {
    "id": "stussy-x-dr-martens-26fw",
    "name": "Stüssy x Dr. Martens 7735 ST",
    "short": "Stüssy Dr.M",
@@ -150,6 +346,81 @@
     }
    ],
    "manual": true
+  },
+  {
+   "id": "nike-cryoshot-mercurial-vapor-1-og-chrome-iq8161-001",
+   "name": "Nike Cryoshot Mercurial Chrome ’02 OG “Chrome”が国内12月11日より発売［IQ8161-001］",
+   "short": "Nike Cryoshot Merc",
+   "price": "¥29,700",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/nike-cryoshot-mercurial-vapor-1-og-chrome-iq8161-001/",
+   "q": "Nike Cryoshot Merc",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "time": "",
+     "kind": "release",
+     "what": "ナイキ 新作スニーカー クライオショット マーキュリアル クロム 02 オージー “クローム”が登場。［IQ8161-001］ 米スポーツブランド「 Nike（ナイキ） 」の新作ス"
+    }
+   ]
+  },
+  {
+   "id": "basketcase-x-new-balance-204l-blindspot",
+   "name": "BASKETCASE x New Balance 204L “Blindspot”が12月11日より発売",
+   "short": "BASKETCASE x New B",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/basketcase-x-new-balance-204l-blindspot/",
+   "q": "BASKETCASE x New B",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "time": "",
+     "kind": "release",
+     "what": "バスケットケース x ニューバランス ブラックカラーの新作コラボスニーカー『204L “ブラインドスポット”』が登場。 2018年にZach Kinninger（ザック・キニンガー"
+    }
+   ]
+  },
+  {
+   "id": "kyle-wilson-x-nike-sb-air-max-95-hf7545-003",
+   "name": "Kyle Wilson x Nike SB Air Max 95 が国内12月15日より発売［HF7545-003］",
+   "short": "Kyle Wilson x Nike",
+   "price": "¥6,930 – ¥24,200",
+   "level": 2,
+   "note": "ジャックオーシャンスポーツ 店舗抽選 12/10〜12/13 19:00 / オンイズミー WEB抽選 / Tactics Japan WEB抽選 12/10〜12/13 23:59",
+   "resale": "",
+   "url": "https://uptodate.tokyo/kyle-wilson-x-nike-sb-air-max-95-hf7545-003/",
+   "q": "Kyle Wilson x Nike",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "time": "",
+     "kind": "release",
+     "what": "カイル・ウィルソン x ナイキSB 新作コラボスニーカー エアマックス95（AM95）が登場。［HF7545-003］ 英国出身のプロスケーター Kyle Wilson（カイル・ウ"
+    },
+    {
+     "date": "2026-12-13",
+     "time": "19:00",
+     "kind": "lottery",
+     "what": "SNKRS ジャックオーシャンスポーツ 店舗抽選 12/10〜12/13 19:00"
+    },
+    {
+     "date": "2026-12-15",
+     "time": "9:00",
+     "kind": "lottery",
+     "what": "オンイズミー WEB抽選 スポタカオンライン 12/15 9:00〜"
+    },
+    {
+     "date": "2026-12-11",
+     "time": "",
+     "kind": "lottery",
+     "what": "HI-SOX WEB抽選 instant 各店頭＆WEB応募抽選 12/10〜12/11"
+    }
+   ]
   },
   {
    "id": "neighborhood-x-adidas-sstr-n-2026-black",
@@ -190,6 +461,102 @@
     }
    ],
    "manual": true
+  },
+  {
+   "id": "tekke-x-nike-air-max-1-low-poly-combo-iw1290-001",
+   "name": "Tekken x Nike Air Max 1 \"King\"",
+   "short": "Tekken AM1",
+   "price": "¥22,000",
+   "level": 2,
+   "note": "IW1290-001 / IW1296-900. Pop-up atmos 千駄ヶ谷 ngày nào cũng 抽選, có dress code.",
+   "resale": "Chưa có giá bán lại. Collab game, số lượng ít.",
+   "url": "https://uptodate.tokyo/tekke-x-nike-air-max-1-low-poly-combo-iw1290-001/",
+   "q": "鉄拳 エアマックス1",
+   "events": [
+    {
+     "date": "2026-12-13",
+     "time": "",
+     "kind": "lottery",
+     "what": "Ngày cuối 抽選 pop-up atmos 千駄ヶ谷 (12/10–12/13)"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "9:00",
+     "kind": "release",
+     "what": "SNKRS JP, cả giày và quần áo"
+    }
+   ],
+   "manual": true
+  },
+  {
+   "id": "yoshida-co-x-pokemon",
+   "name": "POTR x Pokémon 30th",
+   "short": "POTR Pokémon",
+   "price": "¥3,850 – ¥99,000",
+   "level": 3,
+   "note": "Key charm ¥3,850, Tee ¥9,350, daypack mini ¥42,900, backpack ¥99,000. Chỉ bán ở PORTER STORE, POTR STORE và web 吉田カバン.",
+   "resale": "Chưa có giá bán lại. Đoán: key charm và túi nhỏ dễ lên giá.",
+   "url": "https://uptodate.tokyo/yoshida-co-x-pokemon/",
+   "q": "POTR ポケモン",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "time": "12:00",
+     "kind": "lottery",
+     "what": "Hạn 抽選 web 吉田カバン (mở từ 12/9 12:00)"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "",
+     "kind": "result",
+     "what": "Báo kết quả 抽選"
+    },
+    {
+     "date": "2026-12-23",
+     "time": "",
+     "kind": "release",
+     "what": "Bán ở PORTER STORE, POTR STORE"
+    }
+   ],
+   "manual": true
+  },
+  {
+   "id": "lil-yachty-x-nike-us-force-1-mid-concrete-boys-ja6675-700",
+   "name": "Lil Yachty x Nike US Force 1 Mid “Forever I Love Atlanta”が国内12月16日より発売［IW9834-600］",
+   "short": "Lil Yachty x Nike ",
+   "price": "¥21,230",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/lil-yachty-x-nike-us-force-1-mid-concrete-boys-ja6675-700/",
+   "q": "Lil Yachty x Nike ",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "time": "",
+     "kind": "release",
+     "what": "リル・ヨッティ x ナイキ 新作コラボスニーカー 『アスフォース1（AF1）ミッド “フォーエバー アイラブアトランタ”』が登場。［IW9834-600］ アメリカ出身のヒップホッ"
+    }
+   ]
+  },
+  {
+   "id": "nike-air-jordan-4-retro-pink-thunder",
+   "name": "Nike Air Jordan 4 Retro “Pink Thunder”が国内12月19日より発売［HV0823-001］",
+   "short": "Nike Air Jordan 4 ",
+   "price": "¥32,450",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/nike-air-jordan-4-retro-pink-thunder/",
+   "q": "Nike Air Jordan 4 ",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "ナイキ ジョーダンブランド ブラック＆ラストピンクの新作スニーカー ウィメンズ AJ4（エアジョーダン4） レトロ “ピンクサンダー”が登場。［HV0823-001］ 「 Nike"
+    }
+   ]
   },
   {
    "id": "corteiz-x-nike-2026-fall",
