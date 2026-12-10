@@ -90,7 +90,7 @@ def events_from(lines, today):
         ctx = line
         if not DATE_RE.search(line) and i + 1 < len(lines):  # nhãn ở dòng này, ngày ở dòng sau
             ctx = line + " " + lines[i + 1]
-        is_lot = "抽選" in ctx
+        is_lot = "抽選" in ctx and "抽選情報" not in line and "販売方法" not in line
         is_rel = any(k in ctx for k in ("発売", "販売開始", "リリース", "発売日", "登場"))
         if not (is_lot or is_rel):
             continue
