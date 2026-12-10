@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-10 13:35",
+ "updated": "2026-12-10 13:36",
  "items": [
+  {
+   "id": "jjjjound-x-hanwag-lhasa-2",
+   "name": "JJJJound x Hanwag 初コラボブーツ『Lhasa II』が国内12月10日より発売",
+   "short": "JJJJound x Hanwag ",
+   "price": "¥81,400",
+   "level": 2,
+   "note": "COVERCHORD Nakameguro 12/10 10:00〜10:15抽選",
+   "resale": "",
+   "url": "https://uptodate.tokyo/jjjjound-x-hanwag-lhasa-2/",
+   "q": "JJJJound x Hanwag ",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "time": "",
+     "kind": "release",
+     "what": "ジョウンド x ハンワグ 2026年秋冬 コラボブーツ『ラサ2』が登場。【2026FW】 Justin Saunders（ジャスティン・サンダース）が主宰するデザインスタジオ「 J"
+    },
+    {
+     "date": "2026-12-10",
+     "time": "10:00",
+     "kind": "lottery",
+     "what": "販売店舗・オンラインリンク（随時更新） COVERCHORD Nakameguro 12/10 10:00〜10:15抽選"
+    }
+   ]
+  },
+  {
+   "id": "new-balance-abzorb-1890-snakeskin",
+   "name": "モカシンxスニーカー New Balance『1890A』の新作が国内12月10日より発売［U189043B / U18909VF / U18901T0 / U18906M2 / U18905JK / U18907P8］",
+   "short": "モカシンxスニーカー New Bal",
+   "price": "¥29,150",
+   "level": 3,
+   "note": "販売店舗・オンラインリンク・WEB抽選情報（随時更新） / Uptown Deluxe WEB抽選 12/3〜12/9 16:00 / the Apartment WEB抽選 12/3〜12/8",
+   "resale": "",
+   "url": "https://uptodate.tokyo/new-balance-abzorb-1890-snakeskin/",
+   "q": "モカシンxスニーカー New Bal",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "time": "16:00",
+     "kind": "lottery",
+     "what": "Uptown Deluxe WEB抽選 12/3〜12/9 16:00"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "",
+     "kind": "lottery",
+     "what": "the Apartment WEB抽選 12/3〜12/8"
+    },
+    {
+     "date": "2026-12-10",
+     "time": "",
+     "kind": "release",
+     "what": "販売価格: $190 / -円（税込） 発売予定日: 2026年12月10日"
+    }
+   ]
+  },
   {
    "id": "nike-g-t-future",
    "name": "Nike G.T. Future の新作が国内12月10日より発売［FZ5591-004 / FZ5591-601 / FZ5591-900 / FZ5591-002 / IR0149-001］",
@@ -25,102 +81,28 @@
      "what": "発売予定日: 2026年12月10日（国内）"
     },
     {
-     "date": "2026-10-16",
-     "time": "",
-     "kind": "release",
-     "what": "発売予定日: 2026年10月16日（国内）"
-    },
-    {
-     "date": "2026-05-22",
+     "date": "2027-05-22",
      "time": "",
      "kind": "release",
      "what": "発売予定日: 2026年5月22日（国内）"
     },
     {
-     "date": "2026-03-30",
+     "date": "2027-03-30",
      "time": "",
      "kind": "release",
      "what": "販売価格: $210 / -円（税込） 発売予定日: 2026年3月30日"
     },
     {
-     "date": "2026-02-13",
+     "date": "2027-02-13",
      "time": "",
      "kind": "release",
      "what": "販売価格: $230 / -円（税込） 発売予定日: 2026年2月13日（海外）"
-    }
-   ]
-  },
-  {
-   "id": "new-balance-abzorb-1890-snakeskin",
-   "name": "モカシンxスニーカー New Balance『1890A』の新作が国内12月10日より発売［U189043B / U18909VF / U18901T0 / U18906M2 / U18905JK / U18907P8］",
-   "short": "モカシンxスニーカー New Bal",
-   "price": "¥29,150",
-   "level": 3,
-   "note": "販売店舗・オンラインリンク・WEB抽選情報（随時更新） / Uptown Deluxe WEB抽選 12/3〜12/9 16:00 / the Apartment WEB抽選 12/3〜12/8",
-   "resale": "",
-   "url": "https://uptodate.tokyo/new-balance-abzorb-1890-snakeskin/",
-   "q": "モカシンxスニーカー New Bal",
-   "events": [
+    },
     {
-     "date": "2026-07-01",
+     "date": "2027-02-05",
      "time": "",
      "kind": "release",
-     "what": "ニューバランス モカシンxスニーカーの新型フットウェア『U1890A』が登場。ブラックレザーやスネークスキンなど各カラーが順次展開［U18901T0 / U18906M2 / U1"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "16:00",
-     "kind": "lottery",
-     "what": "Uptown Deluxe WEB抽選 12/3〜12/9 16:00"
-    },
-    {
-     "date": "2026-12-08",
-     "time": "",
-     "kind": "lottery",
-     "what": "the Apartment WEB抽選 12/3〜12/8"
-    },
-    {
-     "date": "2026-10-21",
-     "time": "",
-     "kind": "lottery",
-     "what": "the Apartment WEB抽選 10/13〜10/21"
-    },
-    {
-     "date": "2026-10-07",
-     "time": "8:59",
-     "kind": "lottery",
-     "what": "atmosオンライン WEB抽選 10/2〜10/7 8:59"
-    },
-    {
-     "date": "2027-09-14",
-     "time": "19:00",
-     "kind": "lottery",
-     "what": "mita sneakers 店舗&WEB抽選 9/9〜9/14 19:00"
-    }
-   ]
-  },
-  {
-   "id": "rofj-by-jump-shop-knit-sweater",
-   "name": "RofJ BY JUMP SHOP 人気漫画作品の公式クルーネックセーターが国内12月16日より再販",
-   "short": "RofJ BY JUMP SHOP ",
-   "price": "¥24,200",
-   "level": 1,
-   "note": "※ RofJ BY JUMP SHOP in SHIBUYA ／ RofJ BY JUMP SHOP in SHINSAIBASHI にて12月16日（水）より一部アイテムが再販。事前WEB抽選 12/7 12:00〜12/12 23:59 / RofJ BY JUMP SHOP in SHIBUYA 事前WEB抽選 12/7 12:00〜12/12 23:59 / RofJ BY JUMP SH",
-   "resale": "",
-   "url": "https://uptodate.tokyo/rofj-by-jump-shop-knit-sweater/",
-   "q": "RofJ BY JUMP SHOP ",
-   "events": [
-    {
-     "date": "2026-11-13",
-     "time": "",
-     "kind": "release",
-     "what": "『アールオブジェイ バイ ジャンプショップ』から、HxH（ハンターハンター）、ドラゴンボール、ナルト、ワンピース、デスノートのカラー絵をジャカード織りで表現した公式ニットセーターが"
-    },
-    {
-     "date": "2026-12-12",
-     "time": "23:59",
-     "kind": "lottery",
-     "what": "※ RofJ BY JUMP SHOP in SHIBUYA ／ RofJ BY JUMP SHOP in SHINSAIBASHI にて12月16日（水）より一部アイテムが再販。"
+     "what": "発売予定日: 2026年2月5日（国内）"
     }
    ]
   },
@@ -152,37 +134,6 @@
      "time": "23:59",
      "kind": "lottery",
      "what": "Kith APP WEB抽選 12/10 23:59まで"
-    },
-    {
-     "date": "2026-11-30",
-     "time": "",
-     "kind": "release",
-     "what": "*一般リリースに先駆け、2026 年 11 月 30 日（月） から 12 月 6 日（日） まで無料で手に入れられる プレゼントキャンペーン が開催。"
-    }
-   ]
-  },
-  {
-   "id": "jjjjound-x-hanwag-lhasa-2",
-   "name": "JJJJound x Hanwag 初コラボブーツ『Lhasa II』が国内12月10日より発売",
-   "short": "JJJJound x Hanwag ",
-   "price": "¥81,400",
-   "level": 2,
-   "note": "COVERCHORD Nakameguro 12/10 10:00〜10:15抽選",
-   "resale": "",
-   "url": "https://uptodate.tokyo/jjjjound-x-hanwag-lhasa-2/",
-   "q": "JJJJound x Hanwag ",
-   "events": [
-    {
-     "date": "2026-12-03",
-     "time": "",
-     "kind": "release",
-     "what": "ジョウンド x ハンワグ 2026年秋冬 コラボブーツ『ラサ2』が登場。【2026FW】 Justin Saunders（ジャスティン・サンダース）が主宰するデザインスタジオ「 J"
-    },
-    {
-     "date": "2026-12-10",
-     "time": "10:00",
-     "kind": "lottery",
-     "what": "販売店舗・オンラインリンク（随時更新） COVERCHORD Nakameguro 12/10 10:00〜10:15抽選"
     }
    ]
   },
@@ -419,6 +370,25 @@
      "time": "",
      "kind": "lottery",
      "what": "HI-SOX WEB抽選 instant 各店頭＆WEB応募抽選 12/10〜12/11"
+    }
+   ]
+  },
+  {
+   "id": "rofj-by-jump-shop-knit-sweater",
+   "name": "RofJ BY JUMP SHOP 人気漫画作品の公式クルーネックセーターが国内12月16日より再販",
+   "short": "RofJ BY JUMP SHOP ",
+   "price": "¥24,200",
+   "level": 1,
+   "note": "※ RofJ BY JUMP SHOP in SHIBUYA ／ RofJ BY JUMP SHOP in SHINSAIBASHI にて12月16日（水）より一部アイテムが再販。事前WEB抽選 12/7 12:00〜12/12 23:59 / RofJ BY JUMP SHOP in SHIBUYA 事前WEB抽選 12/7 12:00〜12/12 23:59 / RofJ BY JUMP SH",
+   "resale": "",
+   "url": "https://uptodate.tokyo/rofj-by-jump-shop-knit-sweater/",
+   "q": "RofJ BY JUMP SHOP ",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "time": "23:59",
+     "kind": "lottery",
+     "what": "※ RofJ BY JUMP SHOP in SHIBUYA ／ RofJ BY JUMP SHOP in SHINSAIBASHI にて12月16日（水）より一部アイテムが再販。"
     }
    ]
   },
