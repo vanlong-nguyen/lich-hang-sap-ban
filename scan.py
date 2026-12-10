@@ -20,6 +20,7 @@ SOURCES = [
     {"name": "uptodate.tokyo", "feed": "https://uptodate.tokyo/feed/", "full": True},
     {"name": "fullress", "feed": "https://www.fullress.com/feed/", "full": False},
     {"name": "yakkun", "feed": "https://yakkun-fashion.jp/feed/", "full": False},
+    {"name": "hypebeast-jp", "feed": "https://hypebeast.com/jp/feed", "full": True},
 ]
 MAX_PAGES = 25      # tối đa số bài mở thêm mỗi nguồn mỗi lần chạy
 RECENT_DAYS = 4     # chỉ mở bài đăng trong mấy ngày gần đây

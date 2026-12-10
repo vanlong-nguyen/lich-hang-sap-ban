@@ -160,7 +160,7 @@ draw();
 fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   ev=[];for(const it of d.items||[])for(const e of it.events||[])ev.push({...e,item:it});
   ev.sort((a,b)=>(a.date+(a.time||'').padStart(5,'0')).localeCompare(b.date+(b.time||'').padStart(5,'0')));
-  $('upd').textContent='Cập nhật '+(d.updated||'')+' · nguồn uptodate.tokyo, fullress, yakkun';draw();
+  $('upd').textContent='Cập nhật '+(d.updated||'')+' · nguồn uptodate.tokyo, fullress, yakkun, Hypebeast JP';draw();
 }).catch(()=>{$('upd').innerHTML='<span class="err">Không tải được dữ liệu. Tải lại trang thử.</span>'});
 }
 </script>
