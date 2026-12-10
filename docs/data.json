@@ -1,0 +1,235 @@
+{
+ "updated": "2026-12-10 11:40",
+ "items": [
+  {
+   "id": "yoshida-co-x-pokemon",
+   "name": "POTR x Pokémon 30th",
+   "short": "POTR Pokémon",
+   "price": "¥3,850 – ¥99,000",
+   "level": 3,
+   "note": "Key charm ¥3,850, Tee ¥9,350, daypack mini ¥42,900, backpack ¥99,000. Chỉ bán ở PORTER STORE, POTR STORE và web 吉田カバン.",
+   "resale": "Chưa có giá bán lại. Đoán: key charm và túi nhỏ dễ lên giá.",
+   "url": "https://uptodate.tokyo/yoshida-co-x-pokemon/",
+   "q": "POTR ポケモン",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "time": "12:00",
+     "kind": "lottery",
+     "what": "Hạn 抽選 web 吉田カバン (mở từ 12/9 12:00)"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "",
+     "kind": "result",
+     "what": "Báo kết quả 抽選"
+    },
+    {
+     "date": "2026-12-23",
+     "time": "",
+     "kind": "release",
+     "what": "Bán ở PORTER STORE, POTR STORE"
+    }
+   ],
+   "manual": true
+  },
+  {
+   "id": "tekke-x-nike-air-max-1-low-poly-combo-iw1290-001",
+   "name": "Tekken x Nike Air Max 1 \"King\"",
+   "short": "Tekken AM1",
+   "price": "¥22,000",
+   "level": 2,
+   "note": "IW1290-001 / IW1296-900. Pop-up atmos 千駄ヶ谷 ngày nào cũng 抽選, có dress code.",
+   "resale": "Chưa có giá bán lại. Collab game, số lượng ít.",
+   "url": "https://uptodate.tokyo/tekke-x-nike-air-max-1-low-poly-combo-iw1290-001/",
+   "q": "鉄拳 エアマックス1",
+   "events": [
+    {
+     "date": "2026-12-13",
+     "time": "",
+     "kind": "lottery",
+     "what": "Ngày cuối 抽選 pop-up atmos 千駄ヶ谷 (12/10–12/13)"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "9:00",
+     "kind": "release",
+     "what": "SNKRS JP, cả giày và quần áo"
+    }
+   ],
+   "manual": true
+  },
+  {
+   "id": "adidas-x-rick-owens-mstdn-pro-model-reissue-lm9662",
+   "name": "adidas x Rick Owens MSTDN Pro (LM9662)",
+   "short": "Rick MSTDN",
+   "price": "¥159,500",
+   "level": 2,
+   "note": "Cả thế giới chỉ 1,000 đôi, có số serial. 抽選 app CONFIRMED đã đóng. Các shop RESTIR, UNION, NUBIAN, GR8 thì tự check.",
+   "resale": "Chưa có số liệu. Vốn nặng, chỉ chơi khi trúng.",
+   "url": "https://uptodate.tokyo/adidas-x-rick-owens-mstdn-pro-model-reissue-lm9662/",
+   "q": "リックオウエンス マストドン LM9662",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "time": "",
+     "kind": "release",
+     "what": "Phát hành, các shop bán dần"
+    }
+   ],
+   "manual": true
+  },
+  {
+   "id": "denim-tears-x-timberland-26fw-6-inch-boot-field-boot-denim",
+   "name": "Denim Tears x Timberland 26FW",
+   "short": "Denim Tears Timb",
+   "price": "¥37,400 – ¥41,800",
+   "level": 2,
+   "note": "Boot 6 inch ¥41,800, Field Boot ¥37,400. Màu Wheat chỉ bán ở Denim Tears.",
+   "resale": "Chưa có giá. Đoán: màu Wheat là món lời.",
+   "url": "https://uptodate.tokyo/denim-tears-x-timberland-26fw-6-inch-boot-field-boot-denim/",
+   "q": "デニムティアーズ ティンバーランド",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "time": "12:00",
+     "kind": "release",
+     "what": "Pop-up Denim Tears (TRES Omotesando), web Denim Tears, DSM Ginza"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "",
+     "kind": "release",
+     "what": "Timberland online và cửa hàng (màu Black, Field Boot)"
+    }
+   ],
+   "manual": true
+  },
+  {
+   "id": "nike-air-jordan-11-retro-space-jam",
+   "name": "Air Jordan 11 \"Space Jam\" (CT8012-900)",
+   "short": "AJ11 Space Jam",
+   "price": "¥35,200",
+   "level": 1,
+   "note": "Hàng ra nhiều (GR).",
+   "resale": "StockX: giá gốc $255, bán gần nhất $312, trung bình 3 tháng $345. Trừ phí Meru với ship thì lời mỏng.",
+   "url": "https://uptodate.tokyo/nike-air-jordan-11-retro-space-jam/",
+   "q": "ジョーダン11 スペースジャム",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "time": "19:00",
+     "kind": "lottery",
+     "what": "Hạn 抽選 mita sneakers (web và cửa hàng)"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "9:00",
+     "kind": "release",
+     "what": "SNKRS, atmos, UNION, UNDEFEATED"
+    }
+   ],
+   "manual": true
+  },
+  {
+   "id": "stussy-x-dr-martens-26fw",
+   "name": "Stüssy x Dr. Martens 7735 ST",
+   "short": "Stüssy Dr.M",
+   "price": "Chưa công bố",
+   "level": 1,
+   "note": "Dr. Martens online mở 8:00, stussy.jp mở 10:00, DSM Ginza.",
+   "resale": "Chưa có số liệu.",
+   "url": "https://uptodate.tokyo/stussy-x-dr-martens-26fw/",
+   "q": "ステューシー ドクターマーチン",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "time": "8:00",
+     "kind": "release",
+     "what": "Dr. Martens online, stussy.jp, DSM Ginza"
+    }
+   ],
+   "manual": true
+  },
+  {
+   "id": "neighborhood-x-adidas-sstr-n-2026-black",
+   "name": "NEIGHBORHOOD x adidas SSTR N \"Black\" (LA8170)",
+   "short": "NBHD SSTR",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "",
+   "resale": "Chưa có số liệu.",
+   "url": "https://uptodate.tokyo/neighborhood-x-adidas-sstr-n-2026-black/",
+   "q": "ネイバーフッド adidas LA8170",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "time": "",
+     "kind": "release",
+     "what": "Phát hành"
+    }
+   ],
+   "manual": true
+  },
+  {
+   "id": "supreme-26fw-week17-full-droplist",
+   "name": "Supreme 26FW Week 17",
+   "short": "Supreme W17",
+   "price": "Theo droplist",
+   "level": 1,
+   "note": "",
+   "resale": "Tùy món, xem droplist.",
+   "url": "https://uptodate.tokyo/supreme-26fw-week17-full-droplist/",
+   "q": "シュプリーム",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "time": "",
+     "kind": "release",
+     "what": "Drop Week 17"
+    }
+   ],
+   "manual": true
+  },
+  {
+   "id": "corteiz-x-nike-2026-fall",
+   "name": "Corteiz x Nike Shox R419",
+   "short": "Corteiz Shox",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "IQ9951-001 / -002 / -400.",
+   "resale": "Chưa có số liệu.",
+   "url": "https://uptodate.tokyo/corteiz-x-nike-2026-fall/",
+   "q": "コルテイズ ショックス",
+   "events": [
+    {
+     "date": "2026-12-25",
+     "time": "",
+     "kind": "release",
+     "what": "Phát hành"
+    }
+   ],
+   "manual": true
+  },
+  {
+   "id": "free-the-youth-x-nike-air-jordan-3-retro-og-sp-iu0737-001",
+   "name": "Free The Youth x Air Jordan 3 (IU0737-001)",
+   "short": "AJ3 FTY",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "Theo dõi thêm.",
+   "resale": "Chưa có số liệu.",
+   "url": "https://uptodate.tokyo/free-the-youth-x-nike-air-jordan-3-retro-og-sp-iu0737-001/",
+   "q": "ジョーダン3 FREE THE YOUTH",
+   "events": [
+    {
+     "date": "2027-01-22",
+     "time": "",
+     "kind": "release",
+     "what": "Dự kiến phát hành"
+    }
+   ],
+   "manual": true
+  }
+ ]
+}

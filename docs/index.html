@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lịch hàng sắp bán</title>
+<meta name="claude:search" content="Lịch tháng các đợt phát hành và hạn bốc thăm 抽選 của giày, túi và đồ collab sắp bán ở Nhật. Bấm vào một ngày để xem món nào ra hoặc hết hạn, lọc theo loại sự kiện và mức đáng săn, có giá gốc, ghi chú giá bán lại và link bài gốc. Giống một bảng lịch drop sneaker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday tool, quick to scan each morning
+   IDEA a sneaker shop's launch board: a month wall calendar with drop tags pinned on days
+   PICTURE the month grid itself, red tags for 抽選 deadlines, black tags for releases
+   COLOUR pure white ground, ink black, signal red #e11d2a for deadlines, pale grey cells
+   TYPE Archivo 800 for numbers and titles + Noto Sans JP for text
+   LAYOUT laptop: calendar left 60%, day/upcoming list right; phone: title, calendar with dots, list */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f10);--ink:light-dark(#111111,#f2f2f2);--mute:light-dark(#6b6b6b,#9a9a9a);--cell:light-dark(#f3f3f3,#1c1c1e);--line:light-dark(#e2e2e2,#2c2c2e);--red:light-dark(#e11d2a,#ff4b55);--rel:light-dark(#111111,#f2f2f2);--relt:light-dark(#ffffff,#111111);--grey:light-dark(#9a9a9a,#6f6f6f)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:clamp(20px,3vw,40px) max(4vw,16px)}
+header{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px;margin-bottom:20px}
+h1{font:800 clamp(32px,4.5vw,48px)/1.05 Archivo,sans-serif;letter-spacing:-.02em;margin:0}
+.upd{color:var(--mute);font-size:14px}
+.main{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:28px;align-items:start}
+.cal{border-top:6px solid var(--ink)}
+.calbar{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.calbar h2{font:800 28px/1 Archivo,sans-serif;margin:0;letter-spacing:-.02em}
+.nav{display:flex;gap:6px}
+button{font:inherit;color:inherit;cursor:pointer}
+.nb{width:44px;height:44px;border:1px solid var(--line);background:var(--bg);border-radius:8px;font-size:20px}
+.nb:hover,.chip:hover{border-color:var(--ink)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.wd{font:700 13px Archivo,sans-serif;color:var(--mute);padding:4px 6px}
+.day{background:var(--cell);border:2px solid transparent;border-radius:6px;min-height:96px;padding:6px;text-align:left;display:flex;flex-direction:column;gap:3px;align-items:stretch}
+.day.out{opacity:.35}
+.day.past .n{color:var(--mute)}
+.day.today{border-color:var(--ink)}
+.day.sel{border-color:var(--red);background:color-mix(in srgb,var(--red) 8%,var(--cell))}
+.n{font:800 18px/1 Archivo,sans-serif}
+.tag{font-size:12px;line-height:1.25;padding:2px 5px;border-radius:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:500}
+.tag.lottery{background:var(--red);color:#fff}
+.tag.release{background:var(--rel);color:var(--relt)}
+.tag.result{background:transparent;border:1px solid var(--grey);color:var(--mute)}
+.more{font-size:12px;color:var(--mute)}
+.dots{display:none;gap:3px;flex-wrap:wrap}
+.dot{width:8px;height:8px;border-radius:50%}
+.dot.lottery{background:var(--red)}.dot.release{background:var(--rel)}.dot.result{border:1px solid var(--grey)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:12px;font-size:14px;color:var(--mute)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.side{border-top:6px solid var(--red)}
+.side h2{font:800 24px/1.1 Archivo,sans-serif;margin:12px 0 10px;letter-spacing:-.02em}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.chip{min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--bg);font-size:14px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.list{list-style:none;margin:0;padding:0}
+.ev{display:grid;grid-template-columns:58px minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.ev.past{opacity:.5}
+.dt{text-align:center;border-radius:6px;padding:6px 0;background:var(--cell);align-self:start}
+.dt b{display:block;font:800 24px/1 Archivo,sans-serif}
+.dt small{font-size:13px;color:var(--mute)}
+.ev.lottery .dt{background:var(--red);color:#fff}.ev.lottery .dt small{color:#fff}
+.k{font-size:13px;font-weight:700;color:var(--red)}
+.ev.release .k{color:var(--ink)}.ev.result .k{color:var(--mute)}
+.ev h3{font:700 17px/1.3 Archivo,"Noto Sans JP",sans-serif;margin:2px 0}
+.ev p{margin:2px 0;font-size:14px}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;margin-top:4px}
+.price{font-weight:700;white-space:nowrap}
+.lv{white-space:nowrap;font-weight:700}
+.lv3{color:var(--red)}.lv2{color:var(--ink)}.lv1{color:var(--mute)}
+.rs{color:var(--mute)}
+.links{display:flex;gap:16px;margin-top:6px;font-size:14px}
+.links a{color:var(--ink);font-weight:700;text-underline-offset:3px;min-height:28px;display:inline-flex;align-items:center}
+.empty{color:var(--mute);padding:20px 0}
+.err{color:var(--red)}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.day{min-height:54px;padding:4px}.tag,.more{display:none}.dots{display:flex}.n{font-size:15px}.wd{font-size:12px;padding:2px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>Lịch hàng sắp bán</h1><div class="upd" id="upd">Đang tải dữ liệu…</div></header>
+<div class="main">
+<section class="cal" aria-label="Lịch tháng">
+<div class="calbar"><h2 id="mt"></h2><div class="nav"><button class="nb" id="prev" aria-label="Tháng trước">‹</button><button class="nb" id="next" aria-label="Tháng sau">›</button></div></div>
+<div class="grid" id="wd"></div>
+<div class="grid" id="grid"></div>
+<div class="legend"><span><i class="dot lottery"></i>Hạn 抽選</span><span><i class="dot release"></i>Phát hành</span><span><i class="dot result"></i>Kết quả 抽選</span></div>
+</section>
+<section class="side" aria-label="Danh sách">
+<h2 id="lt">Sắp tới</h2>
+<div class="filters" id="filters">
+<button class="chip" data-f="all" aria-pressed="true">Tất cả</button>
+<button class="chip" data-f="lottery" aria-pressed="false">Hạn 抽選</button>
+<button class="chip" data-f="release" aria-pressed="false">Phát hành</button>
+<button class="chip" data-f="hot" aria-pressed="false">Đáng săn</button>
+</div>
+<ul class="list" id="list"></ul>
+</section>
+</div>
+</div>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const WD=['CN','T2','T3','T4','T5','T6','T7'];
+const KIND={lottery:'Hạn 抽選',release:'Phát hành',result:'Kết quả 抽選'};
+const LV={3:'Đáng săn: cao',2:'Đáng săn: vừa',1:'Theo dõi'};
+const pad=n=>String(n).padStart(2,'0');
+const key=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const parse=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const now=new Date();const today=key(now);
+let ev=[],view=new Date(now.getFullYear(),now.getMonth(),1),sel=null,filt='all';
+try{const s=JSON.parse(localStorage.getItem('lich-f')||'null');if(s)filt=s}catch(e){}
+$('wd').innerHTML=[1,2,3,4,5,6,0].map(i=>`<div class="wd">${WD[i]}</div>`).join('');
+const pass=e=>filt==='all'||(filt==='hot'?e.item.level>=2:e.kind===filt);
+function cal(){
+  $('mt').textContent='Tháng '+(view.getMonth()+1)+' / '+view.getFullYear();
+  const first=new Date(view);const off=(first.getDay()+6)%7;
+  const start=new Date(first.getFullYear(),first.getMonth(),1-off);
+  let h='';
+  for(let i=0;i<42;i++){
+    const d=new Date(start.getFullYear(),start.getMonth(),start.getDate()+i);const k=key(d);
+    if(i===35&&d.getMonth()!==view.getMonth())break;
+    const list=ev.filter(e=>e.date===k&&pass(e));
+    const cls=['day',d.getMonth()!==view.getMonth()?'out':'',k<today?'past':'',k===today?'today':'',k===sel?'sel':''].join(' ');
+    const tags=list.slice(0,3).map(e=>`<span class="tag ${e.kind}" title="${esc(e.item.name)}">${esc(e.item.short)}</span>`).join('');
+    const more=list.length>3?`<span class="more">+${list.length-3}</span>`:'';
+    const dots=list.map(e=>`<i class="dot ${e.kind}"></i>`).join('');
+    h+=`<button class="${cls}" data-k="${k}" aria-label="Ngày ${d.getDate()}, ${list.length} sự kiện"><span class="n">${d.getDate()}</span>${tags}${more}<span class="dots">${dots}</span></button>`;
+  }
+  $('grid').innerHTML=h;
+}
+function lst(){
+  let L=ev.filter(pass);
+  if(sel){L=L.filter(e=>e.date===sel);const d=parse(sel);$('lt').textContent=WD[d.getDay()]+', '+d.getDate()+'/'+(d.getMonth()+1);}
+  else{L=L.filter(e=>e.date>=today);$('lt').textContent='Sắp tới';}
+  if(!L.length){$('list').innerHTML=`<li class="empty">${sel?'Ngày này không có gì. Bấm lại ngày đó để xem tất cả.':'Chưa có sự kiện nào sắp tới.'}</li>`;return}
+  $('list').innerHTML=L.map(e=>{const d=parse(e.date),it=e.item;
+    const mer='https://jp.mercari.com/search?keyword='+encodeURIComponent(it.q||it.name);
+    return `<li class="ev ${e.kind}${e.date<today?' past':''}"><div class="dt"><b>${d.getDate()}</b><small>${WD[d.getDay()]} · T${d.getMonth()+1}</small></div><div>
+<div class="k">${KIND[e.kind]||esc(e.kind)}${e.time?' · '+esc(e.time):''}</div>
+<h3>${esc(it.name)}</h3><p>${esc(e.what)}</p>
+<div class="meta"><span class="price">${esc(it.price)}</span><span class="lv lv${it.level}">${LV[it.level]||''}</span></div>
+${it.note?`<p>${esc(it.note)}</p>`:''}${it.resale?`<p class="rs">${esc(it.resale)}</p>`:''}
+<div class="links"><a href="${esc(it.url)}" target="_blank" rel="noopener">Bài gốc</a><a href="${esc(mer)}" target="_blank" rel="noopener">Tìm trên Meru</a></div></div></li>`}).join('');
+}
+function draw(){cal();lst();for(const b of $('filters').children)b.setAttribute('aria-pressed',b.dataset.f===filt)}
+$('grid').addEventListener('click',e=>{const b=e.target.closest('.day');if(!b)return;sel=sel===b.dataset.k?null:b.dataset.k;draw()});
+$('filters').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;filt=b.dataset.f;try{localStorage.setItem('lich-f',JSON.stringify(filt))}catch(x){}draw()});
+$('prev').addEventListener('click',()=>{view=new Date(view.getFullYear(),view.getMonth()-1,1);draw()});
+$('next').addEventListener('click',()=>{view=new Date(view.getFullYear(),view.getMonth()+1,1);draw()});
+document.addEventListener('keydown',e=>{if(e.target.closest('input'))return;if(e.key==='ArrowLeft')$('prev').click();if(e.key==='ArrowRight')$('next').click()});
+draw();
+fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  ev=[];for(const it of d.items||[])for(const e of it.events||[])ev.push({...e,item:it});
+  ev.sort((a,b)=>(a.date+(a.time||'').padStart(5,'0')).localeCompare(b.date+(b.time||'').padStart(5,'0')));
+  $('upd').textContent='Cập nhật '+(d.updated||'')+' · nguồn uptodate.tokyo';draw();
+}).catch(()=>{$('upd').innerHTML='<span class="err">Không tải được dữ liệu. Tải lại trang thử.</span>'});
+}
+</script>
+</body>
+</html>
