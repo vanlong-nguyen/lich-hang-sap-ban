@@ -1,4 +1,4 @@
-"""Đọc RSS của uptodate.tokyo, lọc hàng sắp bán, cập nhật docs/data.json.
+"""Đọc RSS của uptodate.tokyo, fullress, yakkun-fashion, lọc hàng sắp bán, cập nhật docs/data.json.
 
 Chạy: python scan.py            (đọc https://uptodate.tokyo/feed/)
       python scan.py feed.xml   (đọc file có sẵn, để test)
@@ -8,12 +8,22 @@ import html
 import json
 import re
 import sys
+import time
+from email.utils import parsedate_to_datetime
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-FEED = "https://uptodate.tokyo/feed/"
+# Nguồn RSS. full=True: RSS có sẵn toàn bài. full=False: phải mở từng bài để đọc.
+SOURCES = [
+    {"name": "uptodate.tokyo", "feed": "https://uptodate.tokyo/feed/", "full": True},
+    {"name": "fullress", "feed": "https://www.fullress.com/feed/", "full": False},
+    {"name": "yakkun", "feed": "https://yakkun-fashion.jp/feed/", "full": False},
+]
+MAX_PAGES = 25      # tối đa số bài mở thêm mỗi nguồn mỗi lần chạy
+RECENT_DAYS = 4     # chỉ mở bài đăng trong mấy ngày gần đây
+UA = {"User-Agent": "Mozilla/5.0 (lich-hang-sap-ban)"}
 DATA = Path(__file__).parent / "docs" / "data.json"
 JST = timezone(timedelta(hours=9))
 KEEP_DAYS = 14  # xóa món khi mọi sự kiện đã qua quá số ngày này
@@ -33,12 +43,20 @@ DATE_RE = re.compile(r"(?:(20\d\d)\s*[年/.\-]\s*)?(\d{1,2})\s*[月/]\s*(\d{1,2}
 PRICE_RE = re.compile(r"(?:¥\s*([\d,]{3,})|([\d,]{3,})\s*円)")
 
 
-def fetch(src):
-    if src and Path(src).exists():
-        return Path(src).read_bytes()
-    req = urllib.request.Request(FEED, headers={"User-Agent": "Mozilla/5.0 (lich-hang-sap-ban)"})
-    with urllib.request.urlopen(req, timeout=60) as r:
+def get(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
         return r.read()
+
+
+def article_html(url):
+    """Mở bài, chỉ lấy phần thân bài (bỏ sidebar để khỏi dính ngày của bài khác)."""
+    page = get(url).decode("utf-8", "replace")
+    for pat in (r"(?is)<article\b.*?</article>", r'(?is)<div[^>]+class="[^"]*(?:entry-content|post-content|article-body)[^"]*".*?</div>\s*</div>'):
+        m = re.search(pat, page)
+        if m:
+            return m.group(0)
+    m = re.search(r"(?is)<main\b.*?</main>", page)
+    return m.group(0) if m else ""
 
 
 def text_lines(content):
@@ -100,9 +118,10 @@ def events_from(lines, today):
 
 
 def score(title, body):
-    s = 0
+    s, title, body = 0, title.lower(), body.lower()
     for pts, words in KEYWORDS.items():
         for w in words:
+            w = w.lower()
             if w in title:
                 s += pts
             elif w in body:
@@ -129,16 +148,31 @@ def short_of(title):
     return t[:18]
 
 
-def parse(feed_bytes, today):
+def parse(feed_bytes, today, full=True):
     root = ET.fromstring(feed_bytes)
     ns = {"content": "http://purl.org/rss/1.0/modules/content/"}
-    out = []
+    out, opened = [], 0
     for it in root.iter("item"):
         title = html.unescape((it.findtext("title") or "").strip())
-        link = (it.findtext("link") or "").strip()
+        link = (it.findtext("link") or "").strip().split("?")[0]
         if not title or not link or any(k in title for k in SKIP):
             continue
-        content = it.findtext("content:encoded", default="", namespaces=ns) or it.findtext("description") or ""
+        content = it.findtext("content:encoded", default="", namespaces=ns) or ""
+        if not content and not full:
+            try:
+                pub = parsedate_to_datetime(it.findtext("pubDate") or "").date()
+            except (TypeError, ValueError):
+                pub = today
+            if (today - pub).days > RECENT_DAYS or opened >= MAX_PAGES:
+                continue
+            opened += 1
+            try:
+                content = article_html(link)
+                time.sleep(1)  # lịch sự với web
+            except Exception as e:  # bài lỗi thì bỏ qua
+                print("  bỏ qua", link, e)
+                continue
+        content = "<p>" + html.escape(title) + "</p>" + (content or it.findtext("description") or "")
         lines = text_lines(content)
         evs = events_from(lines, today)
         if not evs:
@@ -163,10 +197,30 @@ def parse(feed_bytes, today):
 def main():
     now = datetime.now(JST)
     today = now.date()
-    new = parse(fetch(sys.argv[1] if len(sys.argv) > 1 else None), today)
+    new = []
+    if len(sys.argv) > 1:  # test bằng file
+        new = parse(Path(sys.argv[1]).read_bytes(), today)
+    else:
+        for src in SOURCES:
+            try:
+                got = parse(get(src["feed"]), today, src["full"])
+                print(f"{src['name']}: {len(got)} bài có ngày")
+                new += got
+            except Exception as e:  # một nguồn lỗi thì các nguồn khác vẫn chạy
+                print(f"{src['name']}: LỖI {e}")
     old = json.loads(DATA.read_text("utf-8")) if DATA.exists() else {"items": []}
     items = {i["id"]: i for i in old.get("items", [])}
+    code_re = re.compile(r"\b[A-Z]{1,3}\d{3,5}-\d{3}\b")
+    codes = {c: i["id"] for i in items.values() for c in code_re.findall(i["name"] + " " + i.get("note", ""))}
     for n in new:
+        dup = next((codes[c] for c in code_re.findall(n["name"]) if codes.get(c, n["id"]) != n["id"]), None)
+        if dup:  # cùng mã sản phẩm đã có từ nguồn khác: chỉ thêm sự kiện mới
+            have = {(e["date"], e["kind"]) for e in items[dup]["events"]}
+            if not items[dup].get("manual"):
+                items[dup]["events"] += [e for e in n["events"] if (e["date"], e["kind"]) not in have]
+            continue
+        for c in code_re.findall(n["name"]):
+            codes[c] = n["id"]
         if n["id"] in items:
             o = items[n["id"]]
             # giữ ghi chú tay (resale) nếu có, cập nhật phần còn lại
