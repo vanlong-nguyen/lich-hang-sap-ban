@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 20:49",
+ "updated": "2026-12-12 20:59",
  "items": [
   {
    "id": "jjjjound-x-hanwag-lhasa-2",
@@ -546,11 +546,11 @@
   },
   {
    "id": "timberland-x-fragment-6inch-premium-boots",
-   "name": "Timberland x FRAGMENT 初コラボ『6inch Premium Boots & 3-Eye Classic Lug』が国内12月10日／12月14日／12月16日より発売",
+   "name": "Timberland x FRAGMENT 初コラボ『6inch Premium Boots & 3-Eye Classic Lug』が国内12月10日／12月12日／12月14日より発売 ［TB0A5RNWEQ4 / TB0A5RNW07F / TB0A5N5UW02］",
    "short": "Timberland x FRAGM",
    "price": "¥41,800",
    "level": 3,
-   "note": "",
+   "note": "Timberland 公式オンラインストア（WEB抽選 12/14 10:00〜12/16 9:59） / COVERCHORD Nakameguro（ ブーツ / シューズ ） WEB抽選 12/12 11:00〜12/12 23:59",
    "resale": "",
    "url": "https://uptodate.tokyo/timberland-x-fragment-6inch-premium-boots/",
    "q": "Timberland x FRAGM",
@@ -559,19 +559,37 @@
      "date": "2026-12-10",
      "time": "",
      "kind": "release",
-     "what": "Timberland x FRAGMENT 初コラボ『6inch Premium Boots & 3-Eye Classic Lug』が国内12月10日／12月14日／12月16日"
-    },
-    {
-     "date": "2026-12-14",
-     "time": "",
-     "kind": "release",
-     "what": "12月14日（月）一般発売： Timberland 公式オンラインストア 、Timberland一部直営店、 COVERCHORD 、Kith Tokyo、 Dover Stree"
+     "what": "Timberland x FRAGMENT 初コラボ『6inch Premium Boots & 3-Eye Classic Lug』が国内12月10日／12月12日／12月14日"
     },
     {
      "date": "2026-12-16",
      "time": "",
      "kind": "release",
-     "what": "12月16日（水）発売： V.A. OSAKA"
+     "what": "* UPDATE V.A. OSAKAでの発売日は当初12月16日（水）と プレスリリース で発表されたものの、 Timberland公式サイト にて12月12日（土）と発表。"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "",
+     "kind": "release",
+     "what": "12月12日（土）発売： V.A. OSAKA"
+    },
+    {
+     "date": "2026-12-14",
+     "time": "",
+     "kind": "release",
+     "what": "12月14日（月）一般発売："
+    },
+    {
+     "date": "2026-12-16",
+     "time": "9:59",
+     "kind": "lottery",
+     "what": "Timberland 公式オンラインストア（WEB抽選 12/14 10:00〜12/16 9:59）"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "23:59",
+     "kind": "lottery",
+     "what": "Timberland一部直営店（各店整理券配布時間記載 / 事前会員登録必須） COVERCHORD Nakameguro（ ブーツ / シューズ ） WEB抽選 12/12 11"
     }
    ]
   },
@@ -772,31 +790,6 @@
      "time": "",
      "kind": "release",
      "what": "CONVERSE『ALL STAR KUNGFU SLIP-ON』が1月27日(火)発売"
-    }
-   ]
-  },
-  {
-   "id": "fragment-design-x-timberland",
-   "name": "fragment design × Timberland が12月10日(木)より国内先行販売開始",
-   "short": "fragment design × ",
-   "price": "¥41,800",
-   "level": 3,
-   "note": "",
-   "resale": "",
-   "url": "https://yakkun-fashion.jp/fragment-design-x-timberland/",
-   "q": "fragment design × ",
-   "events": [
-    {
-     "date": "2026-12-10",
-     "time": "",
-     "kind": "release",
-     "what": "fragment design × Timberland が12月10日(木)より国内先行販売開始"
-    },
-    {
-     "date": "2027-03-21",
-     "time": "",
-     "kind": "release",
-     "what": "Travis Scott × fragment design × NIKE AIR JORDAN 1 LOW の未発売サンプルが公開 【最新情報を随時更新中】fragment de"
     }
    ]
   },
@@ -1376,6 +1369,12 @@
      "time": "19:30",
      "kind": "release",
      "what": "Prev 2026-12-11 Levi’s “Jabril Leather Jacket”が12/11 19:30 発売 (リーバイス “ジャブリル レザー ジャケット”)"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "10:00",
+     "kind": "release",
+     "what": "Next 2026-12-11 NEEDLES × STUDIOUS 2026 FW 別注 “H.D. Track Pant – Poly Smooth”が12/12 10:00 "
     }
    ]
   },
@@ -1670,6 +1669,44 @@
      "time": "",
      "kind": "release",
      "what": "キャンペーンビジュアルも、コレクションの背景にあるニューヨークのコミュニティに焦点を当てた内容になっている。ハーレムではラッパーのジェイダキス（Jadakiss）と息子のジェイウォ"
+    }
+   ]
+  },
+  {
+   "id": "andrew-vans-skate-era-59",
+   "name": "【2026年 12/11 発売】ANDREW × VANS SKATE ERA 59 (アンドリュー・スケート バンズ スケート エラ)",
+   "short": "【2026年 12/11 発売】AN",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "販売 抽選情報・販売方法▼ ・ ANDREW",
+   "resale": "",
+   "url": "https://www.fullress.com/andrew-vans-skate-era-59/",
+   "q": "【2026年 12/11 発売】AN",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "time": "",
+     "kind": "release",
+     "what": "【2026年 12/11 発売】ANDREW × VANS SKATE ERA 59 (アンドリュー・スケート バンズ スケート エラ)"
+    }
+   ]
+  },
+  {
+   "id": "nike-w-air-jordan-1-triple-stack-black-phantom-hv8288-003",
+   "name": "【2027年 1月 発売予定】NIKE W AIR JORDAN 1 TRIPLE STACK “Black/Phantom” (ナイキ エア ジョーダン トリプルスタック “ブラック/ファントム”) [HV8288-003]",
+   "short": "【2027年 1月 発売予定】NIK",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-w-air-jordan-1-triple-stack-black-phantom-hv8288-003/",
+   "q": "【2027年 1月 発売予定】NIK",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-12 【2026年 12/11 発売】ANDREW × VANS SKATE ERA 59 (アンドリュー・スケート バンズ スケート エラ)"
     }
    ]
   },
@@ -2055,6 +2092,233 @@
    ]
   },
   {
+   "id": "girls-dont-cry-x-ete-2026-holiday",
+   "name": "Girls Don’t Cry x été 有田焼プレートが国内12月12日より追加販売",
+   "short": "Girls Don’t Cry x ",
+   "price": "¥20,000",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/girls-dont-cry-x-ete-2026-holiday/",
+   "q": "Girls Don’t Cry x ",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "time": "16:20",
+     "kind": "release",
+     "what": "*発売開始後、当日即完売となったが、好評につき12月12日（土）16:20頃より OMAKASEオンライン で極少追加販売。"
+    }
+   ]
+  },
+  {
+   "id": "kith-x-disney-15",
+   "name": "Kith x Disney 名作15作品にフォーカスしたコラボコレクションが国内12月12日より発売",
+   "short": "Kith x Disney 名作15",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "日本国内では、「Disney | Kith 15th Anniversary Collection」のMens、Kith KidsおよびKith Babyが12月12日（土）に発売。Kith TokyoおよびKith Osakaでは抽選販売、JP.Kith.comおよびKith Appでは通常販売を実施する。国内販売情報の追加など、新たな情報は判明し次第随時更新予定なのでお見逃しなく。",
+   "resale": "",
+   "url": "https://uptodate.tokyo/kith-x-disney-15/",
+   "q": "Kith x Disney 名作15",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "time": "",
+     "kind": "release",
+     "what": "Kith x Disney 名作15作品にフォーカスしたコラボコレクションが国内12月12日より発売"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "",
+     "kind": "lottery",
+     "what": "Kithのコレクションでは、全5型のグラフィックTシャツで構成されるカプセルコレクションを展開。さらに、上質な牛革にデボス加工を施した、高さ約91cm（3フィート）のLeather"
+    }
+   ]
+  },
+  {
+   "id": "palace-skateboards-holiday-26-week3",
+   "name": "PALACE SKATEBOARDS x Carhartt WIP “HOLIDAY 26” Week3 が国内12月12日より発売",
+   "short": "PALACE SKATEBOARDS",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/palace-skateboards-holiday-26-week3/",
+   "q": "PALACE SKATEBOARDS",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "time": "",
+     "kind": "release",
+     "what": "PALACE SKATEBOARDS x Carhartt WIP “HOLIDAY 26” Week3 が国内12月12日より発売"
+    }
+   ]
+  },
+  {
+   "id": "victor-victor-worldwide-x-nike-air-force-1-01-black",
+   "name": "Victor Victor x Nike Air Force 1 ’01 “Black”が12月12日より発売 ［IV3238-001］",
+   "short": "Victor Victor x Ni",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/victor-victor-worldwide-x-nike-air-force-1-01-black/",
+   "q": "Victor Victor x Ni",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "time": "",
+     "kind": "release",
+     "what": "Victor Victor x Nike Air Force 1 ’01 “Black”が12月12日より発売 ［IV3238-001］"
+    }
+   ]
+  },
+  {
+   "id": "joint-works-2026-fw-double-knee-sweat-pants",
+   "name": "JOINT WORKS 2026 FW “ダブルニー スウェット ワイドパンツ”が発売 (ジョイントワークス)",
+   "short": "JOINT WORKS 2026 F",
+   "price": "¥15,400",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ Rakuten Fashion",
+   "resale": "",
+   "url": "https://www.fullress.com/joint-works-2026-fw-double-knee-sweat-pants/",
+   "q": "JOINT WORKS 2026 F",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-12 XLARGE × SLICK 35TH ANNIVERSARY COLLECTIONが12/12 発売 ​(エクストララージ スリック)"
+    }
+   ]
+  },
+  {
+   "id": "xlarge-slick-35th-anniversary-collection",
+   "name": "XLARGE × SLICK 35TH ANNIVERSARY COLLECTIONが12/12 発売 ​(エクストララージ スリック)",
+   "short": "XLARGE × SLICK 35T",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ calif楽天",
+   "resale": "",
+   "url": "https://www.fullress.com/xlarge-slick-35th-anniversary-collection/",
+   "q": "XLARGE × SLICK 35T",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "time": "",
+     "kind": "release",
+     "what": "XLARGE × SLICK 35TH ANNIVERSARY COLLECTIONが12/12 発売 ​(エクストララージ スリック)"
+    }
+   ]
+  },
+  {
+   "id": "edifice-barbour-2026-2027-modified-bedale",
+   "name": "EDIFICE × Barbour 2026-2027 別注 “Modified BEDALE/ビデイル”が1月下旬 発売 (エディフィス バブアー)",
+   "short": "EDIFICE × Barbour ",
+   "price": "¥57,200",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ Rakuten Fashion",
+   "resale": "",
+   "url": "https://www.fullress.com/edifice-barbour-2026-2027-modified-bedale/",
+   "q": "EDIFICE × Barbour ",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-12 A BATHING APE TYPE 1 & 2 BAPEXが2026年 12/12 発売 (ア ベイシング エイプ)"
+    }
+   ]
+  },
+  {
+   "id": "a-bathing-ape-type-1-2-bapex-2026",
+   "name": "A BATHING APE TYPE 1 & 2 BAPEXが2026年 12/12 発売 (ア ベイシング エイプ)",
+   "short": "A BATHING APE TYPE",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ BAPE.COM",
+   "resale": "",
+   "url": "https://www.fullress.com/a-bathing-ape-type-1-2-bapex-2026/",
+   "q": "A BATHING APE TYPE",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "time": "",
+     "kind": "release",
+     "what": "A BATHING APE TYPE 1 & 2 BAPEXが2026年 12/12 発売 (ア ベイシング エイプ)"
+    }
+   ]
+  },
+  {
+   "id": "needles-studious-2026-fw-hd-track-pant-poly-smooth",
+   "name": "NEEDLES × STUDIOUS 2026 FW 別注 “H.D. Track Pant – Poly Smooth”が12/12 10:00 発売 (ニードルズ ステュディオス)",
+   "short": "NEEDLES × STUDIOUS",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ studious",
+   "resale": "",
+   "url": "https://www.fullress.com/needles-studious-2026-fw-hd-track-pant-poly-smooth/",
+   "q": "NEEDLES × STUDIOUS",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "time": "10:00",
+     "kind": "release",
+     "what": "NEEDLES × STUDIOUS 2026 FW 別注 “H.D. Track Pant – Poly Smooth”が12/12 10:00 発売 (ニードルズ ステュディオ"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-11 eYe JUNYA WATANABE MAN x UNION 2026 FW コラボアイテムが12/18 発売 (アイ ジュンヤ ワタナべ マン ユ"
+    }
+   ]
+  },
+  {
+   "id": "journal-standard-relume-x-godzilla-graphic-sweatshirt",
+   "name": "JOURNAL STANDARD relume × GODZILLA『グラフィック スウェット』がオンライン発売開始",
+   "short": "JOURNAL STANDARD r",
+   "price": "¥13,200",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/journal-standard-relume-x-godzilla-graphic-sweatshirt/",
+   "q": "JOURNAL STANDARD r",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "time": "",
+     "kind": "release",
+     "what": "スタイルコード：27070465001110 発売日：2027年12月12日（土）"
+    }
+   ]
+  },
+  {
+   "id": "victor-victor-x-nike-air-force-1-01-2026",
+   "name": "Victor Victor × NIKE AIR FORCE 1 ’01 “Black” のオンライン販売時間が発表",
+   "short": "Victor Victor × NI",
+   "price": "¥22,550",
+   "level": 2,
+   "note": "前回レッドが公式オンラインストアでリリースされた際は、日本時間深夜1:00頃でした（WEB抽選）。 / shop.appで、11月21日（土）12:12に抽選応募開始。 / レトロ風オンラインレースゲーム「VICTOR VICTOR GPから抽選に参加可能となっています。",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/victor-victor-x-nike-air-force-1-01-2026/",
+   "q": "Victor Victor × NI",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "time": "14:12",
+     "kind": "release",
+     "what": "-Steven Victor Instagram そして、Victor Victor × NIKE AIR FORCE 1 ’01 “Black” が、日本時間2026年12月12"
+    },
+    {
+     "date": "2027-05-16",
+     "time": "",
+     "kind": "release",
+     "what": "おすすめ記事 TUNE × NIKE AIR FORCE 1 ’07 PRM CVS が国内5月16日(土)に発売予定"
+    }
+   ]
+  },
+  {
    "id": "tekke-x-nike-air-max-1-low-poly-combo-iw1290-001",
    "name": "Tekken x Nike Air Max 1 \"King\"",
    "short": "Tekken AM1",
@@ -2079,6 +2343,43 @@
     }
    ],
    "manual": true
+  },
+  {
+   "id": "fragment-design-x-timberland",
+   "name": "fragment design × Timberland の国内抽選方法が発表",
+   "short": "fragment design × ",
+   "price": "¥41,800",
+   "level": 3,
+   "note": "fragment design × Timberland の国内抽選方法が発表 / fragment design × Timberland の国内抽選方法が発表 / ・Timberland オンラインストア [WEB抽選 12/14 10:00〜12/16 9:59]",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/fragment-design-x-timberland/",
+   "q": "fragment design × ",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "time": "9:59",
+     "kind": "lottery",
+     "what": "販売店舗・オンライン一覧 ・Timberland オンラインストア [WEB抽選 12/14 10:00〜12/16 9:59]"
+    },
+    {
+     "date": "2026-12-14",
+     "time": "",
+     "kind": "lottery",
+     "what": "・Timberland 直営店 [店頭抽選 12/14〜]"
+    },
+    {
+     "date": "2027-03-10",
+     "time": "",
+     "kind": "release",
+     "what": "Travis Scott × fragment design × NIKE AIR JORDAN 1 LOW の未発売サンプルが公開 fragment design × NIKE "
+    },
+    {
+     "date": "2027-05-20",
+     "time": "",
+     "kind": "release",
+     "what": "Bang & Olufsen × fragment design のコラボコレクションが5月20日(水)より発売予定"
+    }
+   ]
   },
   {
    "id": "yoshida-co-x-pokemon",
@@ -2227,6 +2528,31 @@
    ]
   },
   {
+   "id": "nike-air-jordan-4-retro-pink-thunder",
+   "name": "Nike Air Jordan 4 Retro “Pink Thunder”が国内12月19日より発売［HV0823-001］",
+   "short": "Nike Air Jordan 4 ",
+   "price": "¥32,450",
+   "level": 2,
+   "note": "atmosオンライン WEB抽選 12/12 9:00〜12/17 8:59",
+   "resale": "",
+   "url": "https://uptodate.tokyo/nike-air-jordan-4-retro-pink-thunder/",
+   "q": "Nike Air Jordan 4 ",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "Nike Air Jordan 4 Retro “Pink Thunder”が国内12月19日より発売［HV0823-001］"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "8:59",
+     "kind": "lottery",
+     "what": "atmosオンライン WEB抽選 12/12 9:00〜12/17 8:59"
+    }
+   ]
+  },
+  {
    "id": "studio-nicholson-x-asics-hypersync",
    "name": "Studio Nicholson x ASICS HYPERSYNC™が国内12月18日／12月22日より発売 ［1203B280.001 / 1203B280.020］",
    "short": "Studio Nicholson x",
@@ -2248,25 +2574,6 @@
      "time": "",
      "kind": "release",
      "what": "SN（スタジオニコルソン） x アシックス 新作コラボレザースニーカー『ハイパーシンク』が登場。［1203B280-001 / 1203B280-020］"
-    }
-   ]
-  },
-  {
-   "id": "nike-air-jordan-4-retro-pink-thunder",
-   "name": "Nike Air Jordan 4 Retro “Pink Thunder”が国内12月19日より発売［HV0823-001］",
-   "short": "Nike Air Jordan 4 ",
-   "price": "¥32,450",
-   "level": 2,
-   "note": "",
-   "resale": "",
-   "url": "https://uptodate.tokyo/nike-air-jordan-4-retro-pink-thunder/",
-   "q": "Nike Air Jordan 4 ",
-   "events": [
-    {
-     "date": "2026-12-19",
-     "time": "",
-     "kind": "release",
-     "what": "Nike Air Jordan 4 Retro “Pink Thunder”が国内12月19日より発売［HV0823-001］"
     }
    ]
   },
