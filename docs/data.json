@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 20:59",
+ "updated": "2026-12-13 18:49",
  "items": [
   {
    "id": "jjjjound-x-hanwag-lhasa-2",
@@ -1097,7 +1097,7 @@
    "short": "Kyle Wilson x Nike",
    "price": "¥6,930 – ¥24,200",
    "level": 2,
-   "note": "ジャックオーシャンスポーツ 店舗抽選 12/10〜12/13 19:00 / オンイズミー WEB抽選 / Tactics Japan WEB抽選 12/10〜12/13 23:59",
+   "note": "ジャックオーシャンスポーツ 店舗抽選 12/10〜12/13 19:00 / Lacquerオンライン WEB抽選 12/10〜12/14 18:00 / Tactics Japan WEB抽選 12/10〜12/13 23:59",
    "resale": "",
    "url": "https://uptodate.tokyo/kyle-wilson-x-nike-sb-air-max-95-hf7545-003/",
    "q": "Kyle Wilson x Nike",
@@ -1112,19 +1112,31 @@
      "date": "2026-12-13",
      "time": "19:00",
      "kind": "lottery",
-     "what": "SNKRS ジャックオーシャンスポーツ 店舗抽選 12/10〜12/13 19:00"
+     "what": "HOMEBASE熊本 ジャックオーシャンスポーツ 店舗抽選 12/10〜12/13 19:00"
+    },
+    {
+     "date": "2026-12-14",
+     "time": "18:00",
+     "kind": "lottery",
+     "what": "Lacquerオンライン WEB抽選 12/10〜12/14 18:00"
     },
     {
      "date": "2026-12-15",
-     "time": "9:00",
+     "time": "10:00",
      "kind": "lottery",
-     "what": "オンイズミー WEB抽選 スポタカオンライン 12/15 9:00〜"
+     "what": "Latitude WEB抽選 12/10〜12/15 10:00"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "",
+     "kind": "lottery",
+     "what": "grande福岡 店頭＆メール抽選 12/12〜"
     },
     {
      "date": "2026-12-11",
      "time": "",
      "kind": "lottery",
-     "what": "HI-SOX WEB抽選 instant 各店頭＆WEB応募抽選 12/10〜12/11"
+     "what": "instant 各店頭＆WEB応募抽選 12/10〜12/11"
     }
    ]
   },
@@ -2319,6 +2331,56 @@
    ]
   },
   {
+   "id": "ennoy-2026-fleece-boa-jacket",
+   "name": "【近日発売予定】ENNOY 2026 “FLEECE BOA JACKET” (エンノイ フリース ボア ジャケット)",
+   "short": "【近日発売予定】ENNOY 2026",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ ENNOY ONLINE STORE",
+   "resale": "",
+   "url": "https://www.fullress.com/ennoy-2026-fleece-boa-jacket/",
+   "q": "【近日発売予定】ENNOY 2026",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-12 【2026年 12/12 発売】NIKE AIR FORCE 1 07 LOW “Wheat” (ナイキ エア フォース ロー “ウィート”) [I"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-13 【2026年 12/19 発売予定】WINMAU × Palace Skateboards 2026 HOLYDAY COLLECTION (ウィン"
+    }
+   ]
+  },
+  {
+   "id": "nike-air-force-1-07-low-wheat-ir3544-700",
+   "name": "【2026年 12/12 発売】NIKE AIR FORCE 1 07 LOW “Wheat” (ナイキ エア フォース ロー “ウィート”) [IR3544-700]",
+   "short": "【2026年 12/12 発売】NI",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ BILLY’S ENT 12/12 00:00 (発売前まで予約可能)",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-air-force-1-07-low-wheat-ir3544-700/",
+   "q": "【2026年 12/12 発売】NI",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "time": "",
+     "kind": "release",
+     "what": "【2026年 12/12 発売】NIKE AIR FORCE 1 07 LOW “Wheat” (ナイキ エア フォース ロー “ウィート”) [IR3544-700]"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "00:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報/RAFFLE・販売方法▼ ・ BILLY’S ENT 12/12 00:00 (発売前まで予約可能)"
+    }
+   ]
+  },
+  {
    "id": "tekke-x-nike-air-max-1-low-poly-combo-iw1290-001",
    "name": "Tekken x Nike Air Max 1 \"King\"",
    "short": "Tekken AM1",
@@ -2343,6 +2405,25 @@
     }
    ],
    "manual": true
+  },
+  {
+   "id": "bodega-x-keen-uneek-mule-wk",
+   "name": "Bodega x KEEN『UNEEK Mule WK』が12月13日／12月17日より発売",
+   "short": "Bodega x KEEN",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/bodega-x-keen-uneek-mule-wk/",
+   "q": "Bodega x KEEN",
+   "events": [
+    {
+     "date": "2026-12-13",
+     "time": "",
+     "kind": "release",
+     "what": "Bodega x KEEN『UNEEK Mule WK』が12月13日／12月17日より発売"
+    }
+   ]
   },
   {
    "id": "fragment-design-x-timberland",
@@ -2378,6 +2459,25 @@
      "time": "",
      "kind": "release",
      "what": "Bang & Olufsen × fragment design のコラボコレクションが5月20日(水)より発売予定"
+    }
+   ]
+  },
+  {
+   "id": "kith-x-marvel-avengers-doomsday-collection",
+   "name": "Kith x MARVEL Avengers: Doomsday Collection が国内12月14日より発売",
+   "short": "Kith x MARVEL Aven",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/kith-x-marvel-avengers-doomsday-collection/",
+   "q": "Kith x MARVEL Aven",
+   "events": [
+    {
+     "date": "2026-12-14",
+     "time": "",
+     "kind": "release",
+     "what": "Kith x MARVEL Avengers: Doomsday Collection が国内12月14日より発売"
     }
    ]
   },
@@ -2448,6 +2548,31 @@
      "time": "18:00",
      "kind": "release",
      "what": "また同パートナーシップからは、キャップ Y-3 MERCEDES-AMG PETRONAS FORMULA 1 TEAM WORLD CHAMPIONS CAPも登場。ジャケットと"
+    }
+   ]
+  },
+  {
+   "id": "pharrell-x-adidas-adistar-jellyfish-crystal-sand-kh6729",
+   "name": "Pharrell x adidas『Adistar Jellyfish “Crystal Sand”』が国内12月16日に再販［KH6729］",
+   "short": "Pharrell x adidas",
+   "price": "¥49,500",
+   "level": 2,
+   "note": "*国内2026年12月16日（水）に各店で再販。以下掲載店舗にて事前WEB抽選を実施。 / adidas公式オンライン CONFIRMED APP抽選 12/12〜12/16 9:30 / atmosオンライン WEB抽選 12/12 10:00〜12/15 8:59",
+   "resale": "",
+   "url": "https://uptodate.tokyo/pharrell-x-adidas-adistar-jellyfish-crystal-sand-kh6729/",
+   "q": "Pharrell x adidas",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "time": "",
+     "kind": "lottery",
+     "what": "*国内2026年12月16日（水）に各店で再販。以下掲載店舗にて事前WEB抽選を実施。"
+    },
+    {
+     "date": "2026-12-15",
+     "time": "8:59",
+     "kind": "lottery",
+     "what": "atmosオンライン WEB抽選 12/12 10:00〜12/15 8:59"
     }
    ]
   },
@@ -2553,6 +2678,25 @@
    ]
   },
   {
+   "id": "homerun-x-nike-air-trainer-sc-low-iv5571-001",
+   "name": "HOMERUN x Nike Air Trainer SC Low が12月17日より発売［IV5571-001］",
+   "short": "HOMERUN x Nike Air",
+   "price": "¥17,820",
+   "level": 3,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/homerun-x-nike-air-trainer-sc-low-iv5571-001/",
+   "q": "HOMERUN x Nike Air",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "time": "",
+     "kind": "release",
+     "what": "HOMERUN x Nike Air Trainer SC Low が12月17日より発売［IV5571-001］"
+    }
+   ]
+  },
+  {
    "id": "studio-nicholson-x-asics-hypersync",
    "name": "Studio Nicholson x ASICS HYPERSYNC™が国内12月18日／12月22日より発売 ［1203B280.001 / 1203B280.020］",
    "short": "Studio Nicholson x",
@@ -2574,6 +2718,169 @@
      "time": "",
      "kind": "release",
      "what": "SN（スタジオニコルソン） x アシックス 新作コラボレザースニーカー『ハイパーシンク』が登場。［1203B280-001 / 1203B280-020］"
+    }
+   ]
+  },
+  {
+   "id": "see-see-type-5-collection-for-urbs-x-new-era-2026fw",
+   "name": "SEE SEE type.5 Collection for URBS x New Era コラボキャップ全13型が国内12月18日より発売",
+   "short": "SEE SEE type.5 Col",
+   "price": "¥7,480",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/see-see-type-5-collection-for-urbs-x-new-era-2026fw/",
+   "q": "SEE SEE type.5 Col",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "SEE SEE type.5 Collection for URBS x New Era コラボキャップ全13型が国内12月18日より発売"
+    }
+   ]
+  },
+  {
+   "id": "kochikame-x-goyemon",
+   "name": "こち亀 x goyemon 両さん考案の『ゴエモンワラジ’26年モデル』が国内12月18日より抽選販売",
+   "short": "こち亀 x goyemon 両さん考",
+   "price": "¥29,800",
+   "level": 2,
+   "note": "こち亀 x goyemon 両さん考案の『ゴエモンワラジ’26年モデル』が国内12月18日より抽選販売 / こち亀 × goyemon /ゴエモンワラジ’26年モデルは、『ジャンプフェスタ2027』の開催に合わせ、goyemon ONLINESTORE にて、抽選販売受付を実施。国内販売情報の追加など、新たな情報は判明し次第随時更新予定なのでお見逃しなく。 / 【抽選受付場所】",
+   "resale": "",
+   "url": "https://uptodate.tokyo/kochikame-x-goyemon/",
+   "q": "こち亀 x goyemon 両さん考",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "lottery",
+     "what": "こち亀 x goyemon 両さん考案の『ゴエモンワラジ’26年モデル』が国内12月18日より抽選販売"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "漫画『こちら葛飾区亀有公園前派出所』x ごゑもん 両津勘吉考案のコラボワラジサンダルが登場。 日本の名作漫画作品『こちら葛飾区亀有公園前派出所』と、大西藍、武内賢太による2018年"
+    },
+    {
+     "date": "2026-12-20",
+     "time": "23:45",
+     "kind": "lottery",
+     "what": "【抽選受付期間】 2026年12月18日（金）正午～12月20日（日）23:45"
+    },
+    {
+     "date": "2026-12-21",
+     "time": "",
+     "kind": "result",
+     "what": "【抽選結果発表】 2026年12月21日（月）正午より順次"
+    }
+   ]
+  },
+  {
+   "id": "human-made-nagoya",
+   "name": "【抽選開始】HUMAN MADE® 名古屋 の詳細が発表",
+   "short": "【抽選開始】HUMAN MADE® ",
+   "price": "¥2,200 – ¥74,800",
+   "level": 2,
+   "note": "【抽選開始】HUMAN MADE® 名古屋 の詳細が発表 / 【抽選開始】HUMAN MADE® 名古屋 の詳細が発表 / なお、12月19日（土）11:00から16:00までの入店は、『 HUMAN MADE® 公式アプリ 』による事前抽選となります。",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/human-made-nagoya/",
+   "q": "【抽選開始】HUMAN MADE® ",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "11:00",
+     "kind": "lottery",
+     "what": "土鍋とレンゲ、そして、「味噌煮込みうどん」（なくなり次第終了）もセットされたこのアイテムで、名古屋の味を楽しめる内容となっています。 なお、12月19日（土）11:00から16:0"
+    },
+    {
+     "date": "2027-05-23",
+     "time": "",
+     "kind": "release",
+     "what": "【最新情報を随時更新中】HUMAN MADE® × Pokémon “POKÉMON MADE” 第2弾が5月23日(土)/24日(日)発売"
+    },
+    {
+     "date": "2027-06-13",
+     "time": "",
+     "kind": "release",
+     "what": "HUMAN MADE® × VERDY の新作コラボコレクションが韓国限定で6月13日(土)に発売予定"
+    }
+   ]
+  },
+  {
+   "id": "palace-skateboards-x-winmau-holiday-26-week4",
+   "name": "PALACE SKATEBOARDS x WINMAU “HOLIDAY 26” Week4 が国内12月19日より発売",
+   "short": "PALACE SKATEBOARDS",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/palace-skateboards-x-winmau-holiday-26-week4/",
+   "q": "PALACE SKATEBOARDS",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "PALACE SKATEBOARDS x WINMAU “HOLIDAY 26” Week4 が国内12月19日より発売"
+    }
+   ]
+  },
+  {
+   "id": "new-balance-u1890a-1xr-u18901xr-snakeskin-pink-eraser",
+   "name": "【2026年 12月 発売】New Balance U1890A 1XR “Snakeskin/Pink Eraser” (ニューバランス) [U18901XR]",
+   "short": "【2026年 12月 発売】New ",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ニューバランス公式オンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/new-balance-u1890a-1xr-u18901xr-snakeskin-pink-eraser/",
+   "q": "【2026年 12月 発売】New ",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-13 【2026年 12/19 発売予定】WINMAU × Palace Skateboards 2026 HOLYDAY COLLECTION (ウィン"
+    }
+   ]
+  },
+  {
+   "id": "winmau-palace-skateboards-2026-holyday-collection",
+   "name": "【2026年 12/19 発売予定】WINMAU × Palace Skateboards 2026 HOLYDAY COLLECTION (ウィンモー パレス スケートボード)",
+   "short": "【2026年 12/19 発売予定】",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ PALACE",
+   "resale": "",
+   "url": "https://www.fullress.com/winmau-palace-skateboards-2026-holyday-collection/",
+   "q": "【2026年 12/19 発売予定】",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "【2026年 12/19 発売予定】WINMAU × Palace Skateboards 2026 HOLYDAY COLLECTION (ウィンモー パレス スケートボード)"
+    }
+   ]
+  },
+  {
+   "id": "palace-x-winmau-holiday-26",
+   "name": "PALACE × WINMAU “Holiday ’26” が今週発売予定",
+   "short": "PALACE × WINMAU “H",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/palace-x-winmau-holiday-26/",
+   "q": "PALACE × WINMAU “H",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "11:00",
+     "kind": "release",
+     "what": "ダーツ界のトッププレイヤーであるMichael van Gerwen（マイケル・ヴァン・ガーウェン）を起用したビジュアルも公開されており、本格的なダーツカルチャーとパレスらしいスト"
     }
    ]
   },
@@ -2657,6 +2964,31 @@
      "time": "",
      "kind": "release",
      "what": "Next 2026-12-09 UNIQLO × Theory 2027 SS コラボレーションが2027年 1/1 発売 (ユニクロ セオリー)"
+    }
+   ]
+  },
+  {
+   "id": "kith-x-marvel-avengers-doomsday",
+   "name": "KITH × MARVEL Avengers: Doomsday コレクションが登場",
+   "short": "KITH × MARVEL Aven",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/kith-x-marvel-avengers-doomsday/",
+   "q": "KITH × MARVEL Aven",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "おすすめ記事 KITH × nonnative の2026年初売りアイテムが1月2日(金)に発売予定"
+    },
+    {
+     "date": "2027-05-29",
+     "time": "",
+     "kind": "release",
+     "what": "KITH × adidas × Lionel Messi のトリプルコラボコレクションが国内5月29日(土)に発売予定"
     }
    ]
   },
@@ -2778,25 +3110,6 @@
      "time": "",
      "kind": "release",
      "what": "Noma Projects × fragment design のオンライン先行予約が開始 Bang & Olufsen × fragment design のコラボコレクションが"
-    }
-   ]
-  },
-  {
-   "id": "human-made-nagoya",
-   "name": "HUMAN MADE® 名古屋 がオープン予定",
-   "short": "HUMAN MADE® 名古屋 がオ",
-   "price": "Chưa ghi",
-   "level": 2,
-   "note": "新店オープン時には店舗限定アイテムや抽選・整理券などの案内が出るケースがあるため、直前の公式アナウンスを確認するのがおすすめです。",
-   "resale": "",
-   "url": "https://yakkun-fashion.jp/human-made-nagoya/",
-   "q": "HUMAN MADE® 名古屋 がオ",
-   "events": [
-    {
-     "date": "2027-05-23",
-     "time": "",
-     "kind": "release",
-     "what": "【最新情報を随時更新中】HUMAN MADE® × Pokémon “POKÉMON MADE” 第2弾が5月23日(土)/24日(日)発売"
     }
    ]
   }
