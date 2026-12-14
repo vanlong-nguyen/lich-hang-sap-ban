@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 18:49",
+ "updated": "2026-12-14 19:16",
  "items": [
   {
    "id": "jjjjound-x-hanwag-lhasa-2",
@@ -614,20 +614,32 @@
   },
   {
    "id": "action-bronson-x-new-balance-2811-raindance-juice-juice-u281",
-   "name": "Action Bronson x New Balance『2811 “Raindance” & “Juice Juice”』が12月10日より発売［U28111IV / U28118NQ］",
+   "name": "Action Bronson x New Balance『2811 “Raindance” & “Juice Juice”』が国内12月16日より発売［U28111IV / U28118NQ］",
    "short": "Action Bronson x N",
-   "price": "Chưa ghi",
+   "price": "¥26,950",
    "level": 3,
-   "note": "",
+   "note": "KITH APP WEB抽選 12/15 23:59まで",
    "resale": "",
    "url": "https://uptodate.tokyo/action-bronson-x-new-balance-2811-raindance-juice-juice-u28111iv-u28118nq/",
    "q": "Action Bronson x N",
    "events": [
     {
+     "date": "2026-12-16",
+     "time": "",
+     "kind": "release",
+     "what": "Action Bronson x New Balance『2811 “Raindance” & “Juice Juice”』が国内12月16日より発売［U28111IV / U28"
+    },
+    {
      "date": "2026-12-10",
      "time": "",
      "kind": "release",
-     "what": "Action Bronson x New Balance『2811 “Raindance” & “Juice Juice”』が12月10日より発売［U28111IV / U2811"
+     "what": "アクション・ブロンソン x ニューバランス コラボスニーカー『2811』に新色“レインダンス” & “ジュースジュース”が登場。［U28111IV / U28118NQ］ ニューヨ"
+    },
+    {
+     "date": "2026-12-15",
+     "time": "23:59",
+     "kind": "lottery",
+     "what": "KITH APP WEB抽選 12/15 23:59まで"
     }
    ]
   },
@@ -1004,6 +1016,31 @@
      "time": "",
      "kind": "release",
      "what": "各モデルは、キム本人のアートワークを採用した5種類のコレクターズボックスのいずれかに収納。封筒型のアイウェアケースや大型のクリーニングクロス、職人のサインと手書きの限定シリアルナン"
+    }
+   ]
+  },
+  {
+   "id": "levis-x-lart-de-lautomobile",
+   "name": "Levi’s x L’ART DE L’AUTOMOBILE コラボコレクションが国内12月14日より発売",
+   "short": "Levi’s x L’ART DE ",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/levis-x-lart-de-lautomobile/",
+   "q": "Levi’s x L’ART DE ",
+   "events": [
+    {
+     "date": "2026-12-14",
+     "time": "",
+     "kind": "release",
+     "what": "Levi’s x L’ART DE L’AUTOMOBILE コラボコレクションが国内12月14日より発売"
+    },
+    {
+     "date": "2026-12-10",
+     "time": "",
+     "kind": "release",
+     "what": "リーバイス x ラート ド ロートモービル 2026年秋冬 コラボアイテムが登場。【2026FW】 アメリカ発のキング・オブ・デニムブランド「 Levi’s（リーバイス） 」と、カ"
     }
    ]
   },
@@ -1719,6 +1756,62 @@
      "time": "",
      "kind": "release",
      "what": "Next 2026-12-12 【2026年 12/11 発売】ANDREW × VANS SKATE ERA 59 (アンドリュー・スケート バンズ スケート エラ)"
+    }
+   ]
+  },
+  {
+   "id": "tripster-x-dickies-26fw",
+   "name": "【国内取扱店を追加】野村訓市 TRIPSTER × Dickies “紳士服のディッキーズ” 第9弾が登場",
+   "short": "【国内取扱店を追加】野村訓市 TRI",
+   "price": "¥37,400 – ¥39,600",
+   "level": 2,
+   "note": "・Dickies [WEB抽選 12/16 12:00～12/17 8:59] / 野村訓市 TRIPSTER × Dickies によるコラボコレクション第8弾のWEB抽選が1月5日(月)開催",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/tripster-x-dickies-26fw/",
+   "q": "【国内取扱店を追加】野村訓市 TRI",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "time": "",
+     "kind": "release",
+     "what": "TRIPSTERとDickies®は、そんな「スーツを着なきゃいけない日」における男性諸君の味方として、2018年より様々な表情と機能性を持つセットアップを提供してきました。 20"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "8:59",
+     "kind": "lottery",
+     "what": "販売店舗・オンライン一覧 ・Dickies [WEB抽選 12/16 12:00～12/17 8:59]"
+    },
+    {
+     "date": "2027-01-05",
+     "time": "",
+     "kind": "lottery",
+     "what": "おすすめ記事 野村訓市 TRIPSTER × Dickies によるコラボコレクション第8弾のWEB抽選が1月5日(月)開催"
+    }
+   ]
+  },
+  {
+   "id": "peaceminusone-x-drmartens",
+   "name": "PEACEMINUSONE × Dr.Martens『SIANO』の公式抽選方法が発表",
+   "short": "PEACEMINUSONE × Dr",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "PEACEMINUSONE × Dr.Martens『SIANO』の公式抽選方法が発表 / PEACEMINUSONE × Dr.Martens『SIANO』の公式抽選方法が発表 / その後、12月15日（火）～12月16日（水）の期間『 Dr.Martens 韓国 公式オンラインストア 』にて数量限定の抽選販売が行われます。",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/peaceminusone-x-drmartens/",
+   "q": "PEACEMINUSONE × Dr",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "time": "",
+     "kind": "release",
+     "what": "また、イエローウェルトステッチやシューレース部分のシルバーのデイジーパーツ、両ブランドロゴ入りのインソール・ボックスを採用しています。 PEACEMINUSONE × Dr.Mar"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "",
+     "kind": "lottery",
+     "what": "その後、12月15日（火）～12月16日（水）の期間『 Dr.Martens 韓国 公式オンラインストア 』にて数量限定の抽選販売が行われます。"
     }
    ]
   },
@@ -2467,8 +2560,8 @@
    "name": "Kith x MARVEL Avengers: Doomsday Collection が国内12月14日より発売",
    "short": "Kith x MARVEL Aven",
    "price": "Chưa ghi",
-   "level": 2,
-   "note": "",
+   "level": 3,
+   "note": "KITH TOKYO & OSAKA 店舗抽選 8:30〜9:00 集合",
    "resale": "",
    "url": "https://uptodate.tokyo/kith-x-marvel-avengers-doomsday-collection/",
    "q": "Kith x MARVEL Aven",
@@ -2478,6 +2571,242 @@
      "time": "",
      "kind": "release",
      "what": "Kith x MARVEL Avengers: Doomsday Collection が国内12月14日より発売"
+    }
+   ]
+  },
+  {
+   "id": "levis-vintage-clothing-s506xx-1944-jacket",
+   "name": "【人気大戦モデル】Levi’s® Vintage Clothing『S506XX 1944 JACKET RIGID』の再販抽選が国内12月14日より受付【0039S-0000】",
+   "short": "【人気大戦モデル】Levi’s® V",
+   "price": "¥52,800 – ¥56,100",
+   "level": 2,
+   "note": "【人気大戦モデル】Levi’s® Vintage Clothing『S506XX 1944 JACKET RIGID』の再販抽選が国内12月14日より受付【0039S-0000】 / * UPDATE Levi’s公式オンライン WEB抽選 12/14 11:00〜12/15 11:00 / Levi’s公式オンライン WEB抽選 12/14 11:00〜12/15 11:00",
+   "resale": "",
+   "url": "https://uptodate.tokyo/levis-vintage-clothing-s506xx-1944-jacket/",
+   "q": "【人気大戦モデル】Levi’s® V",
+   "events": [
+    {
+     "date": "2026-12-14",
+     "time": "",
+     "kind": "lottery",
+     "what": "【人気大戦モデル】Levi’s® Vintage Clothing『S506XX 1944 JACKET RIGID』の再販抽選が国内12月14日より受付【0039S-0000】"
+    },
+    {
+     "date": "2026-12-15",
+     "time": "11:00",
+     "kind": "lottery",
+     "what": "* UPDATE Levi’s公式オンライン WEB抽選 12/14 11:00〜12/15 11:00"
+    },
+    {
+     "date": "2027-04-26",
+     "time": "23:59",
+     "kind": "lottery",
+     "what": "WAIPER（38〜46サイズ） 【抽選応募期間】2026年4月24日（金）00:00 ～ 2026年4月26日（日）23:59"
+    },
+    {
+     "date": "2027-04-03",
+     "time": "23:59",
+     "kind": "lottery",
+     "what": "H_BEAUTY&YOUTH / United Arrows UAクラブ会員 再販WEB抽選 2026年4月2日（木）12:00 ～ 2026年4月3日（金）23:59"
+    },
+    {
+     "date": "2027-03-25",
+     "time": "23:59",
+     "kind": "lottery",
+     "what": "WAIPER（限定48サイズ） 【抽選応募期間】2026年3月24日（火）00:00 ～ 2026年3月25日（水）23:59"
+    },
+    {
+     "date": "2027-03-29",
+     "time": "23:59",
+     "kind": "lottery",
+     "what": "BINGOYA 再販WEB抽選 3/25〜3/29 23:59"
+    }
+   ]
+  },
+  {
+   "id": "disney-mickey-mouose-ssz-surf-skate-zine",
+   "name": "ディズニー「ミッキーマウス」とSSZ コラボコレクションが2026年 12/18 発売 (Disney MICKEY MOUOSE SURF SKATE ZINE エスエスズィ)",
+   "short": "ディズニー",
+   "price": "¥7,700 – ¥19,800",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ BEAMS オンライン",
+   "resale": "",
+   "url": "https://www.fullress.com/disney-mickey-mouose-ssz-surf-skate-zine/",
+   "q": "ディズニー",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "ディズニー「ミッキーマウス」とSSZ コラボコレクションが2026年 12/18 発売 (Disney MICKEY MOUOSE SURF SKATE ZINE エスエスズィ)"
+    },
+    {
+     "date": "2026-12-14",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-14 【2026年 12/14 発売】NIKE AIR FORCE 1 07 LOW “Black/Challenge Red” (ナイキ エア フォース"
+    }
+   ]
+  },
+  {
+   "id": "nike-air-force-1-07-low-black-challenge-red-fj4146-010",
+   "name": "【2026年 12/14 発売】NIKE AIR FORCE 1 07 LOW “Black/Challenge Red” (ナイキ エア フォース ロー “ブラック/チャレンジレッド”) [FJ4146-010]",
+   "short": "【2026年 12/14 発売】NI",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-air-force-1-07-low-black-challenge-red-fj4146-010/",
+   "q": "【2026年 12/14 発売】NI",
+   "events": [
+    {
+     "date": "2026-12-14",
+     "time": "",
+     "kind": "release",
+     "what": "【2026年 12/14 発売】NIKE AIR FORCE 1 07 LOW “Black/Challenge Red” (ナイキ エア フォース ロー “ブラック/チャレンジレ"
+    },
+    {
+     "date": "2027-02-16",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-14 New Era × “黒×高機能”アパレル「Macqlo」完売続きの別注キャップにMLBモデルが2027年 2/16 発売 (ニューエラ マックロ)"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-14 ディズニー「ミッキーマウス」とSSZ コラボコレクションが2026年 12/18 発売 (Disney MICKEY MOUOSE SURF SKA"
+    }
+   ]
+  },
+  {
+   "id": "new-era-new-era-mlb-packable-cap",
+   "name": "New Era × “黒×高機能”アパレル「Macqlo」完売続きの別注キャップにMLBモデルが2027年 2/16 発売 (ニューエラ マックロ)",
+   "short": "New Era × “黒×高機能”ア",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ Macqlo公式オンラインストア 12/14 10:00~先行予約",
+   "resale": "",
+   "url": "https://www.fullress.com/new-era-new-era-mlb-packable-cap/",
+   "q": "New Era × “黒×高機能”ア",
+   "events": [
+    {
+     "date": "2027-02-16",
+     "time": "",
+     "kind": "release",
+     "what": "New Era × “黒×高機能”アパレル「Macqlo」完売続きの別注キャップにMLBモデルが2027年 2/16 発売 (ニューエラ マックロ)"
+    },
+    {
+     "date": "2026-12-14",
+     "time": "10:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ Macqlo公式オンラインストア 12/14 10:00~先行予約"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "21:00",
+     "kind": "release",
+     "what": "Prev 2026-12-14 HELLO KITTY × yutori「9090girl」コラボアイテムが2026年 12/18 21:00 & 12/19 発売 (ユトリ ナイ"
+    },
+    {
+     "date": "2026-12-14",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-14 【2026年 12/14 発売】NIKE AIR FORCE 1 07 LOW “Black/Challenge Red” (ナイキ エア フォース"
+    }
+   ]
+  },
+  {
+   "id": "black-eye-patch-cup-noodle",
+   "name": "Black Eye Patch x カップヌードル コラボアイテムが2026年 12/16 発売 (ブラック アイ パッチ Cup Noodle)",
+   "short": "Black Eye Patch x ",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ Black Eye Patch オンラインストア 7/22 20:00",
+   "resale": "",
+   "url": "https://www.fullress.com/black-eye-patch-cup-noodle/",
+   "q": "Black Eye Patch x ",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "time": "",
+     "kind": "release",
+     "what": "Black Eye Patch x カップヌードル コラボアイテムが2026年 12/16 発売 (ブラック アイ パッチ Cup Noodle)"
+    },
+    {
+     "date": "2026-12-14",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-13 UNIQLO UT × Harry Potter コラボが海外 2026年 12/14 発売 (ユニクロ ハリーポッター)"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-14 AUTRY × Ron Herman 別注 “Medlite/Brown”が2026年 12/19 発売 (オートリー ロンハーマン)"
+    }
+   ]
+  },
+  {
+   "id": "uniqlo-ut-harry-potter-2026-fw",
+   "name": "UNIQLO UT × Harry Potter コラボが海外 2026年 12/14 発売 (ユニクロ ハリーポッター)",
+   "short": "UNIQLO UT × Harry ",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "販売 抽選情報・販売方法▼ ・ UNIQLO",
+   "resale": "",
+   "url": "https://www.fullress.com/uniqlo-ut-harry-potter-2026-fw/",
+   "q": "UNIQLO UT × Harry ",
+   "events": [
+    {
+     "date": "2026-12-14",
+     "time": "",
+     "kind": "release",
+     "what": "UNIQLO UT × Harry Potter コラボが海外 2026年 12/14 発売 (ユニクロ ハリーポッター)"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-13 Black Eye Patch x カップヌードル コラボアイテムが2026年 12/16 発売 (ブラック アイ パッチ Cup Noodle)"
+    }
+   ]
+  },
+  {
+   "id": "nike-w-air-jordan-1-low-method-of-make-woven-black-sail-ja06",
+   "name": "【2027年 発売予定】NIKE W AIR JORDAN 1 LOW METHOD OF MAKE “Woven/Black/Sail” (ナイキ ウィメンズ エア ジョーダン 1 ロー MM “ メソッドオブメイク/ウーブン/ブラック/セイル”) [JA0695-001/JA0695-100]",
+   "short": "【2027年 発売予定】NIKE W",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-w-air-jordan-1-low-method-of-make-woven-black-sail-ja0695-001-ja0695-100/",
+   "q": "【2027年 発売予定】NIKE W",
+   "events": [
+    {
+     "date": "2026-12-14",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-13 UNIQLO UT × Harry Potter コラボが海外 2026年 12/14 発売 (ユニクロ ハリーポッター)"
+    }
+   ]
+  },
+  {
+   "id": "kith-marvel-avengers-doomsday-collabo-collection-release-inf",
+   "name": "Kith と Marvel が『Avengers: Doomsday』に向けたコラボコレクションを発売",
+   "short": "Kith と Marvel が",
+   "price": "¥13,750 – ¥35,750",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/kith-marvel-avengers-doomsday-collabo-collection-release-info",
+   "q": "Kith と Marvel が",
+   "events": [
+    {
+     "date": "2026-12-14",
+     "time": "",
+     "kind": "release",
+     "what": "Kith と Marvel が『Avengers: Doomsday』に向けたコラボコレクションを発売 〈 Kith （キス）〉と「 Marvel （マーベル）」による最新コラボレ"
     }
    ]
   },
@@ -2582,7 +2911,7 @@
    "short": "Lil Yachty x Nike ",
    "price": "¥21,230",
    "level": 2,
-   "note": "",
+   "note": "KITH APP WEB抽選 12/15 23:59まで / atmosオンライン WEB抽選 12/11 12:00〜12/15 8:59",
    "resale": "",
    "url": "https://uptodate.tokyo/lil-yachty-x-nike-us-force-1-mid-concrete-boys-ja6675-700/",
    "q": "Lil Yachty x Nike ",
@@ -2592,6 +2921,393 @@
      "time": "",
      "kind": "release",
      "what": "Lil Yachty x Nike US Force 1 Mid “Forever I Love Atlanta”が国内12月16日より発売［IW9834-600］"
+    },
+    {
+     "date": "2026-12-15",
+     "time": "23:59",
+     "kind": "lottery",
+     "what": "KITH APP WEB抽選 12/15 23:59まで"
+    }
+   ]
+  },
+  {
+   "id": "new-balance-made-in-japan-991jp",
+   "name": "New Balance『991v1 Lost Proto Made in Japan』が国内12月15日より発売 ［M9915ZP］",
+   "short": "New Balance",
+   "price": "¥86,900",
+   "level": 3,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/new-balance-made-in-japan-991jp/",
+   "q": "New Balance",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "time": "",
+     "kind": "release",
+     "what": "New Balance『991v1 Lost Proto Made in Japan』が国内12月15日より発売 ［M9915ZP］"
+    }
+   ]
+  },
+  {
+   "id": "hello-kitty-yutori-9090girl-2nd",
+   "name": "HELLO KITTY × yutori「9090girl」コラボアイテムが2026年 12/18 21:00 & 12/19 発売 (ユトリ ナインティナインティ ハローキティ)",
+   "short": "HELLO KITTY × yuto",
+   "price": "¥2,300 – ¥15,900",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ YZ store 9090girl 12/18 21:00",
+   "resale": "",
+   "url": "https://www.fullress.com/hello-kitty-yutori-9090girl-2nd/",
+   "q": "HELLO KITTY × yuto",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "21:00",
+     "kind": "release",
+     "what": "HELLO KITTY × yutori「9090girl」コラボアイテムが2026年 12/18 21:00 & 12/19 発売 (ユトリ ナインティナインティ ハローキティ)"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "21:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ YZ store 9090girl 12/18 21:00"
+    },
+    {
+     "date": "2026-12-15",
+     "time": "12:00",
+     "kind": "release",
+     "what": "Prev 2026-12-14 LINKIN PARK × Dickies コラボコレクションが2026年 12/15 12:00 発売 (リンキン・パーク ディッキーズ)"
+    },
+    {
+     "date": "2027-02-16",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-14 New Era × “黒×高機能”アパレル「Macqlo」完売続きの別注キャップにMLBモデルが2027年 2/16 発売 (ニューエラ マックロ)"
+    }
+   ]
+  },
+  {
+   "id": "linkin-park-dickies",
+   "name": "LINKIN PARK × Dickies コラボコレクションが2026年 12/15 12:00 発売 (リンキン・パーク ディッキーズ)",
+   "short": "LINKIN PARK × Dick",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ LINKIN PARK",
+   "resale": "",
+   "url": "https://www.fullress.com/linkin-park-dickies/",
+   "q": "LINKIN PARK × Dick",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "time": "12:00",
+     "kind": "release",
+     "what": "LINKIN PARK × Dickies コラボコレクションが2026年 12/15 12:00 発売 (リンキン・パーク ディッキーズ)"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-14 【BILLY’S EXCLUSIVE・2026年 12/18 発売】PUMA H-STREET ELASTIC “Black/Chocolate” "
+    }
+   ]
+  },
+  {
+   "id": "puma-h-street-elastic-black-chocolate-410802-01-410802-02",
+   "name": "【BILLY’S EXCLUSIVE・2026年 12/18 発売】PUMA H-STREET ELASTIC “Black/Chocolate” (ビリーズ プーマ エイチストリート エラスティック “ブラック/チョコレート”) [410802-01/410802-02]",
+   "short": "【BILLY’S EXCLUSIVE",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ BILLY’S ENT 12/18 00:00 (発売前まで予約可能)",
+   "resale": "",
+   "url": "https://www.fullress.com/puma-h-street-elastic-black-chocolate-410802-01-410802-02/",
+   "q": "【BILLY’S EXCLUSIVE",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "【BILLY’S EXCLUSIVE・2026年 12/18 発売】PUMA H-STREET ELASTIC “Black/Chocolate” (ビリーズ プーマ エイチストリ"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "00:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ BILLY’S ENT 12/18 00:00 (発売前まで予約可能)"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-14 【2027年 1/1 発売予定】New Balance U983 7DI “Bright Blue” (ニューバランス) [U9837DI]"
+    },
+    {
+     "date": "2026-12-15",
+     "time": "12:00",
+     "kind": "release",
+     "what": "Next 2026-12-14 LINKIN PARK × Dickies コラボコレクションが2026年 12/15 12:00 発売 (リンキン・パーク ディッキーズ)"
+    }
+   ]
+  },
+  {
+   "id": "linkin-park-x-dickies",
+   "name": "LINKIN PARK × Dickies の初コラボが登場",
+   "short": "LINKIN PARK × Dick",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/linkin-park-x-dickies/",
+   "q": "LINKIN PARK × Dick",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "time": "12:00",
+     "kind": "release",
+     "what": "ジャケット、ワークシャツ、フーディー、Tシャツ、874ワークパンツ、ソックスの全6カテゴリーを取り揃えます。 日本国内では、2026年12月15日（火）12:00より LINKIN"
+    }
+   ]
+  },
+  {
+   "id": "levis-vintage-clothing-s506xx-1944-jacket-0039s0000",
+   "name": "Levi’s® Vintage Clothing『S506XX 1944 JACKET 大戦モデル』の公式WEB再抽選が開始",
+   "short": "Levi’s® Vintage Cl",
+   "price": "¥56,100",
+   "level": 2,
+   "note": "Levi’s® Vintage Clothing『S506XX 1944 JACKET 大戦モデル』の公式WEB再抽選が開始 / Levi’s® Vintage Clothing『S506XX 1944 JACKET 大戦モデル』の公式WEB再抽選が開始 / ・Levi’s® [WEB抽選 12/14 11:00～12/15 11:00]",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/levis-vintage-clothing-s506xx-1944-jacket-0039s0000/",
+   "q": "Levi’s® Vintage Cl",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "time": "11:00",
+     "kind": "lottery",
+     "what": "販売店舗、オンライン一覧 ・Levi’s® [WEB抽選 12/14 11:00～12/15 11:00]"
+    }
+   ]
+  },
+  {
+   "id": "linkin-park-dickies-collaboration-hybrid-theory",
+   "name": "LINKIN PARK x Dickies が初のコラボコレクションを発表 ── 『Hybrid Theory』の時代から続くワードローブ",
+   "short": "LINKIN PARK x Dick",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/linkin-park-dickies-collaboration-hybrid-theory",
+   "q": "LINKIN PARK x Dick",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "time": "12:00",
+     "kind": "release",
+     "what": "コラボについて、バンドメンバーのMike ShinodaとJoe Hahnは、〈Dickies〉が『Hybrid Theory』の頃からバンドの定番ワードローブだったことに触れ、長"
+    }
+   ]
+  },
+  {
+   "id": "adidas-basketball-yuki-kawamura-crazy-energy-japan-pe-info",
+   "name": "河村勇輝の初プレーヤーエディションが adidas から登場 ── 高校時代のチームカラーをまとった Crazy Energy Japan PE",
+   "short": "河村勇輝の初プレーヤーエディションが",
+   "price": "¥16,500",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/adidas-basketball-yuki-kawamura-crazy-energy-japan-pe-info",
+   "q": "河村勇輝の初プレーヤーエディションが",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "time": "",
+     "kind": "release",
+     "what": "シューズの機能面では、日本のプレーヤー向けに開発されたジャパンマイクロフィットラストが足全体のフィット感をサポート。フルレングスのトルションプレートが安定性と推進力をもたらし、高反"
+    }
+   ]
+  },
+  {
+   "id": "palace-skateboards-x-winmau-holiday-26-week4",
+   "name": "PALACE SKATEBOARDS x THE NORTH FACE PURPLE LABEL / WINMAU “HOLIDAY 26” Week4 が国内12月19日より発売",
+   "short": "PALACE SKATEBOARDS",
+   "price": "¥15,400 – ¥121,000",
+   "level": 2,
+   "note": "* nanamicaオンライン WEB抽選 12/14 18:00〜12/16 14:59 / *nanamica直営店では12/19は来店予約（ WEB抽選 12/14 18:00〜12/16 14:59）が必須 / ※上記nanamica直営店では12/19は来店予約（ WEB抽選 12/14 18:00〜12/16 14:59）が必要",
+   "resale": "",
+   "url": "https://uptodate.tokyo/palace-skateboards-x-winmau-holiday-26-week4/",
+   "q": "PALACE SKATEBOARDS",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "PALACE SKATEBOARDS x THE NORTH FACE PURPLE LABEL / WINMAU “HOLIDAY 26” Week4 が国内12月19日より発売"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "14:59",
+     "kind": "lottery",
+     "what": "* nanamicaオンライン WEB抽選 12/14 18:00〜12/16 14:59"
+    }
+   ]
+  },
+  {
+   "id": "the-north-face-purple-label-palace-skateboards-2026-fw",
+   "name": "【日本限定・2026年 12/19 発売】THE NORTH FACE Purple Label x Palace Skateboards 2026 FW (ザ・ノース・フェイス パープルレーベル パレス スケートボード)",
+   "short": "【日本限定・2026年 12/19 ",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ PALACE / ・ nanamica代官山/福岡/神戸 入店web抽選 12/14 18:00〜12/16 14:59 / ・ nanamica ONLINE STORE web抽選 12/14 18:00〜12/16 14:59",
+   "resale": "",
+   "url": "https://www.fullress.com/the-north-face-purple-label-palace-skateboards-2026-fw/",
+   "q": "【日本限定・2026年 12/19 ",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "【日本限定・2026年 12/19 発売】THE NORTH FACE Purple Label x Palace Skateboards 2026 FW (ザ・ノース・フェイス "
+    },
+    {
+     "date": "2026-12-16",
+     "time": "14:59",
+     "kind": "lottery",
+     "what": "・ nanamica代官山/福岡/神戸 入店web抽選 12/14 18:00〜12/16 14:59"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-14 XLARGEのブランド35周年を記念し、ZOZOTOWN限定アイテムが2026年 12/17 発売 (エクストララージ ゾゾタウン)"
+    },
+    {
+     "date": "2026-12-25",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-14 GDC × Anti Social Social Club 日本企画 コラボアイテムが2026年 12/25 発売 (ジーディーシー アンチ ソーシ"
+    }
+   ]
+  },
+  {
+   "id": "autry-ron-herman-medlite-brown",
+   "name": "AUTRY × Ron Herman 別注 “Medlite/Brown”が2026年 12/19 発売 (オートリー ロンハーマン)",
+   "short": "AUTRY × Ron Herman",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ Ron Herman",
+   "resale": "",
+   "url": "https://www.fullress.com/autry-ron-herman-medlite-brown/",
+   "q": "AUTRY × Ron Herman",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "AUTRY × Ron Herman 別注 “Medlite/Brown”が2026年 12/19 発売 (オートリー ロンハーマン)"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-13 Black Eye Patch x カップヌードル コラボアイテムが2026年 12/16 発売 (ブラック アイ パッチ Cup Noodle)"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-14 【2027年 1/1 発売予定】New Balance U983 7DI “Bright Blue” (ニューバランス) [U9837DI]"
+    }
+   ]
+  },
+  {
+   "id": "palace-x-the-north-face-purple-label-26fw",
+   "name": "PALACE × THE NORTH FACE PURPLE LABEL の日本限定カプセルコレクション第3弾が登場",
+   "short": "PALACE × THE NORTH",
+   "price": "¥7,260 – ¥79,200",
+   "level": 3,
+   "note": "※抽選販売となります。 / ・nanamica 直営店 [WEB抽選 12/14 18:00〜12/16 14:59] / ・nanamica オンラインストア [WEB抽選 12/14 18:00〜12/16 14:59]",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/palace-x-the-north-face-purple-label-26fw/",
+   "q": "PALACE × THE NORTH",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "すべてのアイテムには両ブランドのロゴを配し、今回のコラボレーションを象徴するとともに、THE NORTH FACE Purple LabelとPALACE SKATEBOARDS、"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "14:59",
+     "kind": "lottery",
+     "what": "販売店舗・オンライン一覧 ・nanamica 直営店 [WEB抽選 12/14 18:00〜12/16 14:59]"
+    },
+    {
+     "date": "2026-12-20",
+     "time": "",
+     "kind": "release",
+     "what": "おすすめ記事 PALACE × THE NORTH FACE PURPLE LABEL の日本限定コレクション第2弾が12月20日(土)発売"
+    }
+   ]
+  },
+  {
+   "id": "blackeyepatch-x-cupnoodle",
+   "name": "BlackEyePatch × カップヌードル のコラボアイテムが発表",
+   "short": "BlackEyePatch × カッ",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "「取扱注意」ソックスが当たる抽選応募も実施",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/blackeyepatch-x-cupnoodle/",
+   "q": "BlackEyePatch × カッ",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "time": "",
+     "kind": "release",
+     "what": "カップヌードルの特徴的なタイポグラフィを取り入れたオリジナルロゴをはじめ、両者のアイコニックなデザインを融合させたグラフィックを、ジャケット、フーディー、スウェット、ロングスリーブ"
+    },
+    {
+     "date": "2027-06-12",
+     "time": "",
+     "kind": "release",
+     "what": "NIKE SWIM Exclusive for URBAN RESEARCH DOORS 26SSの先行予約が開始 CASETiFY × エヴァンゲリオン によるコラボ第2弾の新作"
+    }
+   ]
+  },
+  {
+   "id": "awich-kohjiya-t-pablow-bigger-than-big-new-music-release",
+   "name": "Awich、Kohjiya、T-Pablow による新曲 “Bigger Than Big” が12月16日にリリース",
+   "short": "Awich、Kohjiya、T-Pa",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/awich-kohjiya-t-pablow-bigger-than-big-new-music-release",
+   "q": "Awich、Kohjiya、T-Pa",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "time": "",
+     "kind": "release",
+     "what": "Awich、Kohjiya、T-Pablow による新曲 “Bigger Than Big” が12月16日にリリース"
+    }
+   ]
+  },
+  {
+   "id": "lil-yachty-nike-us-force-1-mid-forever-i-love-atlanta-iw9834",
+   "name": "Lil Yachty と Nike が再タッグ ── “Forever I Love Atlanta” と名付けられた Us Force 1 Mid が登場",
+   "short": "Lil Yachty と Nike ",
+   "price": "¥21,230",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/lil-yachty-nike-us-force-1-mid-forever-i-love-atlanta-iw9834-600-release-info",
+   "q": "Lil Yachty と Nike ",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "time": "",
+     "kind": "release",
+     "what": "概要 リル・ヨッティ（Lil Yachty）と〈Nike（ナイキ）〉によるコラボシューズ US Force 1 Mid “Concrete Boys/Blue/Red” が、202"
     }
    ]
   },
@@ -2679,9 +3395,9 @@
   },
   {
    "id": "homerun-x-nike-air-trainer-sc-low-iv5571-001",
-   "name": "HOMERUN x Nike Air Trainer SC Low が12月17日より発売［IV5571-001］",
+   "name": "HOMERUN x Nike Air Trainer SC Low & コラボアパレルが国内12月17日より発売［IV5571-001］",
    "short": "HOMERUN x Nike Air",
-   "price": "¥17,820",
+   "price": "¥8,800 – ¥20,900",
    "level": 3,
    "note": "",
    "resale": "",
@@ -2692,7 +3408,69 @@
      "date": "2026-12-17",
      "time": "",
      "kind": "release",
-     "what": "HOMERUN x Nike Air Trainer SC Low が12月17日より発売［IV5571-001］"
+     "what": "HOMERUN x Nike Air Trainer SC Low & コラボアパレルが国内12月17日より発売［IV5571-001］"
+    }
+   ]
+  },
+  {
+   "id": "xlarge-35th-zozotown",
+   "name": "XLARGEのブランド35周年を記念し、ZOZOTOWN限定アイテムが2026年 12/17 発売 (エクストララージ ゾゾタウン)",
+   "short": "XLARGEのブランド35周年を記念",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ ZOZOTOWN",
+   "resale": "",
+   "url": "https://www.fullress.com/xlarge-35th-zozotown/",
+   "q": "XLARGEのブランド35周年を記念",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "time": "",
+     "kind": "release",
+     "what": "XLARGEのブランド35周年を記念し、ZOZOTOWN限定アイテムが2026年 12/17 発売 (エクストララージ ゾゾタウン)"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-14 【2026年 12/18 発売】CONVERSE ONE STAR AGED SUEDE AG “Cyan/Cacao” (コンバース ワンスター "
+    },
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-14 【日本限定・2026年 12/19 発売】THE NORTH FACE Purple Label x Palace Skateboards 2026"
+    }
+   ]
+  },
+  {
+   "id": "converse-one-star-aged-suede-ag-cyan-cacao-33703720-33703721",
+   "name": "【2026年 12/18 発売】CONVERSE ONE STAR AGED SUEDE AG “Cyan/Cacao” (コンバース ワンスター　エイジド　スエード) [33703720/33703721]",
+   "short": "【2026年 12/18 発売】CO",
+   "price": "¥18,150",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ BILLY’S ENT 12/18 00:00 (発売前まで予約可能)",
+   "resale": "",
+   "url": "https://www.fullress.com/converse-one-star-aged-suede-ag-cyan-cacao-33703720-33703721/",
+   "q": "【2026年 12/18 発売】CO",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "【2026年 12/18 発売】CONVERSE ONE STAR AGED SUEDE AG “Cyan/Cacao” (コンバース ワンスター エイジド スエード) [3370"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "00:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ BILLY’S ENT 12/18 00:00 (発売前まで予約可能)"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-14 XLARGEのブランド35周年を記念し、ZOZOTOWN限定アイテムが2026年 12/17 発売 (エクストララージ ゾゾタウン)"
     }
    ]
   },
@@ -2778,6 +3556,94 @@
    ]
   },
   {
+   "id": "freaks-store-x-marvel-avengers-doomsday-collection",
+   "name": "FREAK’S STORE x MARVEL Avengers: Doomsday Collection が国内12月18日より発売",
+   "short": "FREAK’S STORE x MA",
+   "price": "¥8,800",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/freaks-store-x-marvel-avengers-doomsday-collection/",
+   "q": "FREAK’S STORE x MA",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "FREAK’S STORE x MARVEL Avengers: Doomsday Collection が国内12月18日より発売"
+    }
+   ]
+  },
+  {
+   "id": "gu-rokh-2027-ss",
+   "name": "GU × rokh 2027 SS コラボコレクションが1月下旬 順次発売 (ジーユー ロク 2027年 春夏)",
+   "short": "GU × rokh 2027 SS ",
+   "price": "¥2,990 – ¥4,990",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ GU",
+   "resale": "",
+   "url": "https://www.fullress.com/gu-rokh-2027-ss/",
+   "q": "GU × rokh 2027 SS ",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "12:00",
+     "kind": "release",
+     "what": "Prev 2026-12-14 FREAK’S STORE × MARVEL 2026 FW “Avengers Doomsday 3型 & マーベルキャラ 7型”が12/18 1"
+    }
+   ]
+  },
+  {
+   "id": "new-balance-u983-7di-u9837di-bright-blue",
+   "name": "【2027年 1/1 発売予定】New Balance U983 7DI “Bright Blue” (ニューバランス) [U9837DI]",
+   "short": "【2027年 1/1 発売予定】Ne",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ニューバランス公式オンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/new-balance-u983-7di-u9837di-bright-blue/",
+   "q": "【2027年 1/1 発売予定】Ne",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 1/1 発売予定】New Balance U983 7DI “Bright Blue” (ニューバランス) [U9837DI]"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-14 AUTRY × Ron Herman 別注 “Medlite/Brown”が2026年 12/19 発売 (オートリー ロンハーマン)"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-14 【BILLY’S EXCLUSIVE・2026年 12/18 発売】PUMA H-STREET ELASTIC “Black/Chocolate” "
+    }
+   ]
+  },
+  {
+   "id": "ssz-mickey-mouse-holiday-26",
+   "name": "SSZ × ミッキーマウス の2026年ホリデーコレクションが登場",
+   "short": "SSZ × ミッキーマウス の202",
+   "price": "¥7,700 – ¥19,800",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/ssz-mickey-mouse-holiday-26/",
+   "q": "SSZ × ミッキーマウス の202",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "今年のクリスマスは、ミッキーと一緒に特別な時間を過ごしてみませんか？ SSZ × ミッキーマウス コレクションは、2026年12月18日（金）よりビームス 原宿、ビームス ジャパン"
+    }
+   ]
+  },
+  {
    "id": "human-made-nagoya",
    "name": "【抽選開始】HUMAN MADE® 名古屋 の詳細が発表",
    "short": "【抽選開始】HUMAN MADE® ",
@@ -2805,25 +3671,6 @@
      "time": "",
      "kind": "release",
      "what": "HUMAN MADE® × VERDY の新作コラボコレクションが韓国限定で6月13日(土)に発売予定"
-    }
-   ]
-  },
-  {
-   "id": "palace-skateboards-x-winmau-holiday-26-week4",
-   "name": "PALACE SKATEBOARDS x WINMAU “HOLIDAY 26” Week4 が国内12月19日より発売",
-   "short": "PALACE SKATEBOARDS",
-   "price": "Chưa ghi",
-   "level": 2,
-   "note": "",
-   "resale": "",
-   "url": "https://uptodate.tokyo/palace-skateboards-x-winmau-holiday-26-week4/",
-   "q": "PALACE SKATEBOARDS",
-   "events": [
-    {
-     "date": "2026-12-19",
-     "time": "",
-     "kind": "release",
-     "what": "PALACE SKATEBOARDS x WINMAU “HOLIDAY 26” Week4 が国内12月19日より発売"
     }
    ]
   },
@@ -2885,6 +3732,81 @@
    ]
   },
   {
+   "id": "bape-x-blackpink-lisa",
+   "name": "BAPE® × BLACKPINK LISA の発売日が決定",
+   "short": "BAPE® × BLACKPINK ",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/bape-x-blackpink-lisa/",
+   "q": "BAPE® × BLACKPINK ",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "パステル調のピンクやライトブルー、定番のブラック・ホワイトなど幅広いカラーで展開されます。 BAPE® × BLACKPINK LISA コレクションは、2026年12月19日（土"
+    },
+    {
+     "date": "2027-04-29",
+     "time": "",
+     "kind": "release",
+     "what": "©SAINT M×××××× 2026年春夏コレクション 2nd Drop の先行予約が開始 A BATHING APE®︎ × COMME des GARÇONS の2026年春"
+    }
+   ]
+  },
+  {
+   "id": "invincible-x-vans-premium-authentic-vn00111mccz",
+   "name": "INVINCIBLE® x Vans Premium LX Authentic “Crash Work”が国内12月19日より発売 ［VN00111MCCZ］",
+   "short": "INVINCIBLE® x Vans",
+   "price": "¥17,600",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/invincible-x-vans-premium-authentic-vn00111mccz/",
+   "q": "INVINCIBLE® x Vans",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "INVINCIBLE® x Vans Premium LX Authentic “Crash Work”が国内12月19日より発売 ［VN00111MCCZ］"
+    }
+   ]
+  },
+  {
+   "id": "gdc-anti-social-social-club-japan-exclusive-1st",
+   "name": "GDC × Anti Social Social Club 日本企画 コラボアイテムが2026年 12/25 発売 (ジーディーシー アンチ ソーシャル ソーシャル クラブ)",
+   "short": "GDC × Anti Social ",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ Anti Social Sicial Club (JP) 12/25 21:00",
+   "resale": "",
+   "url": "https://www.fullress.com/gdc-anti-social-social-club-japan-exclusive-1st/",
+   "q": "GDC × Anti Social ",
+   "events": [
+    {
+     "date": "2026-12-25",
+     "time": "",
+     "kind": "release",
+     "what": "GDC × Anti Social Social Club 日本企画 コラボアイテムが2026年 12/25 発売 (ジーディーシー アンチ ソーシャル ソーシャル クラブ)"
+    },
+    {
+     "date": "2026-12-25",
+     "time": "21:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ Anti Social Sicial Club (JP) 12/25 21:00"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-14 【日本限定・2026年 12/19 発売】THE NORTH FACE Purple Label x Palace Skateboards 2026"
+    }
+   ]
+  },
+  {
    "id": "nike-air-more-uptempo-30th-anniversary-ix8627-010",
    "name": "ピッペンの名を冠した30周年記念モデル Nike Air More Uptempo “30th Anniversary”が12月23日より発売予定 ［IX8627-010］",
    "short": "ピッペンの名を冠した30周年記念モデ",
@@ -2922,6 +3844,69 @@
     }
    ],
    "manual": true
+  },
+  {
+   "id": "nike-kobe-6-protro-coals",
+   "name": "Nike Kobe 6 Protro “Coals”が国内12月25日より発売［IO6261-001］",
+   "short": "Nike Kobe 6 Protro",
+   "price": "¥26,950",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/nike-kobe-6-protro-coals/",
+   "q": "Nike Kobe 6 Protro",
+   "events": [
+    {
+     "date": "2026-12-25",
+     "time": "",
+     "kind": "release",
+     "what": "Nike Kobe 6 Protro “Coals”が国内12月25日より発売［IO6261-001］"
+    }
+   ]
+  },
+  {
+   "id": "anti-social-social-club-launch-in-japan-2026",
+   "name": "Anti Social Social Club 日本展開の第1弾アイテムが登場",
+   "short": "Anti Social Social",
+   "price": "¥5,500 – ¥19,800",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/anti-social-social-club-launch-in-japan-2026/",
+   "q": "Anti Social Social",
+   "events": [
+    {
+     "date": "2026-12-25",
+     "time": "",
+     "kind": "release",
+     "what": "日本市場におけるクリエイティブディレクターに、スタイリスト・フォトグラファーとしても活躍し、ストリートカルチャーを背景に独自のグラフィック表現を追求してきた熊谷隆志が就任。 その第"
+    },
+    {
+     "date": "2027-04-17",
+     "time": "",
+     "kind": "release",
+     "what": "おすすめ記事 WTAPS 2026年春夏コレクション WEEK7 が4月17日(金)に発売予定"
+    }
+   ]
+  },
+  {
+   "id": "anti-social-social-club-launch-in-japan-gdc-collaboration-in",
+   "name": "ANTI SOCIAL SOCIAL CLUB が日本展開を本格始動 ── 熊谷隆志を迎え GDC とのコラボコレクションを発売",
+   "short": "ANTI SOCIAL SOCIAL",
+   "price": "¥5,500 – ¥19,800",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/anti-social-social-club-launch-in-japan-gdc-collaboration-info",
+   "q": "ANTI SOCIAL SOCIAL",
+   "events": [
+    {
+     "date": "2026-12-25",
+     "time": "21:00",
+     "kind": "release",
+     "what": "また、同日には本国で展開されている人気アイテムをベースにした日本企画のインラインも登場。ブランドを象徴するウェーブロゴをあしらったスウェット（16,500円）やフーディー（17,6"
+    }
+   ]
   },
   {
    "id": "uniqlo-theory-2027-ss",
