@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 01:16",
+ "updated": "2026-12-16 18:58",
  "items": [
   {
    "id": "jjjjound-x-hanwag-lhasa-2",
@@ -546,11 +546,11 @@
   },
   {
    "id": "timberland-x-fragment-6inch-premium-boots",
-   "name": "Timberland x FRAGMENT 初コラボ『6inch Premium Boots & 3-Eye Classic Lug』が国内12月10日／12月12日／12月14日より発売 ［TB0A5RNWEQ4 / TB0A5RNW07F / TB0A5N5UW02］",
+   "name": "Timberland x FRAGMENT 初コラボ『6inch Premium Boots & 3-Eye Classic Lug』が国内12月10日／12月14日／12月16日より発売 ［TB0A5RNWEQ4 / TB0A5RNW07F / TB0A5N5UW02］",
    "short": "Timberland x FRAGM",
    "price": "¥41,800",
    "level": 3,
-   "note": "Timberland 公式オンラインストア（WEB抽選 12/14 10:00〜12/16 9:59） / COVERCHORD Nakameguro（ ブーツ / シューズ ） WEB抽選 12/12 11:00〜12/12 23:59",
+   "note": "Timberland 公式オンラインストア（WEB抽選 12/14 10:00〜12/16 9:59） / COVERCHORD Nakameguro（ ブーツ / シューズ ） WEB抽選 12/12 11:00〜12/12 23:59 / Kith Tokyo／ KITH APP WEB抽選 12/13 23:59まで",
    "resale": "",
    "url": "https://uptodate.tokyo/timberland-x-fragment-6inch-premium-boots/",
    "q": "Timberland x FRAGM",
@@ -559,19 +559,13 @@
      "date": "2026-12-10",
      "time": "",
      "kind": "release",
-     "what": "Timberland x FRAGMENT 初コラボ『6inch Premium Boots & 3-Eye Classic Lug』が国内12月10日／12月12日／12月14日"
+     "what": "Timberland x FRAGMENT 初コラボ『6inch Premium Boots & 3-Eye Classic Lug』が国内12月10日／12月14日／12月16日"
     },
     {
      "date": "2026-12-16",
      "time": "",
      "kind": "release",
-     "what": "* UPDATE V.A. OSAKAでの発売日は当初12月16日（水）と プレスリリース で発表されたものの、 Timberland公式サイト にて12月12日（土）と発表。"
-    },
-    {
-     "date": "2026-12-12",
-     "time": "",
-     "kind": "release",
-     "what": "12月12日（土）発売： V.A. OSAKA"
+     "what": "12月16日（水）発売： V.A. OSAKA"
     },
     {
      "date": "2026-12-14",
@@ -590,6 +584,12 @@
      "time": "23:59",
      "kind": "lottery",
      "what": "Timberland一部直営店（各店整理券配布時間記載 / 事前会員登録必須） COVERCHORD Nakameguro（ ブーツ / シューズ ） WEB抽選 12/12 11"
+    },
+    {
+     "date": "2026-12-13",
+     "time": "23:59",
+     "kind": "lottery",
+     "what": "Kith Tokyo／ KITH APP WEB抽選 12/13 23:59まで"
     }
    ]
   },
@@ -614,26 +614,26 @@
   },
   {
    "id": "action-bronson-x-new-balance-2811-raindance-juice-juice-u281",
-   "name": "Action Bronson x New Balance『2811 “Raindance” & “Juice Juice”』が国内12月16日より発売［U28111IV / U28118NQ］",
-   "short": "Action Bronson x N",
+   "name": "Action Bronson BAKLAVA x New Balance『2811 “Raindance” & “Juice Juice”』が国内12月16日より発売［U28111IV / U28118NQ］",
+   "short": "Action Bronson BAK",
    "price": "¥26,950",
    "level": 3,
    "note": "KITH APP WEB抽選 12/15 23:59まで",
    "resale": "",
    "url": "https://uptodate.tokyo/action-bronson-x-new-balance-2811-raindance-juice-juice-u28111iv-u28118nq/",
-   "q": "Action Bronson x N",
+   "q": "Action Bronson BAK",
    "events": [
     {
      "date": "2026-12-16",
      "time": "",
      "kind": "release",
-     "what": "Action Bronson x New Balance『2811 “Raindance” & “Juice Juice”』が国内12月16日より発売［U28111IV / U28"
+     "what": "Action Bronson BAKLAVA x New Balance『2811 “Raindance” & “Juice Juice”』が国内12月16日より発売［U28111"
     },
     {
      "date": "2026-12-10",
      "time": "",
      "kind": "release",
-     "what": "アクション・ブロンソン x ニューバランス コラボスニーカー『2811』に新色“レインダンス” & “ジュースジュース”が登場。［U28111IV / U28118NQ］ ニューヨ"
+     "what": "アクション・ブロンソン バクラヴァ x ニューバランス コラボスニーカー『2811』に新色“レインダンス” & “ジュースジュース”が登場。［U28111IV / U28118NQ"
     },
     {
      "date": "2026-12-15",
@@ -3730,6 +3730,82 @@
    ]
   },
   {
+   "id": "pearly-gates-x-adidas-coursecup-le",
+   "name": "PEARLY GATES x adidas 12星座の世界を纏ったゴルフシューズ『Coursecup LE』が国内発売開始 ［LB8588］",
+   "short": "PEARLY GATES x adi",
+   "price": "¥41,800",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/pearly-gates-x-adidas-coursecup-le/",
+   "q": "PEARLY GATES x adi",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "time": "",
+     "kind": "release",
+     "what": "パーリーゲイツ x アディダス 新作コラボゴルフシューズ『コースカップ LE』が登場。［LB8588］ 「もっと気軽にもっと楽しくゴルフをしよう」をコンセプトに、トレンド感と機能性"
+    }
+   ]
+  },
+  {
+   "id": "journal-standard-26fw-lamb-dad-leather-jacket",
+   "name": "JOURNAL STANDARD 26FW『ラム ダッド レザー ジャケット』がオンライン販売開始",
+   "short": "JOURNAL STANDARD 2",
+   "price": "¥49,500",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/journal-standard-26fw-lamb-dad-leather-jacket/",
+   "q": "JOURNAL STANDARD 2",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "time": "",
+     "kind": "release",
+     "what": "スタイルコード：26011600206030 発売日：2026年12月16日（水）"
+    }
+   ]
+  },
+  {
+   "id": "journal-standard-relume-26fw-wool-mix-tweed-bal-collar-coat",
+   "name": "JOURNAL STANDARD relume 26FW『ウールミックス ツイード バルカラーコート』がオンライン販売開始",
+   "short": "JOURNAL STANDARD r",
+   "price": "¥30,800",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/journal-standard-relume-26fw-wool-mix-tweed-bal-collar-coat/",
+   "q": "JOURNAL STANDARD r",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "time": "",
+     "kind": "release",
+     "what": "スタイルコード：26020464012040 発売日：2026年12月16日（水）"
+    }
+   ]
+  },
+  {
+   "id": "guess-jeans-guns-n-roses-appetite-for-destruction-collaborat",
+   "name": "GUESS JEANS が伝説的ロックバンド Guns N' Roses とタッグ ── サンセット・ストリップの反骨精神を映したカプセルコレクション",
+   "short": "GUESS JEANS が伝説的ロッ",
+   "price": "¥5,390 – ¥39,490",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/guess-jeans-guns-n-roses-appetite-for-destruction-collaboration-collection-info",
+   "q": "GUESS JEANS が伝説的ロッ",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "time": "11:00",
+     "kind": "release",
+     "what": "さらに、下げ札とラベルには、〈GUESS JEANS〉のトライアングルロゴとGuns N' Rosesの弾丸ロゴを組み合わせたコラボレーション限定デザインを採用。バンドのアーカイブ"
+    }
+   ]
+  },
+  {
    "id": "new-balance-made-in-usa-2026aw-drop7-info",
    "name": "New Balance “MADE in USA” 2026年秋冬コレクションのラストを飾る DROP7 が発売",
    "short": "New Balance “MADE ",
@@ -4104,6 +4180,25 @@
    ]
   },
   {
+   "id": "stranger-things-x-wrangler-x-by-united-arrows",
+   "name": "Stranger Things × Wrangler × B&Y UNITED ARROWS “10周年記念コレクション” が12月17日(木)発売予定",
+   "short": "Stranger Things × ",
+   "price": "¥35,750 – ¥58,080",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/stranger-things-x-wrangler-x-by-united-arrows/",
+   "q": "Stranger Things × ",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "time": "",
+     "kind": "release",
+     "what": "Stranger Things × Wrangler × B&Y UNITED ARROWS “10周年記念コレクション” が12月17日(木)発売予定"
+    }
+   ]
+  },
+  {
    "id": "studio-nicholson-x-asics-hypersync",
    "name": "Studio Nicholson x ASICS HYPERSYNC™が国内12月18日／12月22日より発売 ［1203B280.001 / 1203B280.020］",
    "short": "Studio Nicholson x",
@@ -4335,6 +4430,257 @@
    ]
   },
   {
+   "id": "invincible-x-vans-premium-authentic-vn00111mccz",
+   "name": "INVINCIBLE® x Vans Premium LX Authentic “Crash Work”が国内12月19日より発売 ［VN00111MCCZ］",
+   "short": "INVINCIBLE® x Vans",
+   "price": "¥17,600",
+   "level": 2,
+   "note": "KITH APP WEB抽選 12/18 23:59まで",
+   "resale": "",
+   "url": "https://uptodate.tokyo/invincible-x-vans-premium-authentic-vn00111mccz/",
+   "q": "INVINCIBLE® x Vans",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "INVINCIBLE® x Vans Premium LX Authentic “Crash Work”が国内12月19日より発売 ［VN00111MCCZ］"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "23:59",
+     "kind": "lottery",
+     "what": "KITH APP WEB抽選 12/18 23:59まで"
+    }
+   ]
+  },
+  {
+   "id": "new-era-x-journal-standard-26aw-italia",
+   "name": "New Era® x JOURNAL STANDARD 26AW イタリア製テキスタイルを使用した別注キャップが国内12月18日より順次発売",
+   "short": "New Era® x JOURNAL",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/new-era-x-journal-standard-26aw-italia/",
+   "q": "New Era® x JOURNAL",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "New Era® x JOURNAL STANDARD 26AW イタリア製テキスタイルを使用した別注キャップが国内12月18日より順次発売"
+    }
+   ]
+  },
+  {
+   "id": "nike-studio-fleece-apparel-collection",
+   "name": "NIKE STUDIO FLEECE “Apparel Collection”が2026年 12/22 発売 (ナイキ スタジオ フリース アパレルコレクション)",
+   "short": "NIKE STUDIO FLEECE",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ SNKRS 12/22 9:00",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-studio-fleece-apparel-collection/",
+   "q": "NIKE STUDIO FLEECE",
+   "events": [
+    {
+     "date": "2026-12-22",
+     "time": "",
+     "kind": "release",
+     "what": "NIKE STUDIO FLEECE “Apparel Collection”が2026年 12/22 発売 (ナイキ スタジオ フリース アパレルコレクション)"
+    },
+    {
+     "date": "2026-12-22",
+     "time": "9:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ SNKRS 12/22 9:00"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-16 【2026年 12/18 発売】NIKE W AIR JORDAN 1 LOW BROOKLYN V3 “Black/Gunmetal” (ナイキ "
+    }
+   ]
+  },
+  {
+   "id": "nike-w-air-jordan-1-low-brooklyn-v3-black-gunmetal-iq4927-00",
+   "name": "【2026年 12/18 発売】NIKE W AIR JORDAN 1 LOW BROOKLYN V3 “Black/Gunmetal” (ナイキ エア ジョーダン 1 ロー ブルックリン “ブラック/ガンメタ”) [IQ4927-002]",
+   "short": "【2026年 12/18 発売】NI",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ BILLY’S ENT 12/18 00:00 (発売前まで予約可能)",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-w-air-jordan-1-low-brooklyn-v3-black-gunmetal-iq4927-002/",
+   "q": "【2026年 12/18 発売】NI",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "【2026年 12/18 発売】NIKE W AIR JORDAN 1 LOW BROOKLYN V3 “Black/Gunmetal” (ナイキ エア ジョーダン 1 ロー ブル"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "00:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報/RAFFLE・販売方法▼ ・ BILLY’S ENT 12/18 00:00 (発売前まで予約可能)"
+    },
+    {
+     "date": "2026-12-22",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-16 NIKE STUDIO FLEECE “Apparel Collection”が2026年 12/22 発売 (ナイキ スタジオ フリース アパレル"
+    }
+   ]
+  },
+  {
+   "id": "nike-w-air-force-1-07-low-valentine-2027-patent-black-ja7843",
+   "name": "【2027年 2月 発売予定】NIKE W AIR FORCE 1 07 LOW “Valentine 2027/Patent Black” (ナイキ エア フォース 1 ロー “バレンタイン/パテントブラック”) [JA7843-010]",
+   "short": "【2027年 2月 発売予定】NIK",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-w-air-force-1-07-low-valentine-2027-patent-black-ja7843-010/",
+   "q": "【2027年 2月 発売予定】NIK",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-16 【2026年 12/18 発売】NIKE W AIR JORDAN 1 LOW BROOKLYN V3 “Black/Gunmetal” (ナイキ "
+    }
+   ]
+  },
+  {
+   "id": "guess-jeans-guns-n-roses-capsulecollection",
+   "name": "GUESS JEANS × Guns N’ Roses カプセルコレクションが発売 (ゲス ジーンズ ンズ・アンド・ローゼズ)",
+   "short": "GUESS JEANS × Guns",
+   "price": "¥5,390 – ¥39,490",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ GUESS公式オンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/guess-jeans-guns-n-roses-capsulecollection/",
+   "q": "GUESS JEANS × Guns",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "12:30",
+     "kind": "release",
+     "what": "Prev 2026-12-16 BEAMS PLUS × POLO RALPH LAUREN 別注 “AH-77 CORDUROY PANTS”が2026年 12/18 12:30"
+    }
+   ]
+  },
+  {
+   "id": "beams-plus-polo-ralph-lauren-ah-77-corduroy-pants",
+   "name": "BEAMS PLUS × POLO RALPH LAUREN 別注 “AH-77 CORDUROY PANTS”が2026年 12/18 12:30 発売 (ビームス プラス ポロ ラルフローレン)",
+   "short": "BEAMS PLUS × POLO ",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ BEAMS オンライン 12/18 12:30",
+   "resale": "",
+   "url": "https://www.fullress.com/beams-plus-polo-ralph-lauren-ah-77-corduroy-pants/",
+   "q": "BEAMS PLUS × POLO ",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "12:30",
+     "kind": "release",
+     "what": "BEAMS PLUS × POLO RALPH LAUREN 別注 “AH-77 CORDUROY PANTS”が2026年 12/18 12:30 発売 (ビームス プラス ポロ"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "12:30",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ BEAMS オンライン 12/18 12:30"
+    }
+   ]
+  },
+  {
+   "id": "red-hot-chili-peppers-good-rock-speed-2027-tee",
+   "name": "Red Hot Chili Peppers × GOOD ROCK SPEED コラボTシャツが2027年 1月 発売 (レッド・ホット・チリ・ペッパーズ グッドロックスピード)",
+   "short": "Red Hot Chili Pepp",
+   "price": "¥7,480 – ¥8,580",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ GOOD ROCK SPEED",
+   "resale": "",
+   "url": "https://www.fullress.com/red-hot-chili-peppers-good-rock-speed-2027-tee/",
+   "q": "Red Hot Chili Pepp",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-16 New Era for THE STAND “VITALE BARBERIS CANONICO” 940 3型が2026年 12/18 発売 (ニュ"
+    }
+   ]
+  },
+  {
+   "id": "new-era-for-the-stand-vitale-barberis-canonico-940",
+   "name": "New Era for THE STAND “VITALE BARBERIS CANONICO” 940 3型が2026年 12/18 発売 (ニューエラ ザ スタンド)",
+   "short": "New Era for THE ST",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ Rakuten Fashion",
+   "resale": "",
+   "url": "https://www.fullress.com/new-era-for-the-stand-vitale-barberis-canonico-940/",
+   "q": "New Era for THE ST",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "New Era for THE STAND “VITALE BARBERIS CANONICO” 940 3型が2026年 12/18 発売 (ニューエラ ザ スタンド)"
+    }
+   ]
+  },
+  {
+   "id": "hidaka-ring-watch-bullseye-halo-saint",
+   "name": "HIDAKA RING WATCH “Bullseye & Halo & Saint”が発売 (ヒダカ リング ウォッチ)",
+   "short": "HIDAKA RING WATCH ",
+   "price": "¥24,200 – ¥27,500",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ Rakuten Fashion",
+   "resale": "",
+   "url": "https://www.fullress.com/hidaka-ring-watch-bullseye-halo-saint/",
+   "q": "HIDAKA RING WATCH ",
+   "events": [
+    {
+     "date": "2027-03-26",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-16 【2027年 3/26 発売予定】NIKE AIR JORDAN 12 RETRO “Bloodline 2.0” (ナイキ エア ジョーダン 12"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-16 New Era for THE STAND “VITALE BARBERIS CANONICO” 940 3型が2026年 12/18 発売 (ニュ"
+    }
+   ]
+  },
+  {
+   "id": "the-tokyo-yoke-phenix-3rd-collabo-release-info",
+   "name": "THE TOKYO x YOKE x +phenix による第3弾コラボコレクションが12月18日に発売",
+   "short": "THE TOKYO x YOKE x",
+   "price": "¥69,300 – ¥86,900",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/the-tokyo-yoke-phenix-3rd-collabo-release-info",
+   "q": "THE TOKYO x YOKE x",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "THE TOKYO x YOKE x +phenix による第3弾コラボコレクションが12月18日に発売"
+    }
+   ]
+  },
+  {
    "id": "human-made-nagoya",
    "name": "【抽選開始】HUMAN MADE® 名古屋 の詳細が発表",
    "short": "【抽選開始】HUMAN MADE® ",
@@ -4448,25 +4794,6 @@
    ]
   },
   {
-   "id": "invincible-x-vans-premium-authentic-vn00111mccz",
-   "name": "INVINCIBLE® x Vans Premium LX Authentic “Crash Work”が国内12月19日より発売 ［VN00111MCCZ］",
-   "short": "INVINCIBLE® x Vans",
-   "price": "¥17,600",
-   "level": 2,
-   "note": "",
-   "resale": "",
-   "url": "https://uptodate.tokyo/invincible-x-vans-premium-authentic-vn00111mccz/",
-   "q": "INVINCIBLE® x Vans",
-   "events": [
-    {
-     "date": "2026-12-19",
-     "time": "",
-     "kind": "release",
-     "what": "INVINCIBLE® x Vans Premium LX Authentic “Crash Work”が国内12月19日より発売 ［VN00111MCCZ］"
-    }
-   ]
-  },
-  {
    "id": "gdc-anti-social-social-club-japan-exclusive-1st",
    "name": "GDC × Anti Social Social Club 日本企画 コラボアイテムが2026年 12/25 発売 (ジーディーシー アンチ ソーシャル ソーシャル クラブ)",
    "short": "GDC × Anti Social ",
@@ -4518,20 +4845,20 @@
   },
   {
    "id": "supreme-26fw-week18-full-droplist",
-   "name": "Supreme 26FW Week18 が国内12月19日より発売【全商品一覧 価格など / 2026FW】",
-   "short": "Supreme 26FW Week1",
+   "name": "Supreme x Hiromix 26FW Week18 が国内12月19日より発売【全商品一覧 価格など / 2026FW】",
+   "short": "Supreme x Hiromix ",
    "price": "Chưa ghi",
-   "level": 2,
+   "level": 3,
    "note": "EU・USでの完売タイム、新たなアイテム、価格、DSMG（ドーバーストリートマーケットギンザ）の入店抽選情報、着用画像などに関しても随時更新予定。 / 販売店舗・オンラインリンク・抽選ページ / DSMG 入店WEB抽選がある場合はXにてお知らせ",
    "resale": "",
    "url": "https://uptodate.tokyo/supreme-26fw-week18-full-droplist/",
-   "q": "Supreme 26FW Week1",
+   "q": "Supreme x Hiromix ",
    "events": [
     {
      "date": "2026-12-19",
      "time": "",
      "kind": "release",
-     "what": "Supreme 26FW Week18 が国内12月19日より発売【全商品一覧 価格など / 2026FW】"
+     "what": "Supreme x Hiromix 26FW Week18 が国内12月19日より発売【全商品一覧 価格など / 2026FW】"
     }
    ]
   },
@@ -4718,14 +5045,14 @@
   },
   {
    "id": "supreme-26fw-week18",
-   "name": "Supreme 2026年秋冬コレクション WEEK18 のレギュラーアイテムが公開",
-   "short": "Supreme 2026年秋冬コレク",
+   "name": "Supreme × 日本人写真家 Hiromix のコラボTシャツが今週発売",
+   "short": "Supreme × 日本人写真家 H",
    "price": "Chưa ghi",
-   "level": 2,
+   "level": 3,
    "note": "",
    "resale": "",
    "url": "https://yakkun-fashion.jp/supreme-26fw-week18/",
-   "q": "Supreme 2026年秋冬コレク",
+   "q": "Supreme × 日本人写真家 H",
    "events": [
     {
      "date": "2026-12-19",
@@ -4812,6 +5139,25 @@
    ]
   },
   {
+   "id": "neighborhood-x-htc",
+   "name": "NEIGHBORHOOD x HTC コラボベルトが国内12月19日より発売",
+   "short": "NEIGHBORHOOD x HTC",
+   "price": "¥99,000 – ¥121,000",
+   "level": 3,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/neighborhood-x-htc/",
+   "q": "NEIGHBORHOOD x HTC",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "NEIGHBORHOOD x HTC コラボベルトが国内12月19日より発売"
+    }
+   ]
+  },
+  {
    "id": "nike-sb-kyle-wilson-air-max-95-release-info",
    "name": "Nike SB が Kyle Wilson とのコラボレーションによる Air Max 95 を発表",
    "short": "Nike SB が Kyle Wil",
@@ -4827,6 +5173,31 @@
      "time": "",
      "kind": "release",
      "what": "細部にもカイル・ウィルソンのパーソナルな背景を反映。アウトソールのシャンクにはロンドンとジャマイカの地形図を刻み、インソールにはジャマイカの国鳥であるハチドリの尾羽をモチーフにした"
+    }
+   ]
+  },
+  {
+   "id": "forever-young-x-collaboration-urban-research",
+   "name": "フォーエバーヤング x C™ollaboration URBAN RESEARCH 異色のコラボコレクションが国内12月20日より発売",
+   "short": "フォーエバーヤング x C™olla",
+   "price": "¥2,200 – ¥5,500",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/forever-young-x-collaboration-urban-research/",
+   "q": "フォーエバーヤング x C™olla",
+   "events": [
+    {
+     "date": "2026-12-20",
+     "time": "",
+     "kind": "release",
+     "what": "フォーエバーヤング x C™ollaboration URBAN RESEARCH 異色のコラボコレクションが国内12月20日より発売"
+    },
+    {
+     "date": "2026-12-29",
+     "time": "",
+     "kind": "release",
+     "what": "アーバンリサーチ公式オンライン 商品ページ 12:00〜 2026年12月29日（火）開催のG1レース、「東京大賞典」をラストランに華々しく引退する名馬「フォーエバーヤング」に敬意"
     }
    ]
   },
@@ -4896,6 +5267,25 @@
      "time": "",
      "kind": "release",
      "what": "Prev 2026-12-15 【2026年 12/21 発売】adidas Originals STAN SMITH 80s Made In LA “Pasadena” (アディ"
+    }
+   ]
+  },
+  {
+   "id": "goyemon-this-is-the-police-station-in-front-of-kameari-park-",
+   "name": "goyemon が『こち亀』両さん考案の草履を再現したサンダルを発売",
+   "short": "goyemon が",
+   "price": "¥29,800",
+   "level": 2,
+   "note": "『こち亀』x〈goyemon〉コラボモデルは、12月18日（金）12:00より〈goyemon〉 公式オンラインストア にて抽選販売の受付を開始。応募期間は12月20日（日）23:45までで、抽選結果は12月21日（月）12:00より順次発表される。なお、抽選への応募は日本国内限定となる。",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/goyemon-this-is-the-police-station-in-front-of-kameari-park-in-katsushika-ward-release-info",
+   "q": "goyemon が",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "time": "12:00",
+     "kind": "lottery",
+     "what": "アッパーには耐摩耗性に優れたナイロン製ロープを採用し、実際のワラジのように足を包み込むように結べる構造を再現。ロープの先端にはベージュゴールドのアグレットをあしらい、足元にはクリア"
     }
    ]
   },
@@ -5046,6 +5436,25 @@
    ]
   },
   {
+   "id": "nike-apex-roadracing-shoes-release-info",
+   "name": "Nike の次世代レーシングシューズ Apex ── キプチョゲや赤崎暁らが語る新たな走行感",
+   "short": "Nike の次世代レーシングシューズ",
+   "price": "¥55,000",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/nike-apex-roadracing-shoes-release-info",
+   "q": "Nike の次世代レーシングシューズ",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "〈Nike〉によるメンズ28cmを用いた一定条件下での試験では、Alphafly 3（アルファフライ 3）と比較して約10％軽量で、最大40％多いエネルギーリターンを記録。こうした"
+    }
+   ]
+  },
+  {
    "id": "kith-x-marvel-avengers-doomsday",
    "name": "KITH × MARVEL Avengers: Doomsday コレクションが登場",
    "short": "KITH × MARVEL Aven",
@@ -5130,6 +5539,25 @@
      "time": "",
      "kind": "release",
      "what": "KITH for ASICS “Loyalty Exclusive Collection” が1月12日(月)発売"
+    }
+   ]
+  },
+  {
+   "id": "hoka-bondi-10-release-info",
+   "name": "HOKA がロードランニングシューズ Bondi 10 を発表",
+   "short": "HOKA がロードランニングシューズ",
+   "price": "¥25,300",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/hoka-bondi-10-release-info",
+   "q": "HOKA がロードランニングシューズ",
+   "events": [
+    {
+     "date": "2027-01-15",
+     "time": "",
+     "kind": "release",
+     "what": "アッパーには、通気性に優れたエンジニアードメッシュを採用。立体的なハプティックプリントと再帰反射素材を組み合わせ、厚みのあるシュータンや3D成形の履き口によって、足首周りのフィット"
     }
    ]
   },
@@ -5232,6 +5660,44 @@
      "time": "",
      "kind": "release",
      "what": "販売価格: $215 / -円（税込） 発売予定日: 2027年5月15日"
+    }
+   ]
+  },
+  {
+   "id": "nike-air-jordan-12-retro-bloodline-2-ja8562-010",
+   "name": "【2027年 3/26 発売予定】NIKE AIR JORDAN 12 RETRO “Bloodline 2.0” (ナイキ エア ジョーダン 12 レトロ “ブラッドライン”) [JA8562-010]",
+   "short": "【2027年 3/26 発売予定】N",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-air-jordan-12-retro-bloodline-2-ja8562-010/",
+   "q": "【2027年 3/26 発売予定】N",
+   "events": [
+    {
+     "date": "2027-03-26",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 3/26 発売予定】NIKE AIR JORDAN 12 RETRO “Bloodline 2.0” (ナイキ エア ジョーダン 12 レトロ “ブラッドライン”) "
+    }
+   ]
+  },
+  {
+   "id": "nike-sb-air-force-1-low-triple-white-ix0393-100",
+   "name": "【2027年 夏 発売予定】NIKE SB AIR FORCE 1 LOW “Triple White” (ナイキ SB エア フォース 1 ロー “トリプルホワイト”) [IX0393-100]",
+   "short": "【2027年 夏 発売予定】NIKE",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-sb-air-force-1-low-triple-white-ix0393-100/",
+   "q": "【2027年 夏 発売予定】NIKE",
+   "events": [
+    {
+     "date": "2027-03-26",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-16 【2027年 3/26 発売予定】NIKE AIR JORDAN 12 RETRO “Bloodline 2.0” (ナイキ エア ジョーダン 12"
     }
    ]
   },
