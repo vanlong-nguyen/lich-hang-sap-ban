@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 18:58",
+ "updated": "2026-12-17 11:52",
  "items": [
   {
    "id": "jjjjound-x-hanwag-lhasa-2",
@@ -3337,6 +3337,31 @@
    ]
   },
   {
+   "id": "nike-sb-kyle-wilson-air-max-95-release-info",
+   "name": "Nike SB が Kyle Wilson とのコラボレーションによる Air Max 95 を発表",
+   "short": "Nike SB が Kyle Wil",
+   "price": "¥24,200",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/nike-sb-kyle-wilson-air-max-95-release-info",
+   "q": "Nike SB が Kyle Wil",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "time": "",
+     "kind": "release",
+     "what": "ORIGINAL（2026/12/15）： 〈 Nike SB （ナイキ SB）〉から、 Kyle Wilson （カイル・ウィルソン）とのコラボレーションモデル Air Max "
+    },
+    {
+     "date": "2026-12-20",
+     "time": "",
+     "kind": "release",
+     "what": "細部にもカイル・ウィルソンのパーソナルな背景を反映。アウトソールのシャンクにはロンドンとジャマイカの地形図を刻み、インソールにはジャマイカの国鳥であるハチドリの尾羽をモチーフにした"
+    }
+   ]
+  },
+  {
    "id": "palace-skateboards-x-winmau-holiday-26-week4",
    "name": "PALACE SKATEBOARDS x THE NORTH FACE PURPLE LABEL / WINMAU “HOLIDAY 26” Week4 が国内12月19日より発売",
    "short": "PALACE SKATEBOARDS",
@@ -3431,26 +3456,32 @@
   },
   {
    "id": "palace-x-the-north-face-purple-label-26fw",
-   "name": "PALACE × THE NORTH FACE PURPLE LABEL の日本限定カプセルコレクション第3弾が登場",
-   "short": "PALACE × THE NORTH",
+   "name": "【国内取扱店を追加】PALACE × THE NORTH FACE PURPLE LABEL の日本限定カプセルコレクション第3弾が12月19日(土)発売",
+   "short": "【国内取扱店を追加】PALACE ×",
    "price": "¥7,260 – ¥79,200",
-   "level": 3,
-   "note": "※抽選販売となります。 / ・nanamica 直営店 [WEB抽選 12/14 18:00〜12/16 14:59] / ・nanamica オンラインストア [WEB抽選 12/14 18:00〜12/16 14:59]",
+   "level": 2,
+   "note": "※抽選販売となります。 / ・THE NORTH FACE STANDARD [店頭抽選 12/19 10:00～] / ・THE NORTH FACE STANDARD 京都 [店頭抽選 12/19 10:00～]",
    "resale": "",
    "url": "https://yakkun-fashion.jp/palace-x-the-north-face-purple-label-26fw/",
-   "q": "PALACE × THE NORTH",
+   "q": "【国内取扱店を追加】PALACE ×",
    "events": [
     {
      "date": "2026-12-19",
      "time": "",
      "kind": "release",
-     "what": "すべてのアイテムには両ブランドのロゴを配し、今回のコラボレーションを象徴するとともに、THE NORTH FACE Purple LabelとPALACE SKATEBOARDS、"
+     "what": "【国内取扱店を追加】PALACE × THE NORTH FACE PURPLE LABEL の日本限定カプセルコレクション第3弾が12月19日(土)発売"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "10:00",
+     "kind": "lottery",
+     "what": "販売店舗・オンライン一覧 ・THE NORTH FACE STANDARD [店頭抽選 12/19 10:00～]"
     },
     {
      "date": "2026-12-16",
      "time": "14:59",
      "kind": "lottery",
-     "what": "販売店舗・オンライン一覧 ・nanamica 直営店 [WEB抽選 12/14 18:00〜12/16 14:59]"
+     "what": "・nanamica 直営店 [WEB抽選 12/14 18:00〜12/16 14:59]"
     },
     {
      "date": "2026-12-20",
@@ -3802,6 +3833,31 @@
      "time": "11:00",
      "kind": "release",
      "what": "さらに、下げ札とラベルには、〈GUESS JEANS〉のトライアングルロゴとGuns N' Rosesの弾丸ロゴを組み合わせたコラボレーション限定デザインを採用。バンドのアーカイブ"
+    }
+   ]
+  },
+  {
+   "id": "timberland-x-billys-6-inch-premium-boot-vibram-gtx",
+   "name": "Timberland x BILLY’S 別注『6-Inch Premium Boot VIBRAM GORE-TEX』の国内先行予約が開始 ［A6F8FEK4］",
+   "short": "Timberland x BILLY",
+   "price": "¥36,300",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/timberland-x-billys-6-inch-premium-boot-vibram-gtx/",
+   "q": "Timberland x BILLY",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "ティンバーランド x ビリーズ 防水仕様の別注『6インチプレミアムブーツ ヴィブラム ゴアテックス』が登場。 ［A6F8FEK4］ 1973年に誕生したアウトドア・ライフスタイルブ"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "18:00",
+     "kind": "release",
+     "what": "販売店舗・オンラインリンク（随時更新） Billy’sオンライン 先行予約 12/16 18:00〜12/17 23:59／一般発売 12/18 0:00〜"
     }
    ]
   },
@@ -4199,6 +4255,100 @@
    ]
   },
   {
+   "id": "nike-w-air-force-1-07-low-valentine-2027-patent-black-ja7843",
+   "name": "【2026年 12/18 発売】NIKE W AIR FORCE 1 07 LOW “Valentine 2027/Patent Black” (ナイキ エア フォース 1 ロー “バレンタイン/パテントブラック”) [JA7843-010]",
+   "short": "【2026年 12/18 発売】NI",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ BILLY’S ENT 先行予約 12/16 18:00～12/17 23:59",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-w-air-force-1-07-low-valentine-2027-patent-black-ja7843-010/",
+   "q": "【2026年 12/18 発売】NI",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "【2026年 12/18 発売】NIKE W AIR FORCE 1 07 LOW “Valentine 2027/Patent Black” (ナイキ エア フォース 1 ロー "
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:59",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報/RAFFLE・販売方法▼ ・ BILLY’S ENT 先行予約 12/16 18:00～12/17 23:59"
+    }
+   ]
+  },
+  {
+   "id": "timberland-billys-ent-premium-6-inch-boot-vibram-gore-tex-bl",
+   "name": "Timberland × BILLY’S ENT PREMIUM 6-INCH BOOT VIBRAM GORE-TEX “Black Suede”が2026年 112/18 発売 (ティンバーランド ビリーズ プレミアム 6インチ ブーツ ヴィブラム ゴアテックス GTX) [A6F8FEK4]",
+   "short": "Timberland × BILLY",
+   "price": "¥36,300",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ BILLY’S ENT 先行予約 12/16 18:00～12/17 23:59",
+   "resale": "",
+   "url": "https://www.fullress.com/timberland-billys-ent-premium-6-inch-boot-vibram-gore-tex-black-suede-a6f8fek4/",
+   "q": "Timberland × BILLY",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Timberland × BILLY’S ENT PREMIUM 6-INCH BOOT VIBRAM GORE-TEX “Black Suede”が2026年 112/18 発売"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:59",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ BILLY’S ENT 先行予約 12/16 18:00～12/17 23:59"
+    },
+    {
+     "date": "2026-12-22",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-16 NIKE STUDIO FLEECE “Apparel Collection”が2026年 12/22 発売 (ナイキ スタジオ フリース アパレル"
+    }
+   ]
+  },
+  {
+   "id": "verdy-holidays-at-dsm-drop2",
+   "name": "Verdy Holidays at DSM 第2弾が発売",
+   "short": "Verdy Holidays at ",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "VERDY’S GIFT SHOP にて NIKE コラボや Girls Don’t Cry 新作などの抽選販売が海外限定で開催 / VERDY × Dover Street Market “Verdy Holidays at DSM” の国内WEB抽選が開始",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/verdy-holidays-at-dsm-drop2/",
+   "q": "Verdy Holidays at ",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "time": "",
+     "kind": "release",
+     "what": "第2弾ではフーディやシャツ、バッグ、小物などが展開 “Verdy Holidays at DSM” 第2弾は、2026年12月17日（木）に世界中のドーバー ストリート マーケット"
+    }
+   ]
+  },
+  {
+   "id": "417-edifice-x-adidas-originals-26fw-tokyo-w",
+   "name": "417 ÉDIFICE × adidas Originals 26FW『TOKYO W』がオンライン発売開始",
+   "short": "417 ÉDIFICE × adid",
+   "price": "¥14,300",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/417-edifice-x-adidas-originals-26fw-tokyo-w/",
+   "q": "417 ÉDIFICE × adid",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "time": "",
+     "kind": "release",
+     "what": "スタイルコード：27093313000110 発売日：2026年12月17日（木）"
+    }
+   ]
+  },
+  {
    "id": "studio-nicholson-x-asics-hypersync",
    "name": "Studio Nicholson x ASICS HYPERSYNC™が国内12月18日／12月22日より発売 ［1203B280.001 / 1203B280.020］",
    "short": "Studio Nicholson x",
@@ -4536,25 +4686,6 @@
    ]
   },
   {
-   "id": "nike-w-air-force-1-07-low-valentine-2027-patent-black-ja7843",
-   "name": "【2027年 2月 発売予定】NIKE W AIR FORCE 1 07 LOW “Valentine 2027/Patent Black” (ナイキ エア フォース 1 ロー “バレンタイン/パテントブラック”) [JA7843-010]",
-   "short": "【2027年 2月 発売予定】NIK",
-   "price": "Chưa ghi",
-   "level": 2,
-   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
-   "resale": "",
-   "url": "https://www.fullress.com/nike-w-air-force-1-07-low-valentine-2027-patent-black-ja7843-010/",
-   "q": "【2027年 2月 発売予定】NIK",
-   "events": [
-    {
-     "date": "2026-12-18",
-     "time": "",
-     "kind": "release",
-     "what": "Next 2026-12-16 【2026年 12/18 発売】NIKE W AIR JORDAN 1 LOW BROOKLYN V3 “Black/Gunmetal” (ナイキ "
-    }
-   ]
-  },
-  {
    "id": "guess-jeans-guns-n-roses-capsulecollection",
    "name": "GUESS JEANS × Guns N’ Roses カプセルコレクションが発売 (ゲス ジーンズ ンズ・アンド・ローゼズ)",
    "short": "GUESS JEANS × Guns",
@@ -4677,6 +4808,138 @@
      "time": "",
      "kind": "release",
      "what": "THE TOKYO x YOKE x +phenix による第3弾コラボコレクションが12月18日に発売"
+    }
+   ]
+  },
+  {
+   "id": "yoke-x-phenix-for-the-tokyo-part3",
+   "name": "YOKE x +Phenix for THE TOKYO トリプルコラボ第3弾が国内12月18日より発売",
+   "short": "YOKE x +Phenix for",
+   "price": "¥69,300 – ¥86,900",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/yoke-x-phenix-for-the-tokyo-part3/",
+   "q": "YOKE x +Phenix for",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "YOKE x +Phenix for THE TOKYO トリプルコラボ第3弾が国内12月18日より発売"
+    }
+   ]
+  },
+  {
+   "id": "nike-air-force-1-07-edge-low-stars-white-multi-ja7694-100",
+   "name": "【2026年 12/21 発売予定】NIKE AIR FORCE 1 07 EDGE LOW “Stars/White/Multi” (ナイキ エア フォース ロー エッジ “スターズ/ホワイト/マルチ”) [JA7694-100]",
+   "short": "【2026年 12/21 発売予定】",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-air-force-1-07-edge-low-stars-white-multi-ja7694-100/",
+   "q": "【2026年 12/21 発売予定】",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "time": "",
+     "kind": "release",
+     "what": "【2026年 12/21 発売予定】NIKE AIR FORCE 1 07 EDGE LOW “Stars/White/Multi” (ナイキ エア フォース ロー エッジ “スタ"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-17 【2026年 12/18 発売】NIKE AIR FORCE 1 07 LOW “Cactus” (ナイキ エア フォース ロー “カクタス”) ["
+    }
+   ]
+  },
+  {
+   "id": "nike-air-force-1-07-low-cactus-iw7884-001",
+   "name": "【2026年 12/18 発売】NIKE AIR FORCE 1 07 LOW “Cactus” (ナイキ エア フォース ロー “カクタス”) [IW7884-001]",
+   "short": "【2026年 12/18 発売】NI",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ BILLY’S ENT 12/18 00:00 (発売前まで予約可能)",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-air-force-1-07-low-cactus-iw7884-001/",
+   "q": "【2026年 12/18 発売】NI",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "【2026年 12/18 発売】NIKE AIR FORCE 1 07 LOW “Cactus” (ナイキ エア フォース ロー “カクタス”) [IW7884-001]"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "00:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報/RAFFLE・販売方法▼ ・ BILLY’S ENT 12/18 00:00 (発売前まで予約可能)"
+    },
+    {
+     "date": "2026-12-21",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-17 【2026年 12/21 発売予定】NIKE AIR FORCE 1 07 EDGE LOW “Stars/White/Multi” (ナイキ エア"
+    }
+   ]
+  },
+  {
+   "id": "footdistrict-new-balance-u1890a",
+   "name": "【近日発売】FOOTDISTRICT × New Balance U1890A (フットディストリクト ニューバランス)",
+   "short": "【近日発売】FOOTDISTRICT",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ニューバランス公式オンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/footdistrict-new-balance-u1890a/",
+   "q": "【近日発売】FOOTDISTRICT",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-16 【2026年 12/18 発売】NIKE AIR FORCE 1 07 LOW “Canvas/Woodland Camo” (ナイキ エア フォー"
+    }
+   ]
+  },
+  {
+   "id": "the-north-face-eye-junya-watanabe-man-2026-fw-94-nuptse",
+   "name": "THE NORTH FACE × eye JUNYA WATANABE MAN 2026 FW “94 NUPTSE”が12/18 発売 (ザ・ノース・フェイス アイ ジュンヤ ワタナベ マン 2026年 秋冬 “ヌプシジャケット ベスト チャッカブーツ”)",
+   "short": "THE NORTH FACE × e",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ MARK",
+   "resale": "",
+   "url": "https://www.fullress.com/the-north-face-eye-junya-watanabe-man-2026-fw-94-nuptse/",
+   "q": "THE NORTH FACE × e",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "THE NORTH FACE × eye JUNYA WATANABE MAN 2026 FW “94 NUPTSE”が12/18 発売 (ザ・ノース・フェイス アイ ジュンヤ ワ"
+    }
+   ]
+  },
+  {
+   "id": "nike-w-air-force-1-07-low-wrmapla-mink-brown-tar-black-jf182",
+   "name": "【2027年 1月 発売予定】NIKE W AIR FORCE 1 07 LOW WRMAPLA “Mink Brown/Tar Black” (ナイキ エア フォース ロー “ミルクブラウン/ブラック”) [JF1822-214]",
+   "short": "【2027年 1月 発売予定】NIK",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-w-air-force-1-07-low-wrmapla-mink-brown-tar-black-jf1822-214/",
+   "q": "【2027年 1月 発売予定】NIK",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-16 【2026年 12/18 発売】NIKE W AIR FORCE 1 07 LOW “Valentine 2027/Patent Black” (ナ"
     }
    ]
   },
@@ -5158,21 +5421,134 @@
    ]
   },
   {
-   "id": "nike-sb-kyle-wilson-air-max-95-release-info",
-   "name": "Nike SB が Kyle Wilson とのコラボレーションによる Air Max 95 を発表",
-   "short": "Nike SB が Kyle Wil",
+   "id": "boowy-cd-jacket-2nd",
+   "name": "BOØWY初のジャケ写アパレル第2弾が2026年 12/24 発売 (ボウイ 氷室京介 布袋寅泰 松井恒松 高橋まこと)",
+   "short": "BOØWY初のジャケ写アパレル第2弾",
+   "price": "¥800",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ タワーレコード",
+   "resale": "",
+   "url": "https://www.fullress.com/boowy-cd-jacket-2nd/",
+   "q": "BOØWY初のジャケ写アパレル第2弾",
+   "events": [
+    {
+     "date": "2026-12-24",
+     "time": "",
+     "kind": "release",
+     "what": "BOØWY初のジャケ写アパレル第2弾が2026年 12/24 発売 (ボウイ 氷室京介 布袋寅泰 松井恒松 高橋まこと)"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-17 MENS BIGIとadidas直営店定、adidas Originals SAMBA OG EXCLUSIVE MODELが2026年 12/19"
+    }
+   ]
+  },
+  {
+   "id": "adidas-originals-samba-og-mens-bigi-exclusive-model-m0171esh",
+   "name": "MENS BIGIとadidas直営店定、adidas Originals SAMBA OG EXCLUSIVE MODELが2026年 12/19 発売 (メンズビギ アディダス オリジナルス サンバ) [M0171ESH120]",
+   "short": "MENS BIGIとadidas直営",
+   "price": "¥15,950",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ MENS BIGI",
+   "resale": "",
+   "url": "https://www.fullress.com/adidas-originals-samba-og-mens-bigi-exclusive-model-m0171esh120/",
+   "q": "MENS BIGIとadidas直営",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "MENS BIGIとadidas直営店定、adidas Originals SAMBA OG EXCLUSIVE MODELが2026年 12/19 発売 (メンズビギ アディダス"
+    },
+    {
+     "date": "2026-12-24",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-17 BOØWY初のジャケ写アパレル第2弾が2026年 12/24 発売 (ボウイ 氷室京介 布袋寅泰 松井恒松 高橋まこと)"
+    }
+   ]
+  },
+  {
+   "id": "supreme-gucci",
+   "name": "SUPREME × GUCCI コラボが登場か？マンハッタンに巨大ポスターが突如登場 (シュプリーム グッチ)",
+   "short": "SUPREME × GUCCI コラ",
    "price": "Chưa ghi",
+   "level": 3,
+   "note": "販売 抽選情報・販売方法▼ [SUPREME カテゴリ一覧]",
+   "resale": "",
+   "url": "https://www.fullress.com/supreme-gucci/",
+   "q": "SUPREME × GUCCI コラ",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-17 【2026年 12/21 発売予定】NIKE AIR FORCE 1 07 EDGE LOW “Stars/White/Multi” (ナイキ エア"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-17 MENS BIGIとadidas直営店定、adidas Originals SAMBA OG EXCLUSIVE MODELが2026年 12/19"
+    }
+   ]
+  },
+  {
+   "id": "wacko-maria-careering-collabo-release-info",
+   "name": "WACKO MARIA と CAREERING がコラボレーション ── ブランド初となるリングを含むアクセサリーコレクションが登場",
+   "short": "WACKO MARIA と CARE",
+   "price": "¥2,000 – ¥47,300",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/wacko-maria-careering-collabo-release-info",
+   "q": "WACKO MARIA と CARE",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "キーホルダーは、〈CAREERING〉が原型から開閉機構まで独自に製作したボディを採用。アクセントとしてスターを配置し、全体をシルバーで統一したタイプと、スター部分をゴールドに仕上"
+    }
+   ]
+  },
+  {
+   "id": "neighborhood-htc-collabo-belt-release-info",
+   "name": "NEIGHBORHOOD と HTC によるコラボレーションベルトが発売",
+   "short": "NEIGHBORHOOD と HTC",
+   "price": "¥1,000 – ¥99,000",
    "level": 2,
    "note": "",
    "resale": "",
-   "url": "https://hypebeast.com/jp/2026/12/nike-sb-kyle-wilson-air-max-95-release-info",
-   "q": "Nike SB が Kyle Wil",
+   "url": "https://hypebeast.com/jp/2026/12/neighborhood-htc-collabo-belt-release-info",
+   "q": "NEIGHBORHOOD と HTC",
    "events": [
     {
-     "date": "2026-12-20",
+     "date": "2026-12-19",
      "time": "",
      "kind": "release",
-     "what": "細部にもカイル・ウィルソンのパーソナルな背景を反映。アウトソールのシャンクにはロンドンとジャマイカの地形図を刻み、インソールにはジャマイカの国鳥であるハチドリの尾羽をモチーフにした"
+     "what": "NEIGHBORHOOD と HTC によるコラボレーションベルトが発売 〈 NEIGHBORHOOD （ネイバーフッド）〉と、2000年に設立されたアメリカのレザーブランド〈HT"
+    }
+   ]
+  },
+  {
+   "id": "tokyo-drive-car-club-2026-fall-winter-info",
+   "name": "Tokyo Drive Car Club の2026 年秋冬コレクションは新作 9 デザインと 2 種類のヴィンテージ加工に注目",
+   "short": "Tokyo Drive Car Cl",
+   "price": "¥8,800 – ¥60,500",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/tokyo-drive-car-club-2026-fall-winter-info",
+   "q": "Tokyo Drive Car Cl",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "21:00",
+     "kind": "release",
+     "what": "アイテムはTシャツ、ロングスリーブTシャツ、サーマル、スウェット、フーディ、スタジャンなどで構成。定番の“Big Logo”は引き続き展開されるほか、アップデート版のスタジャンでは"
     }
    ]
   },
@@ -5309,6 +5685,25 @@
    ]
   },
   {
+   "id": "nike-air-jordan-8-retro-knicks-ix8479-010",
+   "name": "Nike Air Jordan 8 Retro “Knicks”が12月24日より発売［IX8479-010］",
+   "short": "Nike Air Jordan 8 ",
+   "price": "¥31,350",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/nike-air-jordan-8-retro-knicks-ix8479-010/",
+   "q": "Nike Air Jordan 8 ",
+   "events": [
+    {
+     "date": "2026-12-24",
+     "time": "",
+     "kind": "release",
+     "what": "Nike Air Jordan 8 Retro “Knicks”が12月24日より発売［IX8479-010］"
+    }
+   ]
+  },
+  {
    "id": "corteiz-x-nike-2026-fall",
    "name": "Corteiz x Nike Shox R419",
    "short": "Corteiz Shox",
@@ -5388,6 +5783,25 @@
      "time": "21:00",
      "kind": "release",
      "what": "また、同日には本国で展開されている人気アイテムをベースにした日本企画のインラインも登場。ブランドを象徴するウェーブロゴをあしらったスウェット（16,500円）やフーディー（17,6"
+    }
+   ]
+  },
+  {
+   "id": "air-jordan-1-retro-high-og-antique-silver-ix6373-005-release",
+   "name": "Air Jordan 1 Retro High OG “Antique Silver” がメタリックなディテールをまとって登場",
+   "short": "Air Jordan 1 Retro",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/air-jordan-1-retro-high-og-antique-silver-ix6373-005-release-info",
+   "q": "Air Jordan 1 Retro",
+   "events": [
+    {
+     "date": "2026-12-26",
+     "time": "",
+     "kind": "release",
+     "what": "今回のリリースは、〈Jordan Brand〉のレトロモデル展開が見直されると報じられるなかで登場する。近年、数多くのレトロモデルを展開してきた同ブランドだが、来年以降はリリースペ"
     }
    ]
   },
