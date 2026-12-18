@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 11:52",
+ "updated": "2026-12-18 10:48",
  "items": [
   {
    "id": "jjjjound-x-hanwag-lhasa-2",
@@ -1816,6 +1816,37 @@
    ]
   },
   {
+   "id": "ftc-nanga-explorer-down-jacket",
+   "name": "FTC x NANGA “EXPLORER DOWN JACKET”が2026年 12/19 発売 (エフティシー ナンガ)",
+   "short": "FTC x NANGA “EXPLO",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ FTC 12/11",
+   "resale": "",
+   "url": "https://www.fullress.com/ftc-nanga-explorer-down-jacket/",
+   "q": "FTC x NANGA “EXPLO",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "FTC x NANGA “EXPLORER DOWN JACKET”が2026年 12/19 発売 (エフティシー ナンガ)"
+    },
+    {
+     "date": "2026-12-11",
+     "time": "",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ FTC 12/11"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-17 【2026年 12/18 発売】NIKE AIR FORCE 1 07 LOW “Basketball/Sesame/Pale Ivory” (ナイ"
+    }
+   ]
+  },
+  {
    "id": "rofj-by-jump-shop-knit-sweater",
    "name": "RofJ BY JUMP SHOP 人気漫画作品の公式クルーネックセーターが国内12月16日より再販",
    "short": "RofJ BY JUMP SHOP ",
@@ -2962,7 +2993,7 @@
   },
   {
    "id": "kiko-kostadinov-x-crocs-26aw-vaals-ii",
-   "name": "Kiko Kostadinov x Crocs 26AW コラボシューズ第2弾『VAALS II』が国内12月15日／12月18日より発売",
+   "name": "Kiko Kostadinov x Crocs 26AW コラボシューズ第2弾『VAALS II』が国内12月18日より発売",
    "short": "Kiko Kostadinov x ",
    "price": "¥34,100",
    "level": 2,
@@ -2972,10 +3003,16 @@
    "q": "Kiko Kostadinov x ",
    "events": [
     {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Kiko Kostadinov x Crocs 26AW コラボシューズ第2弾『VAALS II』が国内12月18日より発売"
+    },
+    {
      "date": "2026-12-15",
      "time": "",
      "kind": "release",
-     "what": "Kiko Kostadinov x Crocs 26AW コラボシューズ第2弾『VAALS II』が国内12月15日／12月18日より発売"
+     "what": "キココスタディノフ x クロックス 2026年秋冬コラボシューズ「ヴァールス 2」が登場。 ブルガリア人デザイナー キコ・コスタディノフ（Kiko Kostadinov）が手掛ける"
     }
    ]
   },
@@ -3244,7 +3281,7 @@
   },
   {
    "id": "aime-leon-dore-x-new-balance-993-horween-leather-brown-u9938",
-   "name": "Aimé Leon Dore x New Balance『993 “Horween Leather” Brown & Black』が国内12月15日／12月18日より発売 ［U9938EE / U993359］",
+   "name": "Aimé Leon Dore x New Balance『993 “Horween Leather” Brown & Black』が国内12月18日に発売 ［U9938EE / U993359］",
    "short": "Aimé Leon Dore x N",
    "price": "¥66,000",
    "level": 3,
@@ -3254,16 +3291,16 @@
    "q": "Aimé Leon Dore x N",
    "events": [
     {
-     "date": "2026-12-15",
-     "time": "",
-     "kind": "release",
-     "what": "Aimé Leon Dore x New Balance『993 “Horween Leather” Brown & Black』が国内12月15日／12月18日より発売 ［U99"
-    },
-    {
      "date": "2026-12-18",
      "time": "",
      "kind": "release",
-     "what": "販売価格: 66,000円（税込） 発売予定日: 2026年12月18日"
+     "what": "Aimé Leon Dore x New Balance『993 “Horween Leather” Brown & Black』が国内12月18日に発売 ［U9938EE / U"
+    },
+    {
+     "date": "2026-12-15",
+     "time": "",
+     "kind": "release",
+     "what": "エメレオンドレ（ALD） x ニューバランス 2026年秋冬「993 “ホーウィンレザー” ブラウン & ブラック」が登場。［U9938EE / U993359］ アメリカ NY "
     }
    ]
   },
@@ -4316,7 +4353,7 @@
    "short": "Verdy Holidays at ",
    "price": "Chưa ghi",
    "level": 2,
-   "note": "VERDY’S GIFT SHOP にて NIKE コラボや Girls Don’t Cry 新作などの抽選販売が海外限定で開催 / VERDY × Dover Street Market “Verdy Holidays at DSM” の国内WEB抽選が開始",
+   "note": "VERDY × Dover Street Market “Verdy Holidays at DSM” の国内WEB抽選が開始",
    "resale": "",
    "url": "https://yakkun-fashion.jp/verdy-holidays-at-dsm-drop2/",
    "q": "Verdy Holidays at ",
@@ -4345,6 +4382,118 @@
      "time": "",
      "kind": "release",
      "what": "スタイルコード：27093313000110 発売日：2026年12月17日（木）"
+    }
+   ]
+  },
+  {
+   "id": "asics-x-atmos-gel-tokyo-from-harajuku-to-the-world",
+   "name": "atmos x ASICS 新型モデル『GEL-TOKYO』が国内12月18日／2月より発売 ［1203B363.001 / 1203B363.200 / 1203B363.021 / 1203B363.020］",
+   "short": "atmos x ASICS 新型モデ",
+   "price": "¥24,970 – ¥27,940",
+   "level": 2,
+   "note": "販売店舗・オンラインリンク・抽選情報（随時更新） / atmosオンライン 第1弾 WEB抽選 12/4〜12/17 8:59",
+   "resale": "",
+   "url": "https://uptodate.tokyo/asics-x-atmos-gel-tokyo-from-harajuku-to-the-world/",
+   "q": "atmos x ASICS 新型モデ",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "atmos x ASICS 新型モデル『GEL-TOKYO』が国内12月18日／2月より発売 ［1203B363.001 / 1203B363.200 / 1203B363.021"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "8:59",
+     "kind": "lottery",
+     "what": "atmos各店舗 atmosオンライン 第1弾 WEB抽選 12/4〜12/17 8:59"
+    }
+   ]
+  },
+  {
+   "id": "liverpool-fc-adidas-originals-2027-chinese-new-year-jacket-k",
+   "name": "Liverpool FC × adidas Originals 2027 “Chinese New Year Jacket”が発売 (リバプールFC アディダス オリジナルス イヤー・オブ・ザ・ゴート/チャイニーズ ニューイヤー ジャケット) [KZ1714]",
+   "short": "Liverpool FC × adi",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ アディダスオンラインショップ 12/17",
+   "resale": "",
+   "url": "https://www.fullress.com/liverpool-fc-adidas-originals-2027-chinese-new-year-jacket-kz1714/",
+   "q": "Liverpool FC × adi",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "time": "",
+     "kind": "release",
+     "what": "商品番号:KZ1714 発売日:国内 12/17"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報/RAFFLE・販売方法▼ ・ アディダスオンラインショップ 12/17"
+    },
+    {
+     "date": "2026-12-23",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-17 WILDSIDE YOHJI YAMAMOTO × Rocky Mountain Featherbed 第4弾コラボアイテムが2026年 12/23"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-17 AVIREX × SUBU “ICONIC VARSITY MODEL” 第2弾が2026年 12/19 発売 (アヴィレックス スブ “アイコニッ"
+    }
+   ]
+  },
+  {
+   "id": "journal-standard-relume-x-healthknit-26fw-26070465004330",
+   "name": "JOURNAL STANDARD relume × Healthknit 26FW『ヴィンテージ ヘンリーネック スウェット』がオンライン発売開始",
+   "short": "JOURNAL STANDARD r",
+   "price": "¥8,250",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/journal-standard-relume-x-healthknit-26fw-26070465004330/",
+   "q": "JOURNAL STANDARD r",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "time": "",
+     "kind": "release",
+     "what": "スタイルコード：26070465004330 発売日：2026年12月17日（木）"
+    }
+   ]
+  },
+  {
+   "id": "weekly-release-70",
+   "name": "見逃したくない今週のリリース9選",
+   "short": "見逃したくない今週のリリース9選",
+   "price": "¥1,000 – ¥99,000",
+   "level": 2,
+   "note": "取り扱い店舗：〈goyemon〉 公式オンラインストア ※抽選販売",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/weekly-release-70",
+   "q": "見逃したくない今週のリリース9選",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "12:00",
+     "kind": "release",
+     "what": "こち亀 x goyemon コラボモデル 発売日：12月18日（金）12:00"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "PALACE SKATEBOARDS x THE NORTH FACE PURPLE LABEL 2026秋冬コレクション 発売日：12月19日（土）"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "18:00",
+     "kind": "release",
+     "what": "KIKO KOSTADINOV x Oakley Terraforma 発売日：12月17日（木）18:00、18日（金）、19日（土）"
     }
    ]
   },
@@ -4944,6 +5093,388 @@
    ]
   },
   {
+   "id": "the-north-face-eye-junya-watanabe-man-holiday-2026",
+   "name": "eYe Junya Watanabe MAN × THE NORTH FACE 2026年ホリデーコレクションの国内発売日が決定",
+   "short": "eYe Junya Watanabe",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/the-north-face-eye-junya-watanabe-man-holiday-2026/",
+   "q": "eYe Junya Watanabe",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "ストリートウェアに合わせやすいナイロン素材と、異なる素材、機能的なメタルパーツ、既存に無いモードな雰囲気を醸し出しています。 eYe Junya Watanabe MAN × TH"
+    },
+    {
+     "date": "2027-02-06",
+     "time": "",
+     "kind": "release",
+     "what": "おすすめ記事 THE NORTH FACE × CDG のコラボコレクション第3弾が2月6日(金)に発売予定"
+    }
+   ]
+  },
+  {
+   "id": "new-era-x-pokemon-mexico",
+   "name": "New Era x Pokémon 30周年記念コラボコレクションの海外ver.が発売開始",
+   "short": "New Era x Pokémon ",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/new-era-x-pokemon-mexico/",
+   "q": "New Era x Pokémon ",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "ニューエラ x ポケモン 海外版のコラボキャップが登場。 ヘッドギアブランド「 New Era®︎（ニューエラ） 」と、世界中の人たちに愛されるアニメーションキャラクター Poké"
+    }
+   ]
+  },
+  {
+   "id": "adidas-firebird-polka-dots-kids-collection",
+   "name": "adidas FIREBIRD Polka Dots Kids Collection が国内12月18日より発売",
+   "short": "adidas FIREBIRD Po",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/adidas-firebird-polka-dots-kids-collection/",
+   "q": "adidas FIREBIRD Po",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "adidas FIREBIRD Polka Dots Kids Collection が国内12月18日より発売"
+    }
+   ]
+  },
+  {
+   "id": "adidas-adizero-f50-formotion-loafer-black-kz9451",
+   "name": "adidas Adizero F50 Formotion Loafer “Black”が国内12月18日より発売 ［KZ9451］",
+   "short": "adidas Adizero F50",
+   "price": "¥19,800",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/adidas-adizero-f50-formotion-loafer-black-kz9451/",
+   "q": "adidas Adizero F50",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "adidas Adizero F50 Formotion Loafer “Black”が国内12月18日より発売 ［KZ9451］"
+    }
+   ]
+  },
+  {
+   "id": "eye-junya-watanabe-man-x-the-north-face-26fw-nuptse-jacket-v",
+   "name": "eYe JUNYA WATANABE MAN x THE NORTH FACE 26FW『Nuptse Jacket & Vest & Chukka Fast Packboot』が国内12月18日より発売［WR-J924-100 / WR-V902-100 / WR-K191-100］",
+   "short": "eYe JUNYA WATANABE",
+   "price": "¥110,000 – ¥198,000",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/eye-junya-watanabe-man-x-the-north-face-26fw-nuptse-jacket-vest-chukka-fast-packboot/",
+   "q": "eYe JUNYA WATANABE",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "eYe JUNYA WATANABE MAN x THE NORTH FACE 26FW『Nuptse Jacket & Vest & Chukka Fast Packboot』が"
+    }
+   ]
+  },
+  {
+   "id": "oakley-x-kiko-terraforma",
+   "name": "OAKLEY x Kiko Kostadinov コラボアイウェア第2弾『Terraforma』が国内12月18日／12月19日より発売",
+   "short": "OAKLEY x Kiko Kost",
+   "price": "¥28,160 – ¥39,160",
+   "level": 3,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/oakley-x-kiko-terraforma/",
+   "q": "OAKLEY x Kiko Kost",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "OAKLEY x Kiko Kostadinov コラボアイウェア第2弾『Terraforma』が国内12月18日／12月19日より発売"
+    }
+   ]
+  },
+  {
+   "id": "nike-air-force-1-07-low-black-sesame-brown-metallic-gold-jf1",
+   "name": "【2027年 1月 発売予定】NIKE AIR FORCE 1 07 LOW “Black/Sesame Brown/Metallic Gold” (ナイキ エア フォース ロー “ブラック/ブラウン/ゴールド”) [JF1843-010]",
+   "short": "【2027年 1月 発売予定】NIK",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-air-force-1-07-low-black-sesame-brown-metallic-gold-jf1843-010/",
+   "q": "【2027年 1月 発売予定】NIK",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-18 【2026年 12/18 発売】adidas Originals STAN SMITH 80s 4カラー (アディダス オリジナルス スタンスミス)"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-18 【2027年 1/1 発売】New Balance “Lunar Year” U18901XH & U189034N & U204L7K7 & U2"
+    }
+   ]
+  },
+  {
+   "id": "nike-air-jordan-1-low-summit-white-new-slate-jf8472-101",
+   "name": "【2027年 発売予定】NIKE AIR JORDAN 1 LOW “Summit White/New Slate” (ナイキ エア ジョーダン 1 ロー “サミットホワイト/ニュースレート”) [JF8472-101]",
+   "short": "【2027年 発売予定】NIKE A",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-air-jordan-1-low-summit-white-new-slate-jf8472-101/",
+   "q": "【2027年 発売予定】NIKE A",
+   "events": [
+    {
+     "date": "2027-01-16",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-17 【2027年 1/16 発売予定】PSG/Paris Saint Germain × NIKE AIR JORDAN 5 RETRO “Off Wh"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-18 【2026年 12/18 発売予定】HIDDEN NY x UGG “Hardware Boot” COLLECTION 2 (ヒドゥンニューヨーク"
+    }
+   ]
+  },
+  {
+   "id": "adidas-originals-stan-smith-80s-lb8133-lb8134-lb8137-lb8138",
+   "name": "【2026年 12/18 発売】adidas Originals STAN SMITH 80s 4カラー (アディダス オリジナルス スタンスミス) [LB8133/LB8134/LB8137/LB8138]",
+   "short": "【2026年 12/18 発売】ad",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ アディダスオンラインショップ 12/18 10:00",
+   "resale": "",
+   "url": "https://www.fullress.com/adidas-originals-stan-smith-80s-lb8133-lb8134-lb8137-lb8138/",
+   "q": "【2026年 12/18 発売】ad",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "【2026年 12/18 発売】adidas Originals STAN SMITH 80s 4カラー (アディダス オリジナルス スタンスミス) [LB8133/LB8134/"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "10:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報/RAFFLE・販売方法▼ ・ アディダスオンラインショップ 12/18 10:00"
+    }
+   ]
+  },
+  {
+   "id": "hidden-ny-ugg-hardware-boot-collection-2",
+   "name": "【2026年 12/18 発売予定】HIDDEN NY x UGG “Hardware Boot” COLLECTION 2 (ヒドゥンニューヨーク アグ “ハードウェアブーツ”)",
+   "short": "【2026年 12/18 発売予定】",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ UGG",
+   "resale": "",
+   "url": "https://www.fullress.com/hidden-ny-ugg-hardware-boot-collection-2/",
+   "q": "【2026年 12/18 発売予定】",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "【2026年 12/18 発売予定】HIDDEN NY x UGG “Hardware Boot” COLLECTION 2 (ヒドゥンニューヨーク アグ “ハードウェアブーツ”)"
+    }
+   ]
+  },
+  {
+   "id": "neighborhood-jeff-hamilton-2026-fw",
+   "name": "NEIGHBORHOOD × Jeff Hamilton コラボアイテムが2025年 12/19 発売 (ネイバーフッド ジェフ・ハミルトン)",
+   "short": "NEIGHBORHOOD × Jef",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "販売 抽選情報・販売方法▼ ・ NEIGHBORHOOD",
+   "resale": "",
+   "url": "https://www.fullress.com/neighborhood-jeff-hamilton-2026-fw/",
+   "q": "NEIGHBORHOOD × Jef",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "NEIGHBORHOOD × Jeff Hamilton コラボアイテムが2025年 12/19 発売 (ネイバーフッド ジェフ・ハミルトン)"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-17 【2026年 12/18 発売】NIKE AIR FORCE 1 07 LOW “Basketball/Sesame/Pale Ivory” (ナイ"
+    }
+   ]
+  },
+  {
+   "id": "nike-air-force-1-07-low-basketball-sesame-pale-ivory-ir3534-",
+   "name": "【2026年 12/18 発売】NIKE AIR FORCE 1 07 LOW “Basketball/Sesame/Pale Ivory” (ナイキ エア フォース ロー “バスケットボール/セサミ/ペールアイボリー”) [IR3534-201]",
+   "short": "【2026年 12/18 発売】NI",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ A+S 12/18 9:00",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-air-force-1-07-low-basketball-sesame-pale-ivory-ir3534-201/",
+   "q": "【2026年 12/18 発売】NI",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "【2026年 12/18 発売】NIKE AIR FORCE 1 07 LOW “Basketball/Sesame/Pale Ivory” (ナイキ エア フォース ロー “バス"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "9:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報/RAFFLE・販売方法▼ ・ A+S 12/18 9:00"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-17 NEIGHBORHOOD × Jeff Hamilton コラボアイテムが2025年 12/19 発売 (ネイバーフッド ジェフ・ハミルトン)"
+    }
+   ]
+  },
+  {
+   "id": "carhartt-2027-new-year",
+   "name": "【2027年 初売り】Carharttから福袋が1/2 から発売 (カーハート)",
+   "short": "【2027年 初売り】Carhart",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ carhartt",
+   "resale": "",
+   "url": "https://www.fullress.com/carhartt-2027-new-year/",
+   "q": "【2027年 初売り】Carhart",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 初売り】Carharttから福袋が1/2 から発売 (カーハート)"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-17 HUF ESSENTIAL COLLECTION 2026が12/18 発売 (ハフ エッセンシャル コレクション)"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-17 HUMAN MADE SEASON 32 [2026年 秋冬] ニューアイテムが12/19 発売 (ヒューマンメイド 2026 FW)"
+    }
+   ]
+  },
+  {
+   "id": "huf-essential-collection-2026",
+   "name": "HUF ESSENTIAL COLLECTION 2026が12/18 発売 (ハフ エッセンシャル コレクション)",
+   "short": "HUF ESSENTIAL COLL",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ HUF",
+   "resale": "",
+   "url": "https://www.fullress.com/huf-essential-collection-2026/",
+   "q": "HUF ESSENTIAL COLL",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "HUF ESSENTIAL COLLECTION 2026が12/18 発売 (ハフ エッセンシャル コレクション)"
+    },
+    {
+     "date": "2027-01-22",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-17 “EDIFICE”と「Honda TYPE R」のコラボレーションモデル「CASIO ECB-2300HTR」が2027年 1/22 発売 (エディ"
+    },
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-17 【2027年 初売り】Carharttから福袋が1/2 から発売 (カーハート)"
+    }
+   ]
+  },
+  {
+   "id": "edifice-honda-type-r-casio-ecb-2300htr",
+   "name": "“EDIFICE”と「Honda TYPE R」のコラボレーションモデル「CASIO ECB-2300HTR」が2027年 1/22 発売 (エディフィス ホンダ タイプアール カシオ)",
+   "short": "“EDIFICE”と",
+   "price": "¥88,000",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ カシオオンライン",
+   "resale": "",
+   "url": "https://www.fullress.com/edifice-honda-type-r-casio-ecb-2300htr/",
+   "q": "“EDIFICE”と",
+   "events": [
+    {
+     "date": "2027-01-22",
+     "time": "",
+     "kind": "release",
+     "what": "“EDIFICE”と「Honda TYPE R」のコラボレーションモデル「CASIO ECB-2300HTR」が2027年 1/22 発売 (エディフィス ホンダ タイプアール カ"
+    },
+    {
+     "date": "2026-12-24",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-17 BOØWY初のジャケ写アパレル第2弾が2026年 12/24 発売 (ボウイ 氷室京介 布袋寅泰 松井恒松 高橋まこと)"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-17 HUF ESSENTIAL COLLECTION 2026が12/18 発売 (ハフ エッセンシャル コレクション)"
+    }
+   ]
+  },
+  {
+   "id": "yoke-x-phenix-for-the-tokyo",
+   "name": "YOKE × +Phenix for THE TOKYO トリプルコラボ第3弾が登場",
+   "short": "YOKE × +Phenix for",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/yoke-x-phenix-for-the-tokyo/",
+   "q": "YOKE × +Phenix for",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "10:00",
+     "kind": "release",
+     "what": "発売時間 12/18 10:00〜｜THE TOKYO 公式オンラインストア、渋谷"
+    }
+   ]
+  },
+  {
    "id": "human-made-nagoya",
    "name": "【抽選開始】HUMAN MADE® 名古屋 の詳細が発表",
    "short": "【抽選開始】HUMAN MADE® ",
@@ -5308,14 +5839,14 @@
   },
   {
    "id": "supreme-26fw-week18",
-   "name": "Supreme × 日本人写真家 Hiromix のコラボTシャツが今週発売",
-   "short": "Supreme × 日本人写真家 H",
+   "name": "Supreme 2026年秋冬コレクション WEEK18 の海外オンライン完売スピードランキングが公開",
+   "short": "Supreme 2026年秋冬コレク",
    "price": "Chưa ghi",
-   "level": 3,
+   "level": 2,
    "note": "",
    "resale": "",
    "url": "https://yakkun-fashion.jp/supreme-26fw-week18/",
-   "q": "Supreme × 日本人写真家 H",
+   "q": "Supreme 2026年秋冬コレク",
    "events": [
     {
      "date": "2026-12-19",
@@ -5425,7 +5956,7 @@
    "name": "BOØWY初のジャケ写アパレル第2弾が2026年 12/24 発売 (ボウイ 氷室京介 布袋寅泰 松井恒松 高橋まこと)",
    "short": "BOØWY初のジャケ写アパレル第2弾",
    "price": "¥800",
-   "level": 1,
+   "level": 2,
    "note": "販売 抽選情報・販売方法▼ ・ タワーレコード",
    "resale": "",
    "url": "https://www.fullress.com/boowy-cd-jacket-2nd/",
@@ -5442,6 +5973,12 @@
      "time": "",
      "kind": "release",
      "what": "Prev 2026-12-17 MENS BIGIとadidas直営店定、adidas Originals SAMBA OG EXCLUSIVE MODELが2026年 12/19"
+    },
+    {
+     "date": "2027-01-22",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-17 “EDIFICE”と「Honda TYPE R」のコラボレーションモデル「CASIO ECB-2300HTR」が2027年 1/22 発売 (エディ"
     }
    ]
   },
@@ -5549,6 +6086,195 @@
      "time": "21:00",
      "kind": "release",
      "what": "アイテムはTシャツ、ロングスリーブTシャツ、サーマル、スウェット、フーディ、スタジャンなどで構成。定番の“Big Logo”は引き続き展開されるほか、アップデート版のスタジャンでは"
+    }
+   ]
+  },
+  {
+   "id": "nike-air-max-95-big-bubble-baroque-brown-fauna-brown-jf8764-",
+   "name": "【2026年 12月 発売】NIKE AIR MAX 95 BIG BUBBLE “Baroque Brown/Fauna Brown” (ナイキ エア マックス ビッグバブル “バロックブラウン/ファウナブラウン”) [JF8764-237]",
+   "short": "【2026年 12月 発売】NIKE",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ABC-MART GS",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-air-max-95-big-bubble-baroque-brown-fauna-brown-jf8764-237/",
+   "q": "【2026年 12月 発売】NIKE",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-17 AVIREX × SUBU “ICONIC VARSITY MODEL” 第2弾が2026年 12/19 発売 (アヴィレックス スブ “アイコニッ"
+    }
+   ]
+  },
+  {
+   "id": "subu-avirex-2026-fw-iconic-varsity-model",
+   "name": "AVIREX × SUBU “ICONIC VARSITY MODEL” 第2弾が2026年 12/19 発売 (アヴィレックス スブ “アイコニック バーシティ モデル”)",
+   "short": "AVIREX × SUBU “ICO",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ AVIREX 1/24 00:00",
+   "resale": "",
+   "url": "https://www.fullress.com/subu-avirex-2026-fw-iconic-varsity-model/",
+   "q": "AVIREX × SUBU “ICO",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "AVIREX × SUBU “ICONIC VARSITY MODEL” 第2弾が2026年 12/19 発売 (アヴィレックス スブ “アイコニック バーシティ モデル”)"
+    },
+    {
+     "date": "2027-01-24",
+     "time": "00:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ AVIREX 1/24 00:00"
+    }
+   ]
+  },
+  {
+   "id": "nike-air-max-95-big-bubble-black-iron-grey-ja7437-001",
+   "name": "【2027年 1月 発売予定】NIKE AIR MAX 95 BIG BUBBLE “Black/Iron Grey” (ナイキ エア マックス ビッグバブル “ブラック/アイアングレー”) [JA7437-001]",
+   "short": "【2027年 1月 発売予定】NIK",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-air-max-95-big-bubble-black-iron-grey-ja7437-001/",
+   "q": "【2027年 1月 発売予定】NIK",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-17 FTC x NANGA “EXPLORER DOWN JACKET”が2026年 12/19 発売 (エフティシー ナンガ)"
+    }
+   ]
+  },
+  {
+   "id": "human-made-season-31-2026-fw-1219",
+   "name": "HUMAN MADE SEASON 32 [2026年 秋冬] ニューアイテムが12/19 発売 (ヒューマンメイド 2026 FW)",
+   "short": "HUMAN MADE SEASON ",
+   "price": "¥10,780 – ¥96,800",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ HUMAN MADE 同日 11:00",
+   "resale": "",
+   "url": "https://www.fullress.com/human-made-season-31-2026-fw-1219/",
+   "q": "HUMAN MADE SEASON ",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "HUMAN MADE SEASON 32 [2026年 秋冬] ニューアイテムが12/19 発売 (ヒューマンメイド 2026 FW)"
+    },
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-17 【2027年 初売り】Carharttから福袋が1/2 から発売 (カーハート)"
+    }
+   ]
+  },
+  {
+   "id": "neighborhood-x-jeff-hamilton-26fw-stadium-jacket",
+   "name": "NEIGHBORHOOD × Jeff Hamilton 26FW『STADIUM JACKET』が登場",
+   "short": "NEIGHBORHOOD × Jef",
+   "price": "¥176,000",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/neighborhood-x-jeff-hamilton-26fw-stadium-jacket/",
+   "q": "NEIGHBORHOOD × Jef",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "脇接ぎにピスネームを付属し、専用ガーメントバッグが同梱されます。 NEIGHBORHOOD × Jeff Hamilton 26FW『STADIUM JACKET』は、12月19日"
+    },
+    {
+     "date": "2027-02-18",
+     "time": "",
+     "kind": "release",
+     "what": "おすすめ記事 WILDSIDE YOHJI YAMAMOTO × NEIGHBORHOOD の初コラボコレクションが2月18日(水)に発売予定"
+    }
+   ]
+  },
+  {
+   "id": "a-d-s-r-2027-1st-collection-mfs-exclusive-eyewear-release-in",
+   "name": "A.D.S.R. が2027年 1st コレクションを発表 ── MFS との限定コラボアイウェアも登場",
+   "short": "A.D.S.R. が2027年 1s",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/a-d-s-r-2027-1st-collection-mfs-exclusive-eyewear-release-info",
+   "q": "A.D.S.R. が2027年 1s",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "一方、2027年1stコレクションでは、1990年代以降に多様な音楽的要素を横断しながら発展した“LEFTFIELD ELECTRONICA”にフォーカス。ラテン語で定型化される以"
+    }
+   ]
+  },
+  {
+   "id": "toga-tabio-collaboration-vol7-socks-releas-info",
+   "name": "TOGA x Tabioの第7弾コラボソックスが登場",
+   "short": "TOGA x Tabioの第7弾コラ",
+   "price": "¥2,420 – ¥8,580",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/toga-tabio-collaboration-vol7-socks-releas-info",
+   "q": "TOGA x Tabioの第7弾コラ",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "ラインアップは、グリーン、イエロー、ブルーの3色を用意するブロックチェックソックス（2,420円）、ウェスタンモチーフリブソックス（2,640円）、アーガイル刺繍ソックス（2,64"
+    }
+   ]
+  },
+  {
+   "id": "freshservice-fresh-drink-service-ramen-bowl-restock-info",
+   "name": "FreshService の飲食にまつわるプロダクトシリーズ “フレッシュ ドリンク サービス” が再登場",
+   "short": "FreshService の飲食にま",
+   "price": "¥880 – ¥26,400",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/freshservice-fresh-drink-service-ramen-bowl-restock-info",
+   "q": "FreshService の飲食にま",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "12:00",
+     "kind": "release",
+     "what": "アパレルでは“サービス ワーク”シリーズの全型がリストック。一見するとミニマルな日常着でありながら、撥水・撥油・防汚機能を備え、飲食の現場で求められる実用性を日常のシーンにも取り入"
+    }
+   ]
+  },
+  {
+   "id": "vaultroom-marmot-2nd-collaboration-release-info",
+   "name": "vaultroom と Marmot がコラボレーション第2弾を発表 ── 新作ジャケットを含む全3型を展開",
+   "short": "vaultroom と Marmot",
+   "price": "¥12,100 – ¥68,200",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/vaultroom-marmot-2nd-collaboration-release-info",
+   "q": "vaultroom と Marmot",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "ルックブックには、〈vaultroom〉のゲーミングコミュニティに参加するラッパーのralph（ラルフ）を起用。〈Marmot〉が培ってきたアウトドアウェアの機能性と、〈vault"
     }
    ]
   },
@@ -5685,6 +6411,25 @@
    ]
   },
   {
+   "id": "wildside-yohji-yamamoto-rocky-mountain-featherbed-4th",
+   "name": "WILDSIDE YOHJI YAMAMOTO × Rocky Mountain Featherbed 第4弾コラボアイテムが2026年 12/23 発売 (ヨウジヤマモト ロッキーマウンテン)",
+   "short": "WILDSIDE YOHJI YAM",
+   "price": "¥121,000",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ Yohji Yamamoto",
+   "resale": "",
+   "url": "https://www.fullress.com/wildside-yohji-yamamoto-rocky-mountain-featherbed-4th/",
+   "q": "WILDSIDE YOHJI YAM",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "time": "",
+     "kind": "release",
+     "what": "WILDSIDE YOHJI YAMAMOTO × Rocky Mountain Featherbed 第4弾コラボアイテムが2026年 12/23 発売 (ヨウジヤマモト ロッキ"
+    }
+   ]
+  },
+  {
    "id": "nike-air-jordan-8-retro-knicks-ix8479-010",
    "name": "Nike Air Jordan 8 Retro “Knicks”が12月24日より発売［IX8479-010］",
    "short": "Nike Air Jordan 8 ",
@@ -5806,6 +6551,31 @@
    ]
   },
   {
+   "id": "new-balance-lunar-year-u18901xh-u189034n-u204l7k7-u204l8h6-u",
+   "name": "【2027年 1/1 発売】New Balance “Lunar Year” U18901XH & U189034N & U204L7K7 & U204L8H6 & U57442F & U5744IN & U880R3YD & U880R4PN & UMT103FZ & UMT1089R (ニューバランス)",
+   "short": "【2027年 1/1 発売】New ",
+   "price": "¥14,960 – ¥29,920",
+   "level": 3,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ 【U18901XHのみ】atmos web抽選 12/18 10:00~12/30 8:59",
+   "resale": "",
+   "url": "https://www.fullress.com/new-balance-lunar-year-u18901xh-u189034n-u204l7k7-u204l8h6-u57442f-u5744in-u880r3yd-u880r4pn-umt103fz-umt1089r/",
+   "q": "【2027年 1/1 発売】New ",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 1/1 発売】New Balance “Lunar Year” U18901XH & U189034N & U204L7K7 & U204L8H6 & U57442F"
+    },
+    {
+     "date": "2026-12-30",
+     "time": "8:59",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報/RAFFLE・販売方法▼ ・ 【U18901XHのみ】atmos web抽選 12/18 10:00~12/30 8:59"
+    }
+   ]
+  },
+  {
    "id": "uniqlo-theory-2027-ss",
    "name": "UNIQLO × Theory 2027 SS コラボレーションが2027年 1/1 発売 (ユニクロ セオリー)",
    "short": "UNIQLO × Theory 20",
@@ -5865,6 +6635,25 @@
      "time": "",
      "kind": "release",
      "what": "〈Nike〉によるメンズ28cmを用いた一定条件下での試験では、Alphafly 3（アルファフライ 3）と比較して約10％軽量で、最大40％多いエネルギーリターンを記録。こうした"
+    }
+   ]
+  },
+  {
+   "id": "beams-heart-2026-2027-faux-leather-paneled-denim-blouson",
+   "name": "BEAMS HEART 2026-2027 “フェイクレザー 切替 デニム ブルゾン”が3月上旬 発売 (ビームスハート)",
+   "short": "BEAMS HEART 2026-2",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ BEAMS オンライン",
+   "resale": "",
+   "url": "https://www.fullress.com/beams-heart-2026-2027-faux-leather-paneled-denim-blouson/",
+   "q": "BEAMS HEART 2026-2",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-18 【2027年 1/1 発売】New Balance “Lunar Year” U18901XH & U189034N & U204L7K7 & U2"
     }
    ]
   },
@@ -5976,6 +6765,44 @@
    ]
   },
   {
+   "id": "psg-x-nike-air-jordan-5-retro-grey",
+   "name": "PSG x Nike Air Jordan 5 Retro “Off White/Obsidian”が1月16日より発売予定 ［JU4907-100］",
+   "short": "PSG x Nike Air Jor",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/psg-x-nike-air-jordan-5-retro-grey/",
+   "q": "PSG x Nike Air Jor",
+   "events": [
+    {
+     "date": "2027-01-16",
+     "time": "",
+     "kind": "release",
+     "what": "PSG x Nike Air Jordan 5 Retro “Off White/Obsidian”が1月16日より発売予定 ［JU4907-100］"
+    }
+   ]
+  },
+  {
+   "id": "nike-w-air-force-1-07-low-white-arctic-pink-pink-spell-ja768",
+   "name": "【2027年 1月 発売予定】NIKE W AIR FORCE 1 07 LOW “White/Arctic Pink/Pink Spell” (ナイキ エア フォース ロー “ホワイト/ピンク”) [JA7682-100]",
+   "short": "【2027年 1月 発売予定】NIK",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-w-air-force-1-07-low-white-arctic-pink-pink-spell-ja7682-100/",
+   "q": "【2027年 1月 発売予定】NIK",
+   "events": [
+    {
+     "date": "2027-01-16",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-17 【2027年 1/16 発売予定】PSG/Paris Saint Germain × NIKE AIR JORDAN 5 RETRO “Off Wh"
+    }
+   ]
+  },
+  {
    "id": "free-the-youth-x-nike-air-jordan-3-retro-og-sp-iu0737-001",
    "name": "Free The Youth x Air Jordan 3 (IU0737-001)",
    "short": "AJ3 FTY",
@@ -5994,25 +6821,6 @@
     }
    ],
    "manual": true
-  },
-  {
-   "id": "the-north-face-eye-junya-watanabe-man-holiday-2026",
-   "name": "eYe Junya Watanabe MAN × THE NORTH FACE 2026年ホリデーコレクションが発売予定",
-   "short": "eYe Junya Watanabe",
-   "price": "Chưa ghi",
-   "level": 1,
-   "note": "",
-   "resale": "",
-   "url": "https://yakkun-fashion.jp/the-north-face-eye-junya-watanabe-man-holiday-2026/",
-   "q": "eYe Junya Watanabe",
-   "events": [
-    {
-     "date": "2027-02-06",
-     "time": "",
-     "kind": "release",
-     "what": "おすすめ記事 THE NORTH FACE × CDG のコラボコレクション第3弾が2月6日(金)に発売予定"
-    }
-   ]
   },
   {
    "id": "nike-air-force-1-07-low-black-white-jf5487-001",
