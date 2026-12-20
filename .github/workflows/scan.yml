@@ -30,12 +30,15 @@ jobs:
       - name: Quét uptodate.tokyo
         if: github.event_name != 'push'
         run: python scan.py
+      - name: Gom tin phát hành hôm nay (trang hom-nay)
+        if: github.event_name != 'push'
+        run: python homnay.py || echo "homnay.py lỗi, giữ dữ liệu cũ"
       - name: Lưu data.json
         if: github.event_name != 'push'
         run: |
           git config user.name "lich-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data.json
+          git add docs/data.json docs/releases.json
           git diff --cached --quiet || git commit -m "Cập nhật lịch $(TZ=Asia/Tokyo date +%F)"
           git push
       - uses: actions/configure-pages@v5

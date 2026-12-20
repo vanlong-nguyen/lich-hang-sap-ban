@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ff4a1c">
+<title>Đồ phát hành hôm nay</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#111,#f3eee9);--mute:light-dark(#666,#a99f98);--line:light-dark(#e4e0dc,#2e2622);--acc:#ff4a1c;--card:light-dark(#f6f4f2,#1c1512);--hi:light-dark(#0a7d3c,#4fd18b);--mid:light-dark(#b26b00,#f0b44c);--lo:light-dark(#8a8580,#7d746e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;padding-bottom:env(safe-area-inset-bottom)}
+h1,h2,.big{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(30px,7vw,52px)}
+h2{font-size:24px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(14px,env(safe-area-inset-left))}
+header{background:var(--acc);color:#fff;padding-top:env(safe-area-inset-top)}
+header .wrap{padding-block:16px 14px;display:grid;gap:12px}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:6px 12px}
+.sub{opacity:.92;font-size:14px}
+.status{font-size:12px;opacity:.85}
+.days{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:-14px;padding-inline:14px}
+.days::-webkit-scrollbar{display:none}
+.days button{flex:none;scroll-snap-align:start;width:62px;min-height:66px;border:0;border-radius:10px;background:rgba(0,0,0,.18);color:#fff;font:600 12px "Instrument Sans",sans-serif;cursor:pointer;display:grid;place-items:center;padding:6px 4px;line-height:1.15}
+.days button b{font:800 22px "Sofia Sans Condensed",sans-serif}
+.days button.on{background:#fff;color:var(--acc)}
+.days button .c{font-size:11px;opacity:.85}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .wrap{display:grid;gap:8px;padding-block:8px}
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-inline:-14px;padding-inline:14px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;min-height:40px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:0 14px;font:500 15px "Instrument Sans",sans-serif;cursor:pointer;white-space:nowrap}
+.tabs button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filters{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px}
+input,select{font:16px "Instrument Sans",sans-serif;min-height:42px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
+select{width:auto;max-width:9.5em}
+input:focus,select:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+main .wrap{padding-block:14px 40px}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin:2px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.it{background:var(--card);border-radius:14px;padding:12px;position:relative}
+.row1{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;cursor:pointer}
+.it img,.it .noimg{width:92px;height:92px;object-fit:cover;border-radius:10px;background:#fff}
+.it .noimg{display:grid;place-items:center;color:#aaa;font-size:12px;background:var(--line)}
+.it h3{font-size:15px;line-height:1.35;margin:0 0 6px;font-weight:600;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;padding-right:30px}
+.it.open h3{-webkit-line-clamp:unset}
+.meta{display:flex;flex-wrap:wrap;gap:4px 8px;font-size:13px;color:var(--mute);align-items:center}
+.price{font:800 21px "Sofia Sans Condensed",sans-serif;color:var(--ink)}
+.tag{font-size:12px;padding:1px 8px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--ink);white-space:nowrap}
+.tag.抽選{background:var(--acc);color:#fff;border-color:var(--acc)}
+.tag.today{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.score{display:inline-flex;align-items:center;gap:5px;font-weight:600;font-size:13px;white-space:nowrap}
+.score i{display:inline-block;width:38px;height:7px;border-radius:4px;background:var(--line);overflow:hidden;position:relative}
+.score i b{position:absolute;inset:0 auto 0 0;background:currentColor}
+.s-hi{color:var(--hi)}.s-mid{color:var(--mid)}.s-lo{color:var(--lo)}
+.star{position:absolute;top:4px;right:4px;border:0;background:none;font-size:24px;line-height:1;cursor:pointer;color:var(--mute);width:44px;height:44px}
+.star.on{color:var(--acc)}
+.more{display:none;margin-top:12px;border-top:1px solid var(--line);padding-top:12px;gap:10px}
+.it.open .more{display:grid}
+.why{display:flex;flex-wrap:wrap;gap:4px}
+.why span{font-size:12px;padding:2px 8px;border-radius:6px;background:var(--bg)}
+.why .p{color:var(--hi)}.why .m{color:var(--lo)}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:end}
+.calc label{display:grid;gap:2px;font-size:12px;color:var(--mute)}
+.res{grid-column:1/-1;display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+.res .big{font-size:30px}
+.pos{color:var(--hi)}.neg{color:var(--acc)}
+.links{display:flex;gap:8px;flex-wrap:wrap}
+.links a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:10px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:14px}
+.links a.g{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.set{background:var(--card);border-radius:14px;padding:12px;margin-bottom:12px;display:none;gap:8px;grid-template-columns:1fr 1fr}
+.set.show{display:grid}
+.set label{display:grid;gap:2px;font-size:12px;color:var(--mute)}
+.set p{grid-column:1/-1;margin:0;font-size:13px;color:var(--mute)}
+.gear{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;min-height:40px;padding:0 12px;font:500 14px "Instrument Sans",sans-serif;cursor:pointer}
+.empty{padding:40px 0;color:var(--mute)}
+footer{color:var(--mute);font-size:13px;padding:0 0 32px}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style></head>
+<body>
+<header><div class="wrap">
+  <div class="top">
+    <div><h1 id="title">Phát hành hôm nay</h1><div class="sub" id="sub">Đang tải…</div></div>
+    <div class="status" id="status"></div>
+  </div>
+  <div class="days" id="days" aria-label="Chọn ngày"></div>
+</div></header>
+
+<div class="bar"><div class="wrap">
+  <div class="tabs" id="tabs">
+    <button data-v="day" class="on">Theo ngày</button>
+    <button data-v="week">7 ngày tới</button>
+    <button data-v="top">Dễ lời nhất</button>
+    <button data-v="new">Mới đăng</button>
+    <button data-v="star">Đã đánh dấu</button>
+    <button data-v="later">Chưa rõ ngày</button>
+  </div>
+  <div class="filters">
+    <input id="q" type="search" placeholder="Tìm: jordan, supreme, SKU…" aria-label="Tìm">
+    <select id="kind" aria-label="Loại"><option value="">Mọi loại</option><option>Phát hành</option><option>抽選</option><option>Đặt trước</option><option>Bán lại</option><option>Sale</option><option>Tin đồn</option><option>Tin tức</option></select>
+    <select id="sort" aria-label="Sắp xếp"><option value="score">Lời cao trước</option><option value="pub">Mới đăng trước</option><option value="date">Ngày bán sớm trước</option><option value="price">Giá thấp trước</option></select>
+  </div>
+</div></div>
+
+<main><div class="wrap">
+  <div class="head"><h2 id="lt">Danh sách</h2><div class="row" style="display:flex;gap:8px;align-items:center"><span class="meta" id="lc"></span><button class="gear" id="gear" type="button">Phí & ship</button></div></div>
+  <div class="set" id="set">
+    <label>Phí sàn khi bán lại (%)<input id="feeP" inputmode="decimal"></label>
+    <label>Phí ship mỗi món (¥)<input id="shipY" inputmode="numeric"></label>
+    <p>Dùng để tính lãi khi mày nhập giá bán lại dự kiến. メルカリ 10%, Yahoo!フリマ 5%, SNKRDUNK khoảng 7–9%.</p>
+  </div>
+  <div class="grid" id="list"></div>
+</div></main>
+<footer><div class="wrap"><p><a href="../" style="color:inherit">Mở lịch tháng (Lịch hàng sắp bán)</a></p>Tin lấy tự động mỗi sáng (GitHub Actions) từ fullress.com, uptodate.tokyo, yakkun-fashion.jp. Ngày, giá và điểm "khả năng lời" do máy đọc tiêu đề mà đoán (dựa vào collab, dòng giày hot, 抽選, số lượng giới hạn, giá niêm yết), không phải giá thị trường thật: trước khi mua hãy xem giá trên SNKRDUNK hoặc メルカリ bằng nút trong từng món.</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const parse=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const yen=n=>(n<0?'-¥':'¥')+Math.abs(Math.round(n)).toLocaleString('ja-JP');
+const num=v=>{const x=parseFloat(String(v??'').replace(/[^\d.-]/g,''));return isNaN(x)?0:x};
+const WD=['CN','T2','T3','T4','T5','T6','T7'];
+const SRC={fullress:'Fullress',uptodate:'UP TO DATE',yakkun:'Yakkun'};
+const today=ymd(new Date());
+let items=[], view='day', day=today, open=null, stars={}, est={}, cfg={fee:10,ship:1000};
+try{stars=JSON.parse(localStorage.getItem('ph-stars')||'{}')}catch(_){}
+try{est=JSON.parse(localStorage.getItem('ph-est')||'{}')}catch(_){}
+try{Object.assign(cfg,JSON.parse(localStorage.getItem('ph-cfg')||'{}'))}catch(_){}
+const keep=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}};
+const addDays=(s,n)=>{const d=parse(s);d.setDate(d.getDate()+n);return ymd(d)};
+const label=s=>{const d=parse(s);return WD[d.getDay()]+' '+d.getDate()+'/'+(d.getMonth()+1)};
+const safeUrl=u=>/^https:\/\//.test(u||'')?u:'#';
+const safeImg=u=>/^https:\/\/[^\s"'<>]+$/.test(u||'')?u:'';
+
+/* ---- Điểm khả năng lời: đoán từ tiêu đề, loại bán và giá niêm yết ---- */
+const RULES=[
+ [/travis\s*scott|off-?white|sacai|fragment|union\s*la|a\s*ma\s*mani[eè]re|kaws|cactus\s*plant|cpfm|j\s*balvin|bodega|patta|aim[eé]\s*leon\s*dore|sp5der|stray\s*rats|cl[o0]t|social\s*status|nigel\s*cabourn|jjjjound/i,35,'Collab rất hot'],
+ [/supreme/i,25,'Supreme'],
+ [/stussy|ステューシー|kith|human\s*made|neighborhood|wtaps|bape|a\s*bathing\s*ape|undercover|comme\s*des|cdg|palace|fear\s*of\s*god|essentials|ennoy|エンノイ|1017|alyx|wind\s*and\s*sea|kaikai|村上隆|pokemon|ポケモン/i,12,'Brand/collab được săn'],
+ [/[×✕]|\sx\s/i,6,'Có collab'],
+ [/jordan\s*1\s*(retro\s*)?high\s*og|jordan\s*1\s*high\s*og|aj1\s*high/i,20,'Jordan 1 High OG'],
+ [/jordan\s*(4|3|11|5|6)\s*retro|jordan\s*(4|3|11|5|6)\b/i,20,'Jordan 3/4/5/6/11'],
+ [/jordan\s*1\s*low\s*og|sb\s*dunk|dunk\s*low\s*(pro\s*)?sb|nike\s*sb\s*dunk/i,16,'Jordan 1 Low OG / SB Dunk'],
+ [/dunk\s*(low|high)/i,6,'Dunk'],
+ [/yeezy|kobe\s*(4|5|6|8)|protro/i,18,'Dòng hot (Yeezy/Kobe)'],
+ [/made\s*in\s*(usa|uk)|990v|992|993|1906r|2002r|1000/i,6,'NB dòng được săn'],
+ [/gel-?(kayano\s*14|1130|nyc|lyte\s*iii)|onitsuka|salomon\s*xt-?6|xt-?6|asics.*[×x]/i,6,'Dòng đang lên'],
+ [/(\d{2,4})\s*(足|個|着|点|本|pairs?)\s*限定|限定\s*(\d{2,4})|limited\s*to\s*\d+|世界\s*\d+\s*足|数量限定|完全受注|enumerated/i,18,'Số lượng giới hạn'],
+ [/限定|limited|exclusive|別注|先行/i,5,'Hàng giới hạn/別注'],
+ [/\b(sp|qs|prm|og)\b/i,4,'Bản SP/QS/OG'],
+ [/再販|restock|リストック|再入荷/i,-6,'Bán lại (đã từng bán)'],
+ [/\b07\b|essential|basic|ベーシック|定番|ユニクロ|uniqlo|gu\b|h&m|outlet/i,-15,'Hàng phổ thông'],
+ [/tee|t-?shirt|ソックス|socks?|キャップ|cap\b|アクセサリー|キーホルダー|ステッカー|sweat|スウェット|パンツ|pants|シャツ|shirt/i,-8,'Quần áo/phụ kiện (lãi mỏng)'],
+ [/福袋/i,-5,'福袋 (khó đoán)'],
+ [/\bw\b|wmns|women|ウィメンズ/i,-3,'Size nữ (ít người mua hơn)'],
+ [/リーク|噂|登場か|匂わす|模様|確定との/i,-4,'Chưa chắc chắn'],
+];
+function scoreOf(x){
+  const t=x.title||'', why=[];
+  let s=35;
+  for(const[r,p,w]of RULES)if(r.test(t)){s+=p;why.push([p,w])}
+  if(x.kind==='抽選'){s+=14;why.push([14,'Bán bằng 抽選 (cầu > cung)'])}
+  if(x.kind==='Sale'){s-=35;why.push([-35,'Tin giảm giá'])}
+  if(x.kind==='Tin tức'){s-=15;why.push([-15,'Chỉ là tin tức'])}
+  if(x.kind==='Tin đồn'){s-=8;why.push([-8,'Tin đồn'])}
+  const p=x.price||0;
+  if(p&&p<=20000&&s>=45){s+=5;why.push([5,'Giá niêm yết thấp, dễ có chênh lệch'])}
+  if(p>=80000){s-=8;why.push([-8,'Giá cao, vốn lớn'])}
+  if(!p){why.push([0,'Không rõ giá'])}
+  s=Math.max(0,Math.min(100,Math.round(s)));
+  return{s,why,lv:s>=65?'hi':s>=48?'mid':'lo',txt:s>=65?'Cao':s>=48?'Khá':s>=35?'Thấp':'Rất thấp'};
+}
+
+function profit(x){
+  const r=num(est[x.id]);if(!r||!x.price)return null;
+  const net=r*(1-num(cfg.fee)/100)-num(cfg.ship);
+  const p=net-x.price;return{p,pct:p/x.price*100,net};
+}
+
+function days(){
+  const out=[];for(let i=-2;i<=14;i++){const k=addDays(today,i);out.push({k,n:items.filter(x=>(x.dates||[]).includes(k)).length})}
+  $('days').innerHTML=out.map(o=>{const d=parse(o.k);return`<button data-k="${o.k}" class="${view==='day'&&o.k===day?'on':''}"><span>${o.k===today?'Hôm nay':WD[d.getDay()]}</span><b>${d.getDate()}/${d.getMonth()+1}</b><span class="c">${o.n} món</span></button>`}).join('');
+}
+
+function card(x){
+  const img=safeImg(x.img), ds=x.dates||[], sc=x._sc, pr=profit(x), isOpen=open===x.id;
+  const dl=ds.length?ds.slice(0,3).map(k=>`<span class="tag ${k===today?'today':''}">${k===today?'Hôm nay':esc(label(k))}</span>`).join(''):(x.when?`<span class="tag">${esc(x.when)}</span>`:'');
+  const q=encodeURIComponent(((x.title||'').match(/\[([A-Z0-9]{5,}[-‐][0-9]{3})/)||[])[1]||(x.title||'').replace(/【[^】]*】|\(.*?\)|（.*?）|“|”|"/g,' ').replace(/\s+/g,' ').trim().slice(0,60));
+  return`<article class="it${isOpen?' open':''}" data-id="${esc(x.id)}">
+  <div class="row1" data-t="1">${img?`<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:'<div class="noimg">no img</div>'}
+  <div><h3>${esc(x.title)}</h3>
+  <div class="meta">${x.price?`<span class="price">${yen(x.price)}</span>`:''}<span class="score s-${sc.lv}" title="Điểm ${sc.s}/100"><i><b style="width:${sc.s}%"></b></i>Lời: ${sc.txt}</span></div>
+  <div class="meta" style="margin-top:4px">${x.kind?`<span class="tag ${esc(x.kind)}">${esc(x.kind)}</span>`:''}${dl}${pr?`<span class="${pr.p<0?'neg':'pos'}" style="font-weight:600">${yen(pr.p)} (${pr.pct.toFixed(0)}%)</span>`:''}</div>
+  </div></div>
+  <button class="star ${stars[x.id]?'on':''}" data-s="${esc(x.id)}" aria-label="Đánh dấu">${stars[x.id]?'★':'☆'}</button>
+  ${isOpen?`<div class="more">
+    <div><div class="meta" style="margin-bottom:4px">Điểm khả năng lời <b class="s-${sc.lv}">${sc.s}/100</b> vì:</div>
+    <div class="why">${sc.why.map(([p,w])=>`<span class="${p>0?'p':p<0?'m':''}">${p>0?'+':''}${p?p+' ':''}${esc(w)}</span>`).join('')}</div></div>
+    <div class="calc">
+      <label>Giá mua (niêm yết)<input value="${x.price?yen(x.price):'Chưa rõ'}" disabled></label>
+      <label>Giá bán lại dự kiến (¥)<input id="est-${esc(x.id)}" data-est="${esc(x.id)}" inputmode="numeric" placeholder="VD: 35000" value="${esc(est[x.id]||'')}"></label>
+      <div class="res" id="res-${esc(x.id)}">${resHtml(x)}</div>
+    </div>
+    <div class="links">
+      <a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">Xem bài gốc</a>
+      <a class="g" href="https://snkrdunk.com/search?keywords=${q}" target="_blank" rel="noopener">Giá SNKRDUNK</a>
+      <a class="g" href="https://jp.mercari.com/search?keyword=${q}&status=sold_out" target="_blank" rel="noopener">Đã bán メルカリ</a>
+    </div>
+    <div class="meta">${esc(SRC[x.src]||x.src)} · đăng ${esc((x.pub||'').slice(5,10).replace('-','/'))}${(x.brands||[]).length?' · '+esc(x.brands.join(', ')):''}</div>
+  </div>`:''}
+  </article>`;
+}
+function resHtml(x){
+  const pr=profit(x);
+  if(!x.price)return'<span class="meta">Bài không ghi giá, không tính được.</span>';
+  if(!pr)return`<span class="meta">Nhập giá bán lại để tính lãi (trừ phí ${num(cfg.fee)}% và ship ${yen(num(cfg.ship))}).</span>`;
+  return`<span>Lãi <b class="big ${pr.p<0?'neg':'pos'}">${yen(pr.p)}</b></span><span>Tỉ lệ <b class="big ${pr.p<0?'neg':'pos'}">${pr.pct.toFixed(0)}%</b></span><span class="meta">Thực nhận ${yen(pr.net)}</span>`;
+}
+
+function render(){
+  const q=$('q').value.trim().toLowerCase(), k=$('kind').value, so=$('sort').value;
+  let arr=items, t='';
+  if(view==='day'){arr=arr.filter(x=>(x.dates||[]).includes(day));t=(day===today?'Bán hôm nay · ':'Bán ')+label(day)}
+  if(view==='week'){const end=addDays(today,7);arr=arr.filter(x=>(x.dates||[]).some(d=>d>=today&&d<=end));t='Bán trong 7 ngày tới'}
+  if(view==='top'){arr=arr.filter(x=>x.kind!=='Sale'&&x.kind!=='Tin tức'&&((x.dates||[]).some(d=>d>=today)||!(x.dates||[]).length));t='Dễ lời nhất (sắp bán)'}
+  if(view==='new'){t='Tin mới đăng'}
+  if(view==='later'){arr=arr.filter(x=>!(x.dates||[]).length);t='Chưa rõ ngày bán'}
+  if(view==='star'){arr=arr.filter(x=>stars[x.id]);t='Món đã đánh dấu'}
+  if(q)arr=arr.filter(x=>(x.title+' '+(x.brands||[]).join(' ')+' '+(x.cats||[]).join(' ')).toLowerCase().includes(q));
+  if(k)arr=arr.filter(x=>x.kind===k);
+  const first=x=>(x.dates||[]).find(d=>d>=today)||(x.dates||[])[0]||'9999';
+  const S={score:(a,b)=>b._sc.s-a._sc.s||(b.pub||'').localeCompare(a.pub||''),pub:(a,b)=>(b.pub||'').localeCompare(a.pub||''),date:(a,b)=>first(a).localeCompare(first(b)),price:(a,b)=>(a.price||1e9)-(b.price||1e9)};
+  arr=[...arr].sort(view==='new'?S.pub:S[so]);
+  if(view==='new'||view==='top')arr=arr.slice(0,100);
+  $('lt').textContent=t;$('lc').textContent=arr.length+' món';
+  $('list').innerHTML=arr.length?arr.map(card).join(''):`<div class="empty">${items.length?'Không có món nào ở mục này.':'Chưa có dữ liệu.'}</div>`;
+  const tod=items.filter(x=>(x.dates||[]).includes(today)), hot=tod.filter(x=>x._sc.s>=65).length;
+  $('title').textContent=view==='day'&&day!==today?'Phát hành '+label(day):'Phát hành hôm nay';
+  $('sub').textContent=`${label(today)}: ${tod.length} món bán, ${hot} món khả năng lời cao`;
+  days();
+}
+
+$('days').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;day=b.dataset.k;view='day';setTab();render()});
+const setTab=()=>$('tabs').querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===view));
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;view=b.dataset.v;if(view==='day')day=today;setTab();render();b.scrollIntoView({block:'nearest',inline:'nearest'})});
+['q','kind','sort'].forEach(i=>$(i).addEventListener('input',render));
+$('list').addEventListener('click',e=>{
+  const s=e.target.closest('.star');
+  if(s){const id=s.dataset.s;if(stars[id])delete stars[id];else stars[id]=1;keep('ph-stars',stars);render();return}
+  if(e.target.closest('.row1')){const id=e.target.closest('.it').dataset.id;open=open===id?null:id;render();
+    const el=document.querySelector(`.it[data-id="${CSS.escape(id)}"]`);if(el&&open)el.scrollIntoView({block:'nearest'})}
+});
+$('list').addEventListener('input',e=>{
+  const id=e.target.dataset.est;if(!id)return;
+  const v=num(e.target.value);if(v)est[id]=v;else delete est[id];keep('ph-est',est);
+  const x=items.find(i=>i.id===id);if(x)$('res-'+id).innerHTML=resHtml(x);
+});
+$('gear').addEventListener('click',()=>$('set').classList.toggle('show'));
+$('feeP').value=cfg.fee;$('shipY').value=cfg.ship;
+['feeP','shipY'].forEach(i=>$(i).addEventListener('input',()=>{cfg.fee=num($('feeP').value);cfg.ship=num($('shipY').value);keep('ph-cfg',cfg);render()}));
+
+render();
+(async()=>{
+  try{
+    const r=await fetch('../releases.json?'+Date.now(),{cache:'no-store'});
+    const d=await r.json();
+    items=(d.items||[]).map(x=>{x._sc=scoreOf(x);return x});
+    $('status').textContent='Cập nhật '+String(d.updated||'').slice(5,16).replace('-','/');
+    render();
+  }catch(e){$('sub').textContent='Không tải được dữ liệu, thử mở lại trang.'}
+})();
+}
+</script>
+</body>
+</html>
