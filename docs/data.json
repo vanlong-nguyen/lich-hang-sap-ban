@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 10:43",
+ "updated": "2026-12-20 10:28",
  "items": [
   {
    "id": "jjjjound-x-hanwag-lhasa-2",
@@ -6844,6 +6844,75 @@
    ]
   },
   {
+   "id": "toga-x-tabio-part7",
+   "name": "TOGA x Tabio コラボソックス第7弾が国内1月1日よりオンラインでも発売",
+   "short": "TOGA x Tabio コラボソッ",
+   "price": "¥2,420 – ¥8,580",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/toga-x-tabio-part7/",
+   "q": "TOGA x Tabio コラボソッ",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "TOGA x Tabio コラボソックス第7弾が国内1月1日よりオンラインでも発売"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "トーガ × タビオ コラボ靴下 第7弾が登場。【2026年新作】 デザイナー 古田泰子（Yasuko Furuta）が1997年に立ち上げた東京発のファッションブランド「 TOGA"
+    }
+   ]
+  },
+  {
+   "id": "ennoy-26fw-boa-fleece-jacket",
+   "name": "ENNOY『BOA FLEECE JACKET』のWEB抽選が開始",
+   "short": "ENNOY",
+   "price": "¥38,500",
+   "level": 2,
+   "note": "ENNOY『BOA FLEECE JACKET』のWEB抽選が開始 / ENNOY『BOA FLEECE JACKET』のWEB抽選が開始 / ENNOY『BOA FLEECE JACKET』は、12月19日（土）12:00〜12月20日（日）12:00の期間で、公式オンラインストアにてWEB抽選が行われます。",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/ennoy-26fw-boa-fleece-jacket/",
+   "q": "ENNOY",
+   "events": [
+    {
+     "date": "2026-12-20",
+     "time": "12:00",
+     "kind": "lottery",
+     "what": "裏地にメッシュを用いることで十分な暖かさに通気性を兼ね備え、袖口と裾には伸縮性のあるパイピングを施しています。 ENNOY『BOA FLEECE JACKET』は、12月19日（土"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "",
+     "kind": "release",
+     "what": "ENNOY BOA FLEECE JACKET 発売日：2026年12月19日（土）"
+    }
+   ]
+  },
+  {
+   "id": "number-nine-by-takahiro-miyashita-fight-club-rules-t-shirt-i",
+   "name": "Number (N)ine by Takahiro Miyashita が映画『ファイト・クラブ』をモチーフにした新作Tシャツを発売",
+   "short": "Number",
+   "price": "¥31,900",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/number-nine-by-takahiro-miyashita-fight-club-rules-t-shirt-info",
+   "q": "Number",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "time": "21:09",
+     "kind": "release",
+     "what": "映画に登場するグラフィックやセリフを随所に取り入れた今回のTシャツ。フロントには、タイラー・ダーデンが地下に集まった男たちへ告げる“ファイト・クラブについて口外してはならない”とい"
+    }
+   ]
+  },
+  {
    "id": "forever-young-x-collaboration-urban-research",
    "name": "フォーエバーヤング x C™ollaboration URBAN RESEARCH 異色のコラボコレクションが国内12月20日より発売",
    "short": "フォーエバーヤング x C™olla",
@@ -6870,20 +6939,39 @@
   },
   {
    "id": "miyoshi-rug-pokemon-30th-anniversary-collaboration-pikachu-s",
-   "name": "MIYOSHI RUGによる『ポケモン』の30周年記念コレクションが再販",
-   "short": "MIYOSHI RUGによる",
+   "name": "MIYOSHI RUG による『ポケモン』の30周年記念コレクションが再販",
+   "short": "MIYOSHI RUG による",
    "price": "¥5,500 – ¥13,750",
    "level": 2,
    "note": "これまで3月と5月に抽選販売が行われてきた本コレクションだが、今回は抽選ではなく予約販売に変更。12月20日（日）21:00から22日（火）21:00まで、〈MIYOSHI RUG〉公式アプリを通じて受け付ける。予約数には上限が設けられ、上限に達し次第受付終了となる。商品は2027年3月下旬より順次配送予定。（*文中の商品価格は全て税込）",
    "resale": "",
    "url": "https://hypebeast.com/jp/2026/12/miyoshi-rug-pokemon-30th-anniversary-collaboration-pikachu-snorlax-ditto-poke-ball-pre-order-announcement",
-   "q": "MIYOSHI RUGによる",
+   "q": "MIYOSHI RUG による",
    "events": [
     {
      "date": "2026-12-20",
      "time": "21:00",
      "kind": "lottery",
      "what": "ラインアップには、座布団のようにも使えるPIKACHU RUG（ピカチュウ ラグ、13,750円）、玄関などに置きやすいサイズのMETAMON RUG（メタモン ラグ、9,900円"
+    }
+   ]
+  },
+  {
+   "id": "ishowspeed-balun",
+   "name": "IShowSpeedが自身のブランド『Balun』を設立。第一弾シューズ「SPD-01」が国内12月20日より発売",
+   "short": "IShowSpeedが自身のブランド",
+   "price": "¥10,900",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/ishowspeed-balun/",
+   "q": "IShowSpeedが自身のブランド",
+   "events": [
+    {
+     "date": "2026-12-20",
+     "time": "",
+     "kind": "release",
+     "what": "IShowSpeedが自身のブランド『Balun』を設立。第一弾シューズ「SPD-01」が国内12月20日より発売"
     }
    ]
   },
@@ -7305,6 +7393,31 @@
    ]
   },
   {
+   "id": "new-balance-lunar-new-year-collection-2027",
+   "name": "New Balance “Lunar New Year Collection 2027”が国内1月1日より発売 ［U18901XH / U189034N / U204L7K7 / U204L8H6 / U57442F / U5744IN / U880R3YD / U880R4PN / UMT103FZ / UMT1089R］",
+   "short": "New Balance “Lunar",
+   "price": "¥29,920",
+   "level": 3,
+   "note": "atmosオンライン（1890のみ抽選） WEB抽選 12/18〜12/30 8:59",
+   "resale": "",
+   "url": "https://uptodate.tokyo/new-balance-lunar-new-year-collection-2027/",
+   "q": "New Balance “Lunar",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "New Balance “Lunar New Year Collection 2027”が国内1月1日より発売 ［U18901XH / U189034N / U204L7K7 / "
+    },
+    {
+     "date": "2026-12-30",
+     "time": "8:59",
+     "kind": "lottery",
+     "what": "atmosオンライン（1890のみ抽選） WEB抽選 12/18〜12/30 8:59"
+    }
+   ]
+  },
+  {
    "id": "uniqlo-theory-2027-ss",
    "name": "UNIQLO × Theory 2027 SS コラボレーションが2027年 1/1 発売 (ユニクロ セオリー)",
    "short": "UNIQLO × Theory 20",
@@ -7475,6 +7588,63 @@
    ]
   },
   {
+   "id": "new-balance-u990v4-yk4-u990yk4-yellow-black-made-in-usa",
+   "name": "【2027年 発売予定】New Balance U990v4 YK4 “Yellow/Black” Made in USA (ニューバランス) [U990YK4]",
+   "short": "【2027年 発売予定】New Ba",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ニューバランス公式オンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/new-balance-u990v4-yk4-u990yk4-yellow-black-made-in-usa/",
+   "q": "【2027年 発売予定】New Ba",
+   "events": [
+    {
+     "date": "2027-01-15",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-19 【2027年 1/15 発売予定】NIKE DUNK LOW SE “Valentine 2027/Challenge Red” (ナイキ ダンク "
+    }
+   ]
+  },
+  {
+   "id": "nike-dunk-low-se-valentine-2027-challenge-red-ir2427-600",
+   "name": "【2027年 1/15 発売予定】NIKE DUNK LOW SE “Valentine 2027/Challenge Red” (ナイキ ダンク ロー “バレンタイン/チャレンジレッド”) [IR2427-600]",
+   "short": "【2027年 1/15 発売予定】N",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-dunk-low-se-valentine-2027-challenge-red-ir2427-600/",
+   "q": "【2027年 1/15 発売予定】N",
+   "events": [
+    {
+     "date": "2027-01-15",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 1/15 発売予定】NIKE DUNK LOW SE “Valentine 2027/Challenge Red” (ナイキ ダンク ロー “バレンタイン/チャレンジ"
+    }
+   ]
+  },
+  {
+   "id": "journal-standard-relume-new-era-2026-fw-brisbane-light-moles",
+   "name": "老舗ファブリックメーカー Brisbane Moss社のライトモールスキンを纏った、JOURNAL STANDARD relume × New Era 2026 FW 別注 “Brisbane Light Moleskin 930CS”が発売 (ジャーナルスタンダード ニューエラ ブリスベン・モス モールスキン)",
+   "short": "老舗ファブリックメーカー Brisb",
+   "price": "¥7,700",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ Rakuten Fashion",
+   "resale": "",
+   "url": "https://www.fullress.com/journal-standard-relume-new-era-2026-fw-brisbane-light-moleskin-930cs/",
+   "q": "老舗ファブリックメーカー Brisb",
+   "events": [
+    {
+     "date": "2027-01-15",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-19 【2027年 1/15 発売予定】NIKE DUNK LOW SE “Valentine 2027/Challenge Red” (ナイキ ダンク "
+    }
+   ]
+  },
+  {
    "id": "psg-x-nike-air-jordan-5-retro-grey",
    "name": "PSG x Nike Air Jordan 5 Retro “Off White/Obsidian”が1月16日より発売予定 ［JU4907-100］",
    "short": "PSG x Nike Air Jor",
@@ -7596,6 +7766,63 @@
    ]
   },
   {
+   "id": "nike-sb-dunk-low-pro-mesa-orange-ja3491-800",
+   "name": "【2027年 夏 発売予定】NIKE SB DUNK LOW PRO “Mesa Orange” (ナイキ SB ダンク ロー プロ “メサオレンジ”) [JA3491-800]",
+   "short": "【2027年 夏 発売予定】NIKE",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-sb-dunk-low-pro-mesa-orange-ja3491-800/",
+   "q": "【2027年 夏 発売予定】NIKE",
+   "events": [
+    {
+     "date": "2027-03-17",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-20 【2027年 3/17 発売予定】NIKE AIR JORDAN 1 LOW SE “Tokyo” (ナイキ エア ジョーダン ロー “トウキョウ/"
+    }
+   ]
+  },
+  {
+   "id": "nike-air-jordan-1-low-se-tokyo-ir7339-298",
+   "name": "【2027年 3/17 発売予定】NIKE AIR JORDAN 1 LOW SE “Tokyo” (ナイキ エア ジョーダン ロー “トウキョウ/東京”) [IR7339-298]",
+   "short": "【2027年 3/17 発売予定】N",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-air-jordan-1-low-se-tokyo-ir7339-298/",
+   "q": "【2027年 3/17 発売予定】N",
+   "events": [
+    {
+     "date": "2027-03-17",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 3/17 発売予定】NIKE AIR JORDAN 1 LOW SE “Tokyo” (ナイキ エア ジョーダン ロー “トウキョウ/東京”) [IR7339-298"
+    }
+   ]
+  },
+  {
+   "id": "417-edifice-champion-2027-ss-raglan-panel-sweatshirt",
+   "name": "417 EDIFICE × Champion 2027 SS 別注 “ラグランキリカエスウェット”が2月上旬 発売 (エディフィス チャンピオン)",
+   "short": "417 EDIFICE × Cham",
+   "price": "¥8,250",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ Rakuten Fashion",
+   "resale": "",
+   "url": "https://www.fullress.com/417-edifice-champion-2027-ss-raglan-panel-sweatshirt/",
+   "q": "417 EDIFICE × Cham",
+   "events": [
+    {
+     "date": "2027-03-17",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-20 【2027年 3/17 発売予定】NIKE AIR JORDAN 1 LOW SE “Tokyo” (ナイキ エア ジョーダン ロー “トウキョウ/"
+    }
+   ]
+  },
+  {
    "id": "nike-air-jordan-12-retro-bloodline-2-ja8562-010",
    "name": "【2027年 3/26 発売予定】NIKE AIR JORDAN 12 RETRO “Bloodline 2.0” (ナイキ エア ジョーダン 12 レトロ “ブラッドライン”) [JA8562-010]",
    "short": "【2027年 3/26 発売予定】N",
@@ -7630,6 +7857,25 @@
      "time": "",
      "kind": "release",
      "what": "Next 2026-12-16 【2027年 3/26 発売予定】NIKE AIR JORDAN 12 RETRO “Bloodline 2.0” (ナイキ エア ジョーダン 12"
+    }
+   ]
+  },
+  {
+   "id": "off-white-x-nike-air-jordan-1-high-chicago",
+   "name": "Frank Cooke が Off-White™ × NIKE AIR JORDAN 1 HIGH “Chicago” の復刻を匂わす？",
+   "short": "Frank Cooke が Off-",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "V.A.A. × NIKE AIR FORCE 1 LOW “New York” の公式WEB抽選が展覧会参加者限定で開催",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/off-white-x-nike-air-jordan-1-high-chicago/",
+   "q": "Frank Cooke が Off-",
+   "events": [
+    {
+     "date": "2027-04-03",
+     "time": "",
+     "kind": "release",
+     "what": "おすすめ記事 【最新情報を随時更新中】Virgil Abloh Archive × NIKE AIR JORDAN 1 “Alaska” が4月3日(金)発売"
     }
    ]
   },
