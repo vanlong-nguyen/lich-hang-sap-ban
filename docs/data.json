@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 10:28",
+ "updated": "2026-12-21 00:10",
  "items": [
   {
    "id": "jjjjound-x-hanwag-lhasa-2",
@@ -5782,7 +5782,7 @@
   },
   {
    "id": "beams-50th-logo-collection-champion",
-   "name": "【BEAMS 50周年 創業ロゴコレクション】Champion コラボアイテムが2027年 1月上旬 発売 (ビームス チャンピオン)",
+   "name": "【BEAMS 50周年 創業ロゴコレクション】Champion コラボアイテムが2027年 1/9 発売 (ビームス チャンピオン)",
    "short": "【BEAMS 50周年 創業ロゴコレ",
    "price": "¥5,500 – ¥41,800",
    "level": 2,
@@ -5792,16 +5792,16 @@
    "q": "【BEAMS 50周年 創業ロゴコレ",
    "events": [
     {
+     "date": "2027-01-09",
+     "time": "",
+     "kind": "release",
+     "what": "【BEAMS 50周年 創業ロゴコレクション】Champion コラボアイテムが2027年 1/9 発売 (ビームス チャンピオン)"
+    },
+    {
      "date": "2026-12-18",
      "time": "",
      "kind": "release",
      "what": "Prev 2026-12-18 【2026年 12/18 発売】NIKE AIR FORCE 1 RETRO LOW QS “Valentine 2027/Pale Pink” ("
-    },
-    {
-     "date": "2027-01-09",
-     "time": "",
-     "kind": "release",
-     "what": "Next 2026-12-18 【BEAMS 50周年 創業ロゴコレクション】THE CLASSIC LOGO アクセサリーが2027年 1/9 発売 (ビームス クラシックロゴ)"
     }
    ]
   },
@@ -6976,6 +6976,25 @@
    ]
   },
   {
+   "id": "balun-x-jr-spd-01-hayabusa-jr-east-limited-edition",
+   "name": "【300足限定】Balun x JR東日本 はやぶさ『SPD-01 “HAYABUSA JR-EAST LIMITED EDITION”』が国内12月20日より発売",
+   "short": "【300足限定】Balun x JR",
+   "price": "¥10,900",
+   "level": 3,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/balun-x-jr-spd-01-hayabusa-jr-east-limited-edition/",
+   "q": "【300足限定】Balun x JR",
+   "events": [
+    {
+     "date": "2026-12-20",
+     "time": "",
+     "kind": "release",
+     "what": "【300足限定】Balun x JR東日本 はやぶさ『SPD-01 “HAYABUSA JR-EAST LIMITED EDITION”』が国内12月20日より発売"
+    }
+   ]
+  },
+  {
    "id": "fugazi-tokyo-design-studio-new-balance-niobium-concept-1-msn",
    "name": "【2026年 12/21 発売】FUGAZI × TOKYO DESIGN STUDIO New Balance NIOBIUM CONCEPT 1 (ニューバランス フガジ) [MSNB18GX]",
    "short": "【2026年 12/21 発売】FU",
@@ -7123,6 +7142,81 @@
      "time": "",
      "kind": "release",
      "what": "おすすめ記事 Kith for NBA All-Star 2026 コレクションが国内2月13日(金)に発売予定"
+    }
+   ]
+  },
+  {
+   "id": "tds-new-balance-x-fugazi-niobium-c1-msnb18gx",
+   "name": "TDS New Balance x Fugazi 3つのスタイルに変化する『Niobium C_1』が国内12月21日より発売 ［MSNB18GX］",
+   "short": "TDS New Balance x ",
+   "price": "¥49,500",
+   "level": 3,
+   "note": "販売店舗・オンラインリンク・WEB抽選",
+   "resale": "",
+   "url": "https://uptodate.tokyo/tds-new-balance-x-fugazi-niobium-c_1-msnb18gx/",
+   "q": "TDS New Balance x ",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "time": "",
+     "kind": "release",
+     "what": "TDS New Balance x Fugazi 3つのスタイルに変化する『Niobium C_1』が国内12月21日より発売 ［MSNB18GX］"
+    },
+    {
+     "date": "2026-12-21",
+     "time": "10:00",
+     "kind": "lottery",
+     "what": "販売店舗・オンラインリンク・WEB抽選 New Balance公式オンライン 12/21 10:00〜"
+    }
+   ]
+  },
+  {
+   "id": "nike-scales-back-investment-in-sneakers",
+   "name": "【ニュース】ナイキ「脱スニーカー」、「エアジョーダン」など企業の代名詞と言えるスニーカーへの投資を縮小 (NIKE)",
+   "short": "【ニュース】ナイキ「脱スニーカー」、",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-scales-back-investment-in-sneakers/",
+   "q": "【ニュース】ナイキ「脱スニーカー」、",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-20 NARUTO -ナルト- 疾風伝 × Shoe Palace コラボ アパレルコレクションが2026年 12/21 発売 (シューパレス)"
+    },
+    {
+     "date": "2026-12-27",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-20 【2026年 12/27 発売】NIKE W SHOX MONSTERFLY “Black/Grey” (ナイキ ショックス モンスターフライ “ブ"
+    }
+   ]
+  },
+  {
+   "id": "naruto-shippuden-shoe-palace",
+   "name": "NARUTO -ナルト- 疾風伝 × Shoe Palace コラボ アパレルコレクションが2026年 12/21 発売 (シューパレス)",
+   "short": "NARUTO -ナルト- 疾風伝 ×",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ shoepalace 12/22 00:00 (JP時間)",
+   "resale": "",
+   "url": "https://www.fullress.com/naruto-shippuden-shoe-palace/",
+   "q": "NARUTO -ナルト- 疾風伝 ×",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "time": "",
+     "kind": "release",
+     "what": "NARUTO -ナルト- 疾風伝 × Shoe Palace コラボ アパレルコレクションが2026年 12/21 発売 (シューパレス)"
+    },
+    {
+     "date": "2026-12-22",
+     "time": "00:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ shoepalace 12/22 00:00 (JP時間)"
     }
    ]
   },
@@ -7349,6 +7443,25 @@
    ]
   },
   {
+   "id": "new-balance-992-medusa-green-thunder-brown-u992bb",
+   "name": "New Balance 992 “Medusa Green/Thunder Brown”が国内12月25日より発売［U992BB］",
+   "short": "New Balance 992 “M",
+   "price": "¥49,500",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/new-balance-992-medusa-green-thunder-brown-u992bb/",
+   "q": "New Balance 992 “M",
+   "events": [
+    {
+     "date": "2026-12-25",
+     "time": "",
+     "kind": "release",
+     "what": "New Balance 992 “Medusa Green/Thunder Brown”が国内12月25日より発売［U992BB］"
+    }
+   ]
+  },
+  {
    "id": "air-jordan-1-retro-high-og-antique-silver-ix6373-005-release",
    "name": "Air Jordan 1 Retro High OG “Antique Silver” がメタリックなディテールをまとって登場",
    "short": "Air Jordan 1 Retro",
@@ -7364,6 +7477,94 @@
      "time": "",
      "kind": "release",
      "what": "今回のリリースは、〈Jordan Brand〉のレトロモデル展開が見直されると報じられるなかで登場する。近年、数多くのレトロモデルを展開してきた同ブランドだが、来年以降はリリースペ"
+    }
+   ]
+  },
+  {
+   "id": "afgk-a-few-good-kids-x-nike-air-force-1-01",
+   "name": "AFGK / A Few Good Kids x Nike Air Force 1 ’01 が国内12月26日より発売 ［JJ9852-300］",
+   "short": "AFGK / A Few Good ",
+   "price": "¥22,550",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/afgk-a-few-good-kids-x-nike-air-force-1-01/",
+   "q": "AFGK / A Few Good ",
+   "events": [
+    {
+     "date": "2026-12-26",
+     "time": "",
+     "kind": "release",
+     "what": "AFGK / A Few Good Kids x Nike Air Force 1 ’01 が国内12月26日より発売 ［JJ9852-300］"
+    }
+   ]
+  },
+  {
+   "id": "nike-air-force-1-07-low-black-taupe-ja7384-001",
+   "name": "【2027年 1月 発売予定】NIKE AIR FORCE 1 07 LOW “Black/Taupe” (ナイキ エア フォース ロー “ブラック/トープ”) [JA7384-001]",
+   "short": "【2027年 1月 発売予定】NIK",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-air-force-1-07-low-black-taupe-ja7384-001/",
+   "q": "【2027年 1月 発売予定】NIK",
+   "events": [
+    {
+     "date": "2026-12-26",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-20 AVIREX VARSITY COLLECTION “SKYLINE/ALL CITY”が2026年 12/26 発売 (アヴィレックス バーシティ"
+    }
+   ]
+  },
+  {
+   "id": "avirex-varsity-collection-skyline-all-city",
+   "name": "AVIREX VARSITY COLLECTION “SKYLINE/ALL CITY”が2026年 12/26 発売 (アヴィレックス バーシティコレクション “スカイライン/オールシティ”)",
+   "short": "AVIREX VARSITY COL",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ mix.tokyo",
+   "resale": "",
+   "url": "https://www.fullress.com/avirex-varsity-collection-skyline-all-city/",
+   "q": "AVIREX VARSITY COL",
+   "events": [
+    {
+     "date": "2026-12-26",
+     "time": "",
+     "kind": "release",
+     "what": "AVIREX VARSITY COLLECTION “SKYLINE/ALL CITY”が2026年 12/26 発売 (アヴィレックス バーシティコレクション “スカイライン/オ"
+    },
+    {
+     "date": "2026-12-27",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-20 【2026年 12/27 発売】NIKE W SHOX MONSTERFLY “Black/Grey” (ナイキ ショックス モンスターフライ “ブ"
+    }
+   ]
+  },
+  {
+   "id": "nike-w-shox-monsterfly-black-grey-iq7384-001-iq7384-002",
+   "name": "【2026年 12/27 発売】NIKE W SHOX MONSTERFLY “Black/Grey” (ナイキ ショックス モンスターフライ “ブラック/グレー”) [IQ7384-001/IQ7384-002]",
+   "short": "【2026年 12/27 発売】NI",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-w-shox-monsterfly-black-grey-iq7384-001-iq7384-002/",
+   "q": "【2026年 12/27 発売】NI",
+   "events": [
+    {
+     "date": "2026-12-27",
+     "time": "",
+     "kind": "release",
+     "what": "【2026年 12/27 発売】NIKE W SHOX MONSTERFLY “Black/Grey” (ナイキ ショックス モンスターフライ “ブラック/グレー”) [IQ738"
+    },
+    {
+     "date": "2026-12-26",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-20 AVIREX VARSITY COLLECTION “SKYLINE/ALL CITY”が2026年 12/26 発売 (アヴィレックス バーシティ"
     }
    ]
   },
