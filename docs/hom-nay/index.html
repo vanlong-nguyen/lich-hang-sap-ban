@@ -75,6 +75,11 @@ main .wrap{padding-block:14px 40px}
 .set label{display:grid;gap:2px;font-size:12px;color:var(--mute)}
 .set p{grid-column:1/-1;margin:0;font-size:13px;color:var(--mute)}
 .gear{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;min-height:40px;padding:0 12px;font:500 14px "Instrument Sans",sans-serif;cursor:pointer}
+.shop{font-size:13px;margin-top:4px;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.shop b{color:var(--mute);font-weight:500}
+.shops{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.shops li{font-size:14px;padding:6px 10px;background:var(--bg);border-radius:8px}
+.shops li.raf{border-left:4px solid var(--acc)}
 .empty{padding:40px 0;color:var(--mute)}
 footer{color:var(--mute);font-size:13px;padding:0 0 32px}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
@@ -98,7 +103,7 @@ footer{color:var(--mute);font-size:13px;padding:0 0 32px}
     <button data-v="later">Chưa rõ ngày</button>
   </div>
   <div class="filters">
-    <input id="q" type="search" placeholder="Tìm: jordan, supreme, SKU…" aria-label="Tìm">
+    <input id="q" type="search" placeholder="Tìm: jordan, atmos, SNKRS…" aria-label="Tìm">
     <select id="kind" aria-label="Loại"><option value="">Mọi loại</option><option>Phát hành</option><option>抽選</option><option>Đặt trước</option><option>Bán lại</option><option>Sale</option><option>Tin đồn</option><option>Tin tức</option></select>
     <select id="sort" aria-label="Sắp xếp"><option value="score">Lời cao trước</option><option value="pub">Mới đăng trước</option><option value="date">Ngày bán sớm trước</option><option value="price">Giá thấp trước</option></select>
   </div>
@@ -196,11 +201,14 @@ function card(x){
   <div><h3>${esc(x.title)}</h3>
   <div class="meta">${x.price?`<span class="price">${yen(x.price)}</span>`:''}<span class="score s-${sc.lv}" title="Điểm ${sc.s}/100"><i><b style="width:${sc.s}%"></b></i>Lời: ${sc.txt}</span></div>
   <div class="meta" style="margin-top:4px">${x.kind?`<span class="tag ${esc(x.kind)}">${esc(x.kind)}</span>`:''}${dl}${pr?`<span class="${pr.p<0?'neg':'pos'}" style="font-weight:600">${yen(pr.p)} (${pr.pct.toFixed(0)}%)</span>`:''}</div>
+  ${(x.shops||[]).length?`<div class="shop"><b>Bán ở:</b> ${esc(x.shops.map(shortShop).join(' · '))}</div>`:''}
   </div></div>
   <button class="star ${stars[x.id]?'on':''}" data-s="${esc(x.id)}" aria-label="Đánh dấu">${stars[x.id]?'★':'☆'}</button>
   ${isOpen?`<div class="more">
     <div><div class="meta" style="margin-bottom:4px">Điểm khả năng lời <b class="s-${sc.lv}">${sc.s}/100</b> vì:</div>
     <div class="why">${sc.why.map(([p,w])=>`<span class="${p>0?'p':p<0?'m':''}">${p>0?'+':''}${p?p+' ':''}${esc(w)}</span>`).join('')}</div></div>
+    <div><div class="meta" style="margin-bottom:4px">Bán ở đâu ${(x.shops||[]).length?'':'(bài chưa ghi, xem bài gốc)'}</div>
+    ${(x.shops||[]).length?`<ul class="shops">${x.shops.map(v=>`<li class="${/抽選|raffle|応募/i.test(v)?'raf':''}">${esc(v)}</li>`).join('')}</ul>`:''}</div>
     <div class="calc">
       <label>Giá mua (niêm yết)<input value="${x.price?yen(x.price):'Chưa rõ'}" disabled></label>
       <label>Giá bán lại dự kiến (¥)<input id="est-${esc(x.id)}" data-est="${esc(x.id)}" inputmode="numeric" placeholder="VD: 35000" value="${esc(est[x.id]||'')}"></label>
@@ -215,6 +223,7 @@ function card(x){
   </div>`:''}
   </article>`;
 }
+function shortShop(v){return String(v).replace(/\s*(WEB|web)?抽選.*$|\s*\d{1,2}\/\d{1,2}.*$|\s*(先行予約|一般販売|発売|販売|予約|受注).*$/,'').trim()||v}
 function resHtml(x){
   const pr=profit(x);
   if(!x.price)return'<span class="meta">Bài không ghi giá, không tính được.</span>';
@@ -231,7 +240,7 @@ function render(){
   if(view==='new'){t='Tin mới đăng'}
   if(view==='later'){arr=arr.filter(x=>!(x.dates||[]).length);t='Chưa rõ ngày bán'}
   if(view==='star'){arr=arr.filter(x=>stars[x.id]);t='Món đã đánh dấu'}
-  if(q)arr=arr.filter(x=>(x.title+' '+(x.brands||[]).join(' ')+' '+(x.cats||[]).join(' ')).toLowerCase().includes(q));
+  if(q)arr=arr.filter(x=>(x.title+' '+(x.brands||[]).join(' ')+' '+(x.cats||[]).join(' ')+' '+(x.shops||[]).join(' ')).toLowerCase().includes(q));
   if(k)arr=arr.filter(x=>x.kind===k);
   const first=x=>(x.dates||[]).find(d=>d>=today)||(x.dates||[])[0]||'9999';
   const S={score:(a,b)=>b._sc.s-a._sc.s||(b.pub||'').localeCompare(a.pub||''),pub:(a,b)=>(b.pub||'').localeCompare(a.pub||''),date:(a,b)=>first(a).localeCompare(first(b)),price:(a,b)=>(a.price||1e9)-(b.price||1e9)};

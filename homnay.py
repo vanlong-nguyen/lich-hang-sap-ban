@@ -149,6 +149,44 @@ def brand_guess(title, cats):
     return found[:3]
 
 
+NOT_SHOP = re.compile(r'未定|コレクション\s*発売$|^発売$|楽天市場|ヤフーショッピング|Yahoo!?オークション|ヤフオク|Amazon|StockX|メルカリ|セカンドストリート|スニーカーダンク|SNKRDUNK|で探す|Rakuten|^Yahoo!?$|HOT ITEM|Follow|Twitter|Instagram|フォロー|コチラ|スポンサー')
+
+
+def _clean(l):
+    l = re.sub(r'^.*?販売方法\s*▼?', '', l)
+    l = re.sub(r'^[\s・●◆■▼▶\-‐–—*]+', '', l).strip(' 　:：')
+    return re.sub(r'\s+', ' ', l)[:90]
+
+
+def shops_of(src, body):
+    """Bán ở đâu: cửa hàng / web bán / nơi 抽選, đọc từ bài."""
+    lines = [l.strip() for l in body.split('\n') if l.strip()]
+    out = []
+    def add(l):
+        l = _clean(l)
+        if 2 <= len(l) and not NOT_SHOP.search(l) and l not in out:
+            out.append(l)
+    # 1) Mục "取り扱い店舗" / "販売店舗" / "取扱店" / "販売方法": lấy các dòng ngay sau đó
+    for i, l in enumerate(lines):
+        if re.search(r'取り?扱い?店舗|販売店舗|取扱店|販売方法|抽選情報/RAFFLE|発売店舗|オンラインリンク', l):
+            for m in lines[i + 1:i + 16]:
+                if re.search(r'その他のショップ|で探す$|最新情報|スタイルコード|カラー:|販売価格|発売予定日|商品名|スポンサー', m):
+                    break
+                if len(m) <= 90:
+                    add(m)
+            if out:
+                break
+    # 2) Câu kiểu "... にて先行予約/発売/抽選/販売" hoặc "...で発売"
+    t = ' '.join(lines)
+    for m in re.finditer(r'([^。、\n]{2,45}?)\s*(?:にて|で(?=(?:先行)?(?:発売|販売|抽選|予約|受注)))([^。、\n]{0,30})', t):
+        place = m.group(1)
+        place = re.split(r'より|から|は|、|\d+日\s*[（(].[)）]', place)[-1]
+        act = re.match(r'[^、。,]{0,20}(?:発売|販売|抽選|予約|受注|受付)', m.group(2))
+        if act and 2 <= len(place.strip()) <= 40:
+            add(place.strip() + ' ' + act.group(0).strip())
+    return out[:8]
+
+
 DATA = Path(__file__).parent / 'docs' / 'releases.json'
 KEEP_DAYS = 150   # bỏ tin đăng quá số ngày này mà ngày bán đã qua
 
@@ -200,8 +238,21 @@ def main():
                 'dates': dates, 'when': month_only(title),
                 'price': find_price(body), 'kind': kind_of(title, bool(dates)),
                 'brands': brand_guess(title, cats), 'cats': cats[:6], 'img': img,
+                'shops': shops_of(src, body),
             })
             time.sleep(0.5)
+    # Bổ sung "bán ở đâu" cho tin cũ chưa có
+    n = 0
+    for x in old:
+        if 'shops' in x or n >= 150:
+            continue
+        try:
+            page = get(x['url'])
+            x['shops'] = shops_of(x['src'], body_of(page, SOURCES[x['src']][1]))
+            n += 1
+            time.sleep(0.3)
+        except Exception as e:
+            print(f"! {x['url']}: {e}", file=sys.stderr)
     today = datetime.datetime.now(JST).date()
     cut_pub = (today - datetime.timedelta(days=KEEP_DAYS)).isoformat()
     cut_day = (today - datetime.timedelta(days=14)).isoformat()
