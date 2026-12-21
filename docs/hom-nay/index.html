@@ -118,7 +118,7 @@ footer{color:var(--mute);font-size:13px;padding:0 0 32px}
   </div>
   <div class="grid" id="list"></div>
 </div></main>
-<footer><div class="wrap"><p><a href="../" style="color:inherit">Mở lịch tháng (Lịch hàng sắp bán)</a></p>Tin lấy tự động mỗi sáng (GitHub Actions) từ fullress.com, uptodate.tokyo, yakkun-fashion.jp. Ngày, giá và điểm "khả năng lời" do máy đọc tiêu đề mà đoán (dựa vào collab, dòng giày hot, 抽選, số lượng giới hạn, giá niêm yết), không phải giá thị trường thật: trước khi mua hãy xem giá trên SNKRDUNK hoặc メルカリ bằng nút trong từng món.</div></footer>
+<footer><div class="wrap"><p><a href="../" style="color:inherit">Mở lịch tháng (Lịch hàng sắp bán)</a></p>Tin lấy tự động mỗi sáng (GitHub Actions) từ fullress.com, uptodate.tokyo, yakkun-fashion.jp, tenbailabo.com. Giá メルカリ của tin 転売LABO là giá bài ghi, được điền sẵn để tính lãi. Ngày, giá và điểm "khả năng lời" do máy đọc tiêu đề mà đoán (dựa vào collab, dòng giày hot, 抽選, số lượng giới hạn, giá niêm yết), không phải giá thị trường thật: trước khi mua hãy xem giá trên SNKRDUNK hoặc メルカリ bằng nút trong từng món.</div></footer>
 
 <script>
 {
@@ -130,7 +130,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const yen=n=>(n<0?'-¥':'¥')+Math.abs(Math.round(n)).toLocaleString('ja-JP');
 const num=v=>{const x=parseFloat(String(v??'').replace(/[^\d.-]/g,''));return isNaN(x)?0:x};
 const WD=['CN','T2','T3','T4','T5','T6','T7'];
-const SRC={fullress:'Fullress',uptodate:'UP TO DATE',yakkun:'Yakkun'};
+const SRC={fullress:'Fullress',uptodate:'UP TO DATE',yakkun:'Yakkun',tenbai:'転売LABO'};
 const today=ymd(new Date());
 let items=[], view='day', day=today, open=null, stars={}, est={}, cfg={fee:10,ship:1000};
 try{stars=JSON.parse(localStorage.getItem('ph-stars')||'{}')}catch(_){}
@@ -173,7 +173,9 @@ function scoreOf(x){
   if(x.kind==='Sale'){s-=35;why.push([-35,'Tin giảm giá'])}
   if(x.kind==='Tin tức'){s-=15;why.push([-15,'Chỉ là tin tức'])}
   if(x.kind==='Tin đồn'){s-=8;why.push([-8,'Tin đồn'])}
+  if(x.src==='tenbai'){s+=10;why.push([10,'Blog 転売LABO chọn giới thiệu'])}
   const p=x.price||0;
+  if(x.souba&&p){const m=(x.souba*(1-num(cfg.fee)/100)-p)/p*100;const d=m>=50?15:m>=20?8:m>=5?3:-12;s+=d;why.push([d,`Giá メルカリ ${yen(x.souba)}, chênh ~${m.toFixed(0)}% sau phí`])}
   if(p&&p<=20000&&s>=45){s+=5;why.push([5,'Giá niêm yết thấp, dễ có chênh lệch'])}
   if(p>=80000){s-=8;why.push([-8,'Giá cao, vốn lớn'])}
   if(!p){why.push([0,'Không rõ giá'])}
@@ -182,7 +184,7 @@ function scoreOf(x){
 }
 
 function profit(x){
-  const r=num(est[x.id]);if(!r||!x.price)return null;
+  const r=num(est[x.id])||x.souba||0;if(!r||!x.price)return null;
   const net=r*(1-num(cfg.fee)/100)-num(cfg.ship);
   const p=net-x.price;return{p,pct:p/x.price*100,net};
 }
@@ -199,7 +201,7 @@ function card(x){
   return`<article class="it${isOpen?' open':''}" data-id="${esc(x.id)}">
   <div class="row1" data-t="1">${img?`<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:'<div class="noimg">no img</div>'}
   <div><h3>${esc(x.title)}</h3>
-  <div class="meta">${x.price?`<span class="price">${yen(x.price)}</span>`:''}<span class="score s-${sc.lv}" title="Điểm ${sc.s}/100"><i><b style="width:${sc.s}%"></b></i>Lời: ${sc.txt}</span></div>
+  <div class="meta">${x.price?`<span class="price">${yen(x.price)}</span>`:''}${x.souba?`<span class="meta">メルカリ ~${yen(x.souba)}</span>`:''}<span class="score s-${sc.lv}" title="Điểm ${sc.s}/100"><i><b style="width:${sc.s}%"></b></i>Lời: ${sc.txt}</span></div>
   <div class="meta" style="margin-top:4px">${x.kind?`<span class="tag ${esc(x.kind)}">${esc(x.kind)}</span>`:''}${dl}${pr?`<span class="${pr.p<0?'neg':'pos'}" style="font-weight:600">${yen(pr.p)} (${pr.pct.toFixed(0)}%)</span>`:''}</div>
   ${(x.shops||[]).length?`<div class="shop"><b>Bán ở:</b> ${esc(x.shops.map(shortShop).join(' · '))}</div>`:''}
   </div></div>
@@ -207,11 +209,12 @@ function card(x){
   ${isOpen?`<div class="more">
     <div><div class="meta" style="margin-bottom:4px">Điểm khả năng lời <b class="s-${sc.lv}">${sc.s}/100</b> vì:</div>
     <div class="why">${sc.why.map(([p,w])=>`<span class="${p>0?'p':p<0?'m':''}">${p>0?'+':''}${p?p+' ':''}${esc(w)}</span>`).join('')}</div></div>
+    ${(x.points||[]).length?`<div><div class="meta" style="margin-bottom:4px">Tóm tắt bài (転売LABO)</div><ul class="shops">${x.points.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></div>`:''}
     <div><div class="meta" style="margin-bottom:4px">Bán ở đâu ${(x.shops||[]).length?'':'(bài chưa ghi, xem bài gốc)'}</div>
     ${(x.shops||[]).length?`<ul class="shops">${x.shops.map(v=>`<li class="${/抽選|raffle|応募/i.test(v)?'raf':''}">${esc(v)}</li>`).join('')}</ul>`:''}</div>
     <div class="calc">
       <label>Giá mua (niêm yết)<input value="${x.price?yen(x.price):'Chưa rõ'}" disabled></label>
-      <label>Giá bán lại dự kiến (¥)<input id="est-${esc(x.id)}" data-est="${esc(x.id)}" inputmode="numeric" placeholder="VD: 35000" value="${esc(est[x.id]||'')}"></label>
+      <label>Giá bán lại dự kiến (¥)<input id="est-${esc(x.id)}" data-est="${esc(x.id)}" inputmode="numeric" placeholder="${x.souba?'メルカリ '+x.souba:'VD: 35000'}" value="${esc(est[x.id]||'')}"></label>
       <div class="res" id="res-${esc(x.id)}">${resHtml(x)}</div>
     </div>
     <div class="links">

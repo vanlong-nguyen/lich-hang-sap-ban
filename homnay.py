@@ -1,4 +1,4 @@
-"""Gom tin phát hành (giày, đồ thời trang) từ fullress, uptodate.tokyo, yakkun-fashion cho trang docs/hom-nay/.
+"""Gom tin phát hành (giày, đồ thời trang, đồ 転売) từ fullress, uptodate.tokyo, yakkun-fashion, tenbailabo cho trang docs/hom-nay/.
 
 Chạy: python homnay.py   -> cập nhật docs/releases.json (giữ tin cũ, chỉ mở bài mới).
 Chỉ dùng thư viện chuẩn của Python.
@@ -15,8 +15,10 @@ SOURCES = {
     'fullress': ('https://www.fullress.com/feed/', 'class="postContents"'),
     'uptodate': ('https://uptodate.tokyo/feed/', 'class="entry-content'),
     'yakkun':   ('https://yakkun-fashion.jp/feed/', 'class="entry-content"'),
+    'tenbai':   ('https://tenbailabo.com/feed/', 'class="entry-content"'),
 }
-END_MARK = re.compile(r'addtoany|related-posts|snsFollow|class="entry-meta|id="comments"|widgetArchive|footer-contents')
+SKIP_TITLE = re.compile(r'RESALE LAB|オンラインサロン|コミュニティ')   # bài quảng cáo, không phải món hàng
+END_MARK = re.compile(r'※受付中・受付前を上に|addtoany|related-posts|snsFollow|class="entry-meta|id="comments"|widgetArchive|footer-contents')
 NS = {'content': 'http://purl.org/rss/1.0/modules/content/'}
 
 
@@ -69,7 +71,7 @@ def mkdate(y, m, d, ref):
         return None
 
 
-DATE_RE = re.compile(r'(?:(20\d\d)\s*年\s*)?(\d{1,2})\s*(?:月\s*(\d{1,2})\s*日|/(\d{1,2}))(?!\d)')
+DATE_RE = re.compile(r'(?:(20\d\d)\s*[年/]\s*)?(\d{1,2})\s*(?:月\s*(\d{1,2})\s*日|/(\d{1,2}))(?!\d)')
 
 
 def find_dates(s, ref):
@@ -160,6 +162,8 @@ def _clean(l):
 
 def shops_of(src, body):
     """Bán ở đâu: cửa hàng / web bán / nơi 抽選, đọc từ bài."""
+    if src == 'tenbai':
+        return tenbai_shops(body)
     lines = [l.strip() for l in body.split('\n') if l.strip()]
     out = []
     def add(l):
@@ -185,6 +189,50 @@ def shops_of(src, body):
         if act and 2 <= len(place.strip()) <= 40:
             add(place.strip() + ' ' + act.group(0).strip())
     return out[:8]
+
+
+def souba_of(points):
+    """Giá メルカリ (相場) bài ghi cho chính món này, lấy từ mục 要点; bỏ dòng nói về hàng cũ/tham khảo."""
+    for l in points:
+        l = zen2han(l)
+        if re.search(r'過去|参考|当時|以前|前回|昨年', l):
+            continue
+        m = re.search(r'相場.*?約\s*([\d,]{4,9})\s*円', l)
+        if m:
+            v = int(m.group(1).replace(',', ''))
+            if 500 <= v <= 5000000:
+                return v
+    return None
+
+
+def tenbai_shops(body):
+    """Mục 発売店舗・抽選情報 của tenbailabo: "受付中 <shop>" rồi dòng ngày/cách bán."""
+    lines = [l.strip() for l in body.split('\n') if l.strip()]
+    out = []
+    for i, l in enumerate(lines):
+        m = re.match(r'(受付中|受付前|受付終了|終了)\s*(.+)', l)
+        if m:
+            nxt = ''
+            if not re.search(r'\d{1,2}/\d{1,2}', m.group(2)) and i + 1 < len(lines) and re.search(r'\d{1,2}/\d{1,2}', lines[i + 1]):
+                nxt = ' ' + lines[i + 1]
+            v = (m.group(2) + nxt + ('（終了）' if '終了' in m.group(1) else ''))[:90]
+            if v not in out:
+                out.append(v)
+    return out[:8]
+
+
+def points_of(body):
+    """Mục "この記事の要点" của tenbailabo: vài dòng tóm tắt (ngày, giá, 相場)."""
+    lines = [l.strip() for l in body.split('\n') if l.strip()]
+    for i, l in enumerate(lines):
+        if 'この記事の要点' in l:
+            out = []
+            for m in lines[i + 1:i + 6]:
+                if re.search(r'抽選・予約[:：]|店舗を見る', m):
+                    break
+                out.append(m[:160])
+            return out
+    return []
 
 
 DATA = Path(__file__).parent / 'docs' / 'releases.json'
@@ -216,6 +264,8 @@ def main():
                 continue
             have.add(id_)
             title = html.unescape(it.findtext('title') or '').strip()
+            if src == 'tenbai' and SKIP_TITLE.search(title):
+                continue
             try:
                 pub = parsedate_to_datetime(it.findtext('pubDate')).astimezone(JST)
             except Exception:
@@ -240,6 +290,12 @@ def main():
                 'brands': brand_guess(title, cats), 'cats': cats[:6], 'img': img,
                 'shops': shops_of(src, body),
             })
+            if src == 'tenbai':
+                pts = points_of(body)
+                more = [d.isoformat() for _, d in find_dates(' '.join(pts[:1]), pub.date())]
+                out[-1]['dates'] = sorted(set(dates + more))[:6]
+                out[-1]['points'] = pts
+                out[-1]['souba'] = souba_of(pts)
             time.sleep(0.5)
     # Bổ sung "bán ở đâu" cho tin cũ chưa có
     n = 0
