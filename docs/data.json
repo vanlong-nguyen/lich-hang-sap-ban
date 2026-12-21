@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 00:29",
+ "updated": "2026-12-21 10:35",
  "items": [
   {
    "id": "jjjjound-x-hanwag-lhasa-2",
@@ -5214,15 +5214,27 @@
   },
   {
    "id": "nike-air-force-1-07-low-black-sesame-brown-metallic-gold-jf1",
-   "name": "【2027年 1月 発売予定】NIKE AIR FORCE 1 07 LOW “Black/Sesame Brown/Metallic Gold” (ナイキ エア フォース ロー “ブラック/ブラウン/ゴールド”) [JF1843-010]",
-   "short": "【2027年 1月 発売予定】NIK",
+   "name": "【2026年 12/21 発売】NIKE AIR FORCE 1 07 LOW “Black/Sesame Brown/Metallic Gold” (ナイキ エア フォース ロー “ブラック/ブラウン/ゴールド”) [JF1843-010]",
+   "short": "【2026年 12/21 発売】NI",
    "price": "Chưa ghi",
    "level": 2,
-   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア 12/21",
    "resale": "",
    "url": "https://www.fullress.com/nike-air-force-1-07-low-black-sesame-brown-metallic-gold-jf1843-010/",
-   "q": "【2027年 1月 発売予定】NIK",
+   "q": "【2026年 12/21 発売】NI",
    "events": [
+    {
+     "date": "2026-12-21",
+     "time": "",
+     "kind": "release",
+     "what": "【2026年 12/21 発売】NIKE AIR FORCE 1 07 LOW “Black/Sesame Brown/Metallic Gold” (ナイキ エア フォース ロー"
+    },
+    {
+     "date": "2026-12-21",
+     "time": "",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア 12/21"
+    },
     {
      "date": "2026-12-18",
      "time": "",
@@ -7086,7 +7098,7 @@
    "id": "kith-x-the-lord-of-the-rings",
    "name": "Kith x 映画『ロード・オブ・ザ・リング』コラボコレクションが国内12月21日より発売",
    "short": "Kith x 映画",
-   "price": "Chưa ghi",
+   "price": "¥2,700",
    "level": 3,
    "note": "",
    "resale": "",
@@ -7221,6 +7233,44 @@
    ]
   },
   {
+   "id": "casetify-x-mofusand-2026",
+   "name": "CASETiFY x mofusand 新作コラボテックアクセが国内12月21日より発売",
+   "short": "CASETiFY x mofusan",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/casetify-x-mofusand-2026/",
+   "q": "CASETiFY x mofusan",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "time": "",
+     "kind": "release",
+     "what": "CASETiFY x mofusand 新作コラボテックアクセが国内12月21日より発売"
+    }
+   ]
+  },
+  {
+   "id": "one-piece-eiichiro-oda-world-top-30-poster-weekly-shonen-jum",
+   "name": "尾田栄一郎による『ONE PIECE』人気キャラ30名集結の巨大ポスターが完成",
+   "short": "尾田栄一郎による",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/one-piece-eiichiro-oda-world-top-30-poster-weekly-shonen-jump-30th-anniversary",
+   "q": "尾田栄一郎による",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "time": "",
+     "kind": "release",
+     "what": "尾田栄一郎による『ONE PIECE』人気キャラ30名集結の巨大ポスターが完成 『 ONE PIECE 』の作者 尾田栄一郎が描き下ろした最新イラストが、『週刊少年ジャンプ』3号分"
+    }
+   ]
+  },
+  {
    "id": "nike-air-more-uptempo-30th-anniversary-ix8627-010",
    "name": "ピッペンの名を冠した30周年記念モデル Nike Air More Uptempo “30th Anniversary”が12月23日より発売予定 ［IX8627-010］",
    "short": "ピッペンの名を冠した30周年記念モデ",
@@ -7255,6 +7305,75 @@
      "time": "",
      "kind": "release",
      "what": "WILDSIDE YOHJI YAMAMOTO × Rocky Mountain Featherbed 第4弾コラボアイテムが2026年 12/23 発売 (ヨウジヤマモト ロッキ"
+    }
+   ]
+  },
+  {
+   "id": "timberland-x-sonic-the-hedgehog-part3",
+   "name": "Timberland x SONIC THE HEDGEHOG コラボコレクション第3弾が国内12月23日より発売",
+   "short": "Timberland x SONIC",
+   "price": "¥10,450 – ¥39,600",
+   "level": 3,
+   "note": "ティンバーランド 公式オンラインショップ *オンラインでのブーツはWEB抽選 12/21 10:00〜12/23 9:59 / 公式オンラインショップでは、21(月)から「6インチ プレミアム ウォータープルーフ ブーツ」の抽選販売を実施。抽選については こちら から。",
+   "resale": "",
+   "url": "https://uptodate.tokyo/timberland-x-sonic-the-hedgehog-part3/",
+   "q": "Timberland x SONIC",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "time": "",
+     "kind": "release",
+     "what": "Timberland x SONIC THE HEDGEHOG コラボコレクション第3弾が国内12月23日より発売"
+    },
+    {
+     "date": "2026-12-23",
+     "time": "9:59",
+     "kind": "lottery",
+     "what": "販売店舗・オンラインリンク（随時更新） ティンバーランド 公式オンラインショップ *オンラインでのブーツはWEB抽選 12/21 10:00〜12/23 9:59"
+    }
+   ]
+  },
+  {
+   "id": "timberland-sonic-the-hedgehog-2026-fw",
+   "name": "Timberland x Sonic the Hedgehog コラボアイテム第3弾が2026年 12/23 発売 (ティンバーランド SEGA セガ ソニック・ザ・ヘッジホッグ 6インチ プレミアム ウォータープルーフ ブーツ)",
+   "short": "Timberland x Sonic",
+   "price": "¥10,450 – ¥39,600",
+   "level": 3,
+   "note": "販売 抽選情報・販売方法▼ ・ ティンバーランド オンラインショップ web抽選 12/21 10:0~12/23 9:59",
+   "resale": "",
+   "url": "https://www.fullress.com/timberland-sonic-the-hedgehog-2026-fw/",
+   "q": "Timberland x Sonic",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "time": "",
+     "kind": "release",
+     "what": "Timberland x Sonic the Hedgehog コラボアイテム第3弾が2026年 12/23 発売 (ティンバーランド SEGA セガ ソニック・ザ・ヘッジホッグ "
+    },
+    {
+     "date": "2026-12-23",
+     "time": "9:59",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ ティンバーランド オンラインショップ web抽選 12/21 10:0~12/23 9:59"
+    }
+   ]
+  },
+  {
+   "id": "vaa-nike-air-force-1-low-sp-2027-new-color",
+   "name": "【2027年 発売予定】V.A.A. × NIKE AIR FORCE 1 LOW SP “New Color” (Virgil Abloh Archive ヴァージル・アブロー ナイキ エア フォース 1 ロー “新色”)",
+   "short": "【2027年 発売予定】V.A.A.",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ V.A.A.",
+   "resale": "",
+   "url": "https://www.fullress.com/vaa-nike-air-force-1-low-sp-2027-new-color/",
+   "q": "【2027年 発売予定】V.A.A.",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-21 Timberland x Sonic the Hedgehog コラボアイテム第3弾が2026年 12/23 発売 (ティンバーランド SEGA セ"
     }
    ]
   },
@@ -7416,10 +7535,22 @@
    "q": "Corteiz × NIKE SHO",
    "events": [
     {
+     "date": "2026-12-26",
+     "time": "4:00",
+     "kind": "release",
+     "what": "グローバル配送が可能となります。 そして、第3弾カラーとして “Black Widow” が海外で日本時間2026年12月26日（土）4:00からCorteiz 公式オンラインスト"
+    },
+    {
      "date": "2026-12-25",
      "time": "",
      "kind": "release",
-     "what": "グローバル配送が可能となります。 そして、第3弾カラーとして “Black Widow” が海外で2026年12月25日（現地時間）にCorteiz 公式オンラインストア、12月3"
+     "what": "スタイルコード：IQ9951-002 発売日：2026年12月25日（金）"
+    },
+    {
+     "date": "2027-02-06",
+     "time": "",
+     "kind": "release",
+     "what": "おすすめ記事 【国内取扱店を追加】NIGO® × NIKE AIR FORCE 3 “College Pack” が2月6日(金)に発売予定"
     }
    ]
   },
@@ -7458,6 +7589,44 @@
      "time": "",
      "kind": "release",
      "what": "New Balance 992 “Medusa Green/Thunder Brown”が国内12月25日より発売［U992BB］"
+    }
+   ]
+  },
+  {
+   "id": "needles-x-journal-standard-26fw-synthetic-leather-track-jack",
+   "name": "NEEDLES x JOURNAL STANDARD 26FW 別注『シンセティックレザー トラックジャケット』の国内先行予約が開始 ［27011610005410］",
+   "short": "NEEDLES x JOURNAL ",
+   "price": "¥47,300",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/needles-x-journal-standard-26fw-synthetic-leather-track-jacket/",
+   "q": "NEEDLES x JOURNAL ",
+   "events": [
+    {
+     "date": "2026-12-25",
+     "time": "",
+     "kind": "release",
+     "what": "ニードルズ x JS（ジャーナルスタンダード）2026年秋冬 別注『Synthetic Leather Track Jacket』が登場。【2026FW / 27011610005"
+    }
+   ]
+  },
+  {
+   "id": "isness-music-womb-tokyo-t-collabo-release-info",
+   "name": "ISNESS MUSIC と WOMB TOKYO が初のコラボTシャツを発売",
+   "short": "ISNESS MUSIC と WOM",
+   "price": "¥9,680",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/isness-music-womb-tokyo-t-collabo-release-info",
+   "q": "ISNESS MUSIC と WOM",
+   "events": [
+    {
+     "date": "2026-12-25",
+     "time": "",
+     "kind": "release",
+     "what": "いずれも肉厚なヘビーウェイト生地を使用し、ゆとりのあるボックスシルエットを採用。WOMB TEEはホワイト、ブラック、フェードブラックの3色、WOMB TOKYO TEEはホワイト"
     }
    ]
   },
@@ -7569,6 +7738,101 @@
    ]
   },
   {
+   "id": "palace-skateboards-x-oakley-holiday-26-week5",
+   "name": "PALACE SKATEBOARDS x OAKLEY “HOLIDAY 26” Week5 が国内12月26日より発売",
+   "short": "PALACE SKATEBOARDS",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/palace-skateboards-x-oakley-holiday-26-week5/",
+   "q": "PALACE SKATEBOARDS",
+   "events": [
+    {
+     "date": "2026-12-26",
+     "time": "",
+     "kind": "release",
+     "what": "PALACE SKATEBOARDS x OAKLEY “HOLIDAY 26” Week5 が国内12月26日より発売"
+    }
+   ]
+  },
+  {
+   "id": "417-edifice-adidas-originals-2026-fw-tokyo-brown",
+   "name": "417 EDIFICE × adidas Originals 2026 FW 別注 TOKYO “Brown”が発売 (エディフィス アディダス オリジナルス トウキョウ “ブラウン”)",
+   "short": "417 EDIFICE × adid",
+   "price": "¥14,300",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ Rakuten Fashion",
+   "resale": "",
+   "url": "https://www.fullress.com/417-edifice-adidas-originals-2026-fw-tokyo-brown/",
+   "q": "417 EDIFICE × adid",
+   "events": [
+    {
+     "date": "2026-12-26",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-21 【2026年 12/26 発売】OAKLEY × Palace Skateboards 2026 HOLYDAY COLLECTION (オークリー"
+    }
+   ]
+  },
+  {
+   "id": "oakley-palace-skateboards-2026-holyday-collection",
+   "name": "【2026年 12/26 発売】OAKLEY × Palace Skateboards 2026 HOLYDAY COLLECTION (オークリー パレス スケートボード)",
+   "short": "【2026年 12/26 発売】OA",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ PALACE",
+   "resale": "",
+   "url": "https://www.fullress.com/oakley-palace-skateboards-2026-holyday-collection/",
+   "q": "【2026年 12/26 発売】OA",
+   "events": [
+    {
+     "date": "2026-12-26",
+     "time": "",
+     "kind": "release",
+     "what": "【2026年 12/26 発売】OAKLEY × Palace Skateboards 2026 HOLYDAY COLLECTION (オークリー パレス スケートボード)"
+    }
+   ]
+  },
+  {
+   "id": "fidan-novruzova-adidas-originals-stan-smith-lo-pro",
+   "name": "【2027年 発売予定】FIDAN NOVRUZOVA × adidas Originals STAN SMITH LO PRO (フィダン・ノブルゾバ アディダス オリジナルス スタンスミス ロー プロ)",
+   "short": "【2027年 発売予定】FIDAN ",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ アディダスオンラインショップ",
+   "resale": "",
+   "url": "https://www.fullress.com/fidan-novruzova-adidas-originals-stan-smith-lo-pro/",
+   "q": "【2027年 発売予定】FIDAN ",
+   "events": [
+    {
+     "date": "2026-12-26",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-21 【2026年 12/26 発売】OAKLEY × Palace Skateboards 2026 HOLYDAY COLLECTION (オークリー"
+    }
+   ]
+  },
+  {
+   "id": "palace-x-oakley-holiday-26",
+   "name": "PALACE × OAKLEY “HOLIDAY ’26” コレクションが今週発売予定",
+   "short": "PALACE × OAKLEY “H",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/palace-x-oakley-holiday-26/",
+   "q": "PALACE × OAKLEY “H",
+   "events": [
+    {
+     "date": "2026-12-26",
+     "time": "11:00",
+     "kind": "release",
+     "what": "スノーシーンに向けたコラボレーションとなっており、公開されているティザーでは両ブランドのロゴが配されたデザインのパファージャケットやスノーパンツ、グローブが確認できます。 発売は2"
+    }
+   ]
+  },
+  {
    "id": "new-balance-lunar-year-u18901xh-u189034n-u204l7k7-u204l8h6-u",
    "name": "【2027年 1/1 発売】New Balance “Lunar Year” U18901XH & U189034N & U204L7K7 & U204L8H6 & U57442F & U5744IN & U880R3YD & U880R4PN & UMT103FZ & UMT1089R (ニューバランス)",
    "short": "【2027年 1/1 発売】New ",
@@ -7615,6 +7879,25 @@
      "time": "8:59",
      "kind": "lottery",
      "what": "atmosオンライン（1890のみ抽選） WEB抽選 12/18〜12/30 8:59"
+    }
+   ]
+  },
+  {
+   "id": "nike-corteiz-shox-r419-black-university-red-release-info",
+   "name": "Nike x Corteiz のコラボレーションモデル SHOX R419 に新色 “Black/University Red” が登場",
+   "short": "Nike x Corteiz のコラ",
+   "price": "¥31,350",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/nike-corteiz-shox-r419-black-university-red-release-info",
+   "q": "Nike x Corteiz のコラ",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "time": "9:00",
+     "kind": "release",
+     "what": "今回登場する新色は、ブラックのアッパーに“University Red”のアクセントを加えたカラーリング。特徴的なShoxユニットにもレッドを取り入れ、シックな配色のなかに存在感を"
     }
    ]
   },
@@ -7904,6 +8187,25 @@
    "manual": true
   },
   {
+   "id": "beyonce-perform-with-jay-z-super-bowl-lxi-halftime-show-repo",
+   "name": "ビヨンセが第61回 NFL スーパーボウルのハーフタイムショーでジェイ・Zと共演との噂",
+   "short": "ビヨンセが第61回 NFL スーパー",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/beyonce-perform-with-jay-z-super-bowl-lxi-halftime-show-reports",
+   "q": "ビヨンセが第61回 NFL スーパー",
+   "events": [
+    {
+     "date": "2027-02-14",
+     "time": "",
+     "kind": "release",
+     "what": "出演が実現すれば、ビヨンセにとってスーパーボウルのハーフタイムショーへの登場は3度目となる。過去には、2013年の「第47回 NFL スーパーボウル」でヘッドライナーを務め、Des"
+    }
+   ]
+  },
+  {
    "id": "nike-air-force-1-07-low-black-white-jf5487-001",
    "name": "【2027年 1月 発売予定】NIKE AIR FORCE 1 07 LOW “Black/White” (ナイキ エア フォース ロー “ブラック/ホワイト”) [JF5487-001]",
    "short": "【2027年 1月 発売予定】NIK",
@@ -8121,6 +8423,25 @@
      "time": "",
      "kind": "release",
      "what": "Noma Projects × fragment design のオンライン先行予約が開始 Bang & Olufsen × fragment design のコラボコレクションが"
+    }
+   ]
+  },
+  {
+   "id": "v-a-a-x-nike-air-force-1-2027",
+   "name": "V.A.A. × NIKE AIR FORCE 1 の新色が発売予定との情報",
+   "short": "V.A.A. × NIKE AIR ",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/v-a-a-x-nike-air-force-1-2027/",
+   "q": "V.A.A. × NIKE AIR ",
+   "events": [
+    {
+     "date": "2027-06-11",
+     "time": "",
+     "kind": "release",
+     "what": "おすすめ記事 【最新情報を随時更新中】Virgil Abloh Archive × NIKE CRYOSHOT & アパレルコレクションが6月11日(木)/13日(土)/16日(火"
     }
    ]
   }
