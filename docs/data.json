@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 10:57",
+ "updated": "2026-12-28 11:25",
  "items": [
   {
    "id": "verdy-holidays-at-dsm",
@@ -835,31 +835,6 @@
    ]
   },
   {
-   "id": "bodega-keen-uneek-loafer",
-   "name": "Bodega × KEEN UNEEK LOAFERが2026年 12/13 & 12/17 発売予定 (ボデガ キーン ユニーク ローファー)",
-   "short": "Bodega × KEEN UNEE",
-   "price": "Chưa ghi",
-   "level": 2,
-   "note": "販売 抽選情報・販売方法▼ ・ KEEN公式通販",
-   "resale": "",
-   "url": "https://www.fullress.com/bodega-keen-uneek-loafer/",
-   "q": "Bodega × KEEN UNEE",
-   "events": [
-    {
-     "date": "2026-12-13",
-     "time": "",
-     "kind": "release",
-     "what": "Bodega × KEEN UNEEK LOAFERが2026年 12/13 & 12/17 発売予定 (ボデガ キーン ユニーク ローファー)"
-    },
-    {
-     "date": "2026-12-12",
-     "time": "",
-     "kind": "release",
-     "what": "Prev 2026-12-07 「ドクター・ドゥーム」にフォーカスしたコレクション A BATHING APE × MARVEL for “Avengers Doomsday Co"
-    }
-   ]
-  },
-  {
    "id": "invincible-vans-lx-authentic-crash-work",
    "name": "【2026年 12/19 発売】INVINCIBLE x VANS LX AUTHENTIC “Crash Work” (インヴィンシブル バンズ オーセンティック “クラッシュワーク”)",
    "short": "【2026年 12/19 発売】IN",
@@ -990,25 +965,6 @@
     }
    ],
    "manual": true
-  },
-  {
-   "id": "bodega-x-keen-uneek-mule-wk",
-   "name": "Bodega x KEEN『UNEEK Mule WK』が12月13日／12月17日より発売",
-   "short": "Bodega x KEEN",
-   "price": "Chưa ghi",
-   "level": 3,
-   "note": "",
-   "resale": "",
-   "url": "https://uptodate.tokyo/bodega-x-keen-uneek-mule-wk/",
-   "q": "Bodega x KEEN",
-   "events": [
-    {
-     "date": "2026-12-13",
-     "time": "",
-     "kind": "release",
-     "what": "Bodega x KEEN『UNEEK Mule WK』が12月13日／12月17日より発売"
-    }
-   ]
   },
   {
    "id": "fragment-design-x-timberland",
@@ -8605,6 +8561,199 @@
    ]
   },
   {
+   "id": "nike-moon-shoe-reflective-metallic-silver-ix4828-001",
+   "name": "【2026年 12/28 発売】NIKE MOON SHOE “Reflective/Metallic Silver” (ナイキ ムーンシューズ “リフレクティブ/メタリックシルバー″) [IX4828-001]",
+   "short": "【2026年 12/28 発売】NI",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア 12/28",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-moon-shoe-reflective-metallic-silver-ix4828-001/",
+   "q": "【2026年 12/28 発売】NI",
+   "events": [
+    {
+     "date": "2026-12-28",
+     "time": "",
+     "kind": "release",
+     "what": "【2026年 12/28 発売】NIKE MOON SHOE “Reflective/Metallic Silver” (ナイキ ムーンシューズ “リフレクティブ/メタリックシルバ"
+    },
+    {
+     "date": "2026-12-28",
+     "time": "",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア 12/28"
+    },
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-26 ジョジョの奇妙な冒険 for ADAM ET ROPÉ コラボ PARCOタイアップアイテムが2027年 1/2 発売 (JOJO アダム エ ロぺ"
+    }
+   ]
+  },
+  {
+   "id": "jojo-for-adam-et-rope-parco-2027",
+   "name": "ジョジョの奇妙な冒険 for ADAM ET ROPÉ コラボ PARCOタイアップアイテムが2027年 1/2 発売 (JOJO アダム エ ロぺ)",
+   "short": "ジョジョの奇妙な冒険 for ADA",
+   "price": "¥10,780 – ¥41,800",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・取扱店舗 渋谷 PARCO、心斎橋 PARCO、福岡 PARCO、広島 PARCO",
+   "resale": "",
+   "url": "https://www.fullress.com/jojo-for-adam-et-rope-parco-2027/",
+   "q": "ジョジョの奇妙な冒険 for ADA",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "ジョジョの奇妙な冒険 for ADAM ET ROPÉ コラボ PARCOタイアップアイテムが2027年 1/2 発売 (JOJO アダム エ ロぺ)"
+    },
+    {
+     "date": "2026-12-28",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-27 【2026年 12/28 発売】NIKE MOON SHOE “Reflective/Metallic Silver” (ナイキ ムーンシューズ “"
+    }
+   ]
+  },
+  {
+   "id": "new-balance-993-shadow-blue-u993bc",
+   "name": "New Balance 『993 “Shadow Blue/Cortado”』が国内12月28日より発売［U993BC］",
+   "short": "New Balance",
+   "price": "¥49,500",
+   "level": 2,
+   "note": "販売店舗・オンラインリンク・WEB抽選情報（随時更新）",
+   "resale": "",
+   "url": "https://uptodate.tokyo/new-balance-993-shadow-blue-u993bc/",
+   "q": "New Balance",
+   "events": [
+    {
+     "date": "2026-12-28",
+     "time": "",
+     "kind": "release",
+     "what": "New Balance 『993 “Shadow Blue/Cortado”』が国内12月28日より発売［U993BC］"
+    }
+   ]
+  },
+  {
+   "id": "instant-skateboards-new-year-sale-2027",
+   "name": "【2027年 初売り】インスタント「新春 Nike SB LUCKY BAG 2027」が3店舗限定で1/1 & 1/2 発売 (Instant skateboards 福袋)",
+   "short": "【2027年 初売り】インスタント「",
+   "price": "¥33,000",
+   "level": 3,
+   "note": "販売 抽選情報・販売方法▼ ・お台場ストア／木更津ストア 2027年1月1日（金・祝）オープン時より",
+   "resale": "",
+   "url": "https://www.fullress.com/instant-skateboards-new-year-sale-2027/",
+   "q": "【2027年 初売り】インスタント「",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 初売り】インスタント「新春 Nike SB LUCKY BAG 2027」が3店舗限定で1/1 & 1/2 発売 (Instant skateboards 福袋)"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・お台場ストア／木更津ストア 2027年1月1日（金・祝）オープン時より"
+    },
+    {
+     "date": "2026-12-28",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-28 【2026年 12/28 発売】New Balance U993 BC “SHADOW BLUE/CORTADO/BLACK” Made in US"
+    }
+   ]
+  },
+  {
+   "id": "new-balance-u993-bc-u993bc-shadow-blue-cortado-black-made-in",
+   "name": "【2026年 12/28 発売】New Balance U993 BC “SHADOW BLUE/CORTADO/BLACK” Made in USA (ニューバランス メイドインUSA) [U993BC]",
+   "short": "【2026年 12/28 発売】Ne",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ニューバランス公式オンラインストア 12/28",
+   "resale": "",
+   "url": "https://www.fullress.com/new-balance-u993-bc-u993bc-shadow-blue-cortado-black-made-in-usa-2/",
+   "q": "【2026年 12/28 発売】Ne",
+   "events": [
+    {
+     "date": "2026-12-28",
+     "time": "",
+     "kind": "release",
+     "what": "【2026年 12/28 発売】New Balance U993 BC “SHADOW BLUE/CORTADO/BLACK” Made in USA (ニューバランス メイドイン"
+    },
+    {
+     "date": "2026-12-28",
+     "time": "",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報/RAFFLE・販売方法▼ ・ ニューバランス公式オンラインストア 12/28"
+    },
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-28 【2027年 初売り】Apple ハート目だるまAirTagとケースが1/2 から発売 (アップル エアタグ)"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-28 【2027年 初売り】インスタント「新春 Nike SB LUCKY BAG 2027」が3店舗限定で1/1 & 1/2 発売 (Instant s"
+    }
+   ]
+  },
+  {
+   "id": "apple-airtag-2027-daruma-new-year",
+   "name": "【2027年 初売り】Apple ハート目だるまAirTagとケースが1/2 から発売 (アップル エアタグ)",
+   "short": "【2027年 初売り】Apple ハ",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ Apple",
+   "resale": "",
+   "url": "https://www.fullress.com/apple-airtag-2027-daruma-new-year/",
+   "q": "【2027年 初売り】Apple ハ",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 初売り】Apple ハート目だるまAirTagとケースが1/2 から発売 (アップル エアタグ)"
+    },
+    {
+     "date": "2027-01-08",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-28 【2027年 1/8 発売】New Balance U2002 1CN “BROWN/WHITE” (ニューバランス) [U20021CN]"
+    },
+    {
+     "date": "2026-12-28",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-28 【2026年 12/28 発売】New Balance U993 BC “SHADOW BLUE/CORTADO/BLACK” Made in US"
+    }
+   ]
+  },
+  {
+   "id": "vans-premium-old-skool-36-heart-rivets-coral-blush-vn000ehdd",
+   "name": "【海外発売】VANS PREMIUM OLD SKOOL 36 “Heart Rivets Coral Blush” (バンズ プレミアム オールドスクール) [VN000EHDD3X]",
+   "short": "【海外発売】VANS PREMIUM",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ ABC-MART",
+   "resale": "",
+   "url": "https://www.fullress.com/vans-premium-old-skool-36-heart-rivets-coral-blush-vn000ehdd3x/",
+   "q": "【海外発売】VANS PREMIUM",
+   "events": [
+    {
+     "date": "2026-12-28",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-27 【2026年 12/28 発売】NIKE MOON SHOE “Reflective/Metallic Silver” (ナイキ ムーンシューズ “"
+    }
+   ]
+  },
+  {
    "id": "crocs-2027-happy-bag",
    "name": "【Crocs 2027 福袋】対象商品から3足以上で40％OFFになる、昨年大好評の「選べる福袋」が今年も発売 (クロックス Happy Bag)",
    "short": "【Crocs 2027 福袋】対象商",
@@ -8620,6 +8769,99 @@
      "time": "",
      "kind": "release",
      "what": "対象商品から3足以上で40％OFFになる、昨年大好評の「選べる福袋」が今年も発売 (クロックス Happy Bag) アウトレットストア：2026年 12/29～2027年 1/3"
+    }
+   ]
+  },
+  {
+   "id": "god-selection-xxx-2027-ss-box-logo-hoodie-box-logo-tee",
+   "name": "【初売り 2027年】GOD SELECTION XXX “Box Logo Hoodie & Box Logo Tee”が1/1 発売 (ゴッド セレクション XXX ボックスロゴ)",
+   "short": "【初売り 2027年】GOD SEL",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ GOD SELECTION XXX",
+   "resale": "",
+   "url": "https://www.fullress.com/god-selection-xxx-2027-ss-box-logo-hoodie-box-logo-tee/",
+   "q": "【初売り 2027年】GOD SEL",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "【初売り 2027年】GOD SELECTION XXX “Box Logo Hoodie & Box Logo Tee”が1/1 発売 (ゴッド セレクション XXX ボックスロ"
+    },
+    {
+     "date": "2026-12-29",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-27 【2026年 12/29 発売】NIKE AIR MAX GOADOME LOW SP “Fauna Browm/Shadow Brown-Blac"
+    }
+   ]
+  },
+  {
+   "id": "nike-air-max-goadome-low-sp-fauna-browm-shadow-brown-black-j",
+   "name": "【2026年 12/29 発売】NIKE AIR MAX GOADOME LOW SP “Fauna Browm/Shadow Brown-Black” (ナイキ エア マックス ゴアドーム ロー “ブラウン/ブラック”) [JA9090-265]",
+   "short": "【2026年 12/29 発売】NI",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ BILLY’S ENT 12/29 (発売前まで予約可能)",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-air-max-goadome-low-sp-fauna-browm-shadow-brown-black-ja9090-265/",
+   "q": "【2026年 12/29 発売】NI",
+   "events": [
+    {
+     "date": "2026-12-29",
+     "time": "",
+     "kind": "release",
+     "what": "【2026年 12/29 発売】NIKE AIR MAX GOADOME LOW SP “Fauna Browm/Shadow Brown-Black” (ナイキ エア マックス "
+    },
+    {
+     "date": "2026-12-29",
+     "time": "",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報/RAFFLE・販売方法▼ ・ BILLY’S ENT 12/29 (発売前まで予約可能)"
+    },
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-27 GDC x テーラー東洋 コラボ第2弾リバーシブルスカジャンが2027年 1/2 発売 (ジーディーシー TAILOR TOYO)"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-27 【初売り 2027年】GOD SELECTION XXX “Box Logo Hoodie & Box Logo Tee”が1/1 発売 (ゴッド "
+    }
+   ]
+  },
+  {
+   "id": "gdc-tailor-toyo-2027-new-year-reversible-souvenir-jacket",
+   "name": "GDC x テーラー東洋 コラボ第2弾リバーシブルスカジャンが2027年 1/2 発売 (ジーディーシー TAILOR TOYO)",
+   "short": "GDC x テーラー東洋 コラボ第2",
+   "price": "¥148,500",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ GDC代官山店 入店web抽選 12/27 12:00〜12/29 12:00",
+   "resale": "",
+   "url": "https://www.fullress.com/gdc-tailor-toyo-2027-new-year-reversible-souvenir-jacket/",
+   "q": "GDC x テーラー東洋 コラボ第2",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "GDC x テーラー東洋 コラボ第2弾リバーシブルスカジャンが2027年 1/2 発売 (ジーディーシー TAILOR TOYO)"
+    },
+    {
+     "date": "2026-12-29",
+     "time": "12:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ GDC代官山店 入店web抽選 12/27 12:00〜12/29 12:00"
+    },
+    {
+     "date": "2026-12-29",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-27 【2026年 12/29 発売】NIKE AIR MAX GOADOME LOW SP “Fauna Browm/Shadow Brown-Blac"
     }
    ]
   },
@@ -9204,6 +9446,150 @@
    ]
   },
   {
+   "id": "bape-a-bathing-ape-happy-new-year-bag",
+   "name": "BAPE®︎の福袋『A BATHING APE® HAPPY NEW YEAR BAG』が国内1月1日より発売",
+   "short": "BAPE®︎の福袋",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/bape-a-bathing-ape-happy-new-year-bag/",
+   "q": "BAPE®︎の福袋",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "BAPE®︎の福袋『A BATHING APE® HAPPY NEW YEAR BAG』が国内1月1日より発売"
+    }
+   ]
+  },
+  {
+   "id": "nike-air-max-90-patchwork-light-british-tan-iu4569-900",
+   "name": "【2026年 12月 発売】NIKE AIR MAX 90 “Patchwork/Light British Tan” (ナイキ エア マックス “パッチワーク/ライトブリティッシュタン”) [IU4569-900]",
+   "short": "【2026年 12月 発売】NIKE",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-air-max-90-patchwork-light-british-tan-iu4569-900/",
+   "q": "【2026年 12月 発売】NIKE",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-28 【2027年 1/1 発売予定】ASICS GEL-KAYANO 14 “LINEN/STONE” (アシックス ゲルカヤノ) [1203B248."
+    },
+    {
+     "date": "2027-01-08",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-28 【2027年 1/8 発売】New Balance U2002 1CN “BROWN/WHITE” (ニューバランス) [U20021CN]"
+    }
+   ]
+  },
+  {
+   "id": "asics-gel-kayano-14-linen-stone-1203b248-020",
+   "name": "【2027年 1/1 発売予定】ASICS GEL-KAYANO 14 “LINEN/STONE” (アシックス ゲルカヤノ) [1203B248.020]",
+   "short": "【2027年 1/1 発売予定】AS",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ アシックス公式オンライン",
+   "resale": "",
+   "url": "https://www.fullress.com/asics-gel-kayano-14-linen-stone-1203b248-020/",
+   "q": "【2027年 1/1 発売予定】AS",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 1/1 発売予定】ASICS GEL-KAYANO 14 “LINEN/STONE” (アシックス ゲルカヤノ) [1203B248.020]"
+    }
+   ]
+  },
+  {
+   "id": "beauty-youth-puma-suede-classic-2027-new-year",
+   "name": "【2027年 1/1 発売】BEAUTY&YOUTH × PUMA SUEDE CLASSIC (ビューティアンドユース プーマ スエード クラシック)",
+   "short": "【2027年 1/1 発売】BEAU",
+   "price": "¥17,600",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ UNITED ARROWS 1/1 12:00~",
+   "resale": "",
+   "url": "https://www.fullress.com/beauty-youth-puma-suede-classic-2027-new-year/",
+   "q": "【2027年 1/1 発売】BEAU",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 1/1 発売】BEAUTY&YOUTH × PUMA SUEDE CLASSIC (ビューティアンドユース プーマ スエード クラシック)"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "12:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ UNITED ARROWS 1/1 12:00~"
+    }
+   ]
+  },
+  {
+   "id": "champion-for-avirex-2027-new-year",
+   "name": "【2027年 初売り】Champion for AVIREX コラボスウェットアイテムが1/1 発売 (チャンピオン アヴィレックス)",
+   "short": "【2027年 初売り】Champio",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ mix.tokyo 1/1 00:00",
+   "resale": "",
+   "url": "https://www.fullress.com/champion-for-avirex-2027-new-year/",
+   "q": "【2027年 初売り】Champio",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 初売り】Champion for AVIREX コラボスウェットアイテムが1/1 発売 (チャンピオン アヴィレックス)"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "00:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ mix.tokyo 1/1 00:00"
+    }
+   ]
+  },
+  {
+   "id": "instant-skateboards-nike-sb-lucky-bag-2027",
+   "name": "Instant skateboards から『新春 Nike SB LUCKY BAG 2027』が発売予定",
+   "short": "Instant skateboard",
+   "price": "¥33,000",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/instant-skateboards-nike-sb-lucky-bag-2027/",
+   "q": "Instant skateboard",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "ハズレ無し！中身は、開けてからのお楽しみで、数量限定での発売。 2027年1月1日（金・祝）よりお台場ストア。木更津ストア、1月2日（土）からは渋谷ストアにて取り扱われます。"
+    },
+    {
+     "date": "2027-01-20",
+     "time": "",
+     "kind": "release",
+     "what": "【国内取扱店を追加】NIKE AIR MAX 95 BIG BUBBLE OG “Grape” が1月20日(火)/29日(木)発売"
+    },
+    {
+     "date": "2027-03-07",
+     "time": "",
+     "kind": "release",
+     "what": "NIKE AIR JORDAN 4 RETRO “Lakeshow” が3月7日(土)にグローバルリリース予定"
+    }
+   ]
+  },
+  {
    "id": "kith-x-marvel-avengers-doomsday",
    "name": "KITH × MARVEL Avengers: Doomsday コレクションが登場",
    "short": "KITH × MARVEL Aven",
@@ -9470,10 +9856,10 @@
   },
   {
    "id": "neighborhood-seasons-greetings-2027",
-   "name": "【2027年 初売り】NEIGHBORHOOD SEASON’S GREETINGSが新年 1/2から発売 (ネイバーフッド)",
+   "name": "【2027年 初売り】NEIGHBORHOOD × NANGA & SUBU コラボアイテムが新年 1/2から発売 (ネイバーフッド ナンガ スブ)",
    "short": "【2027年 初売り】NEIGHBO",
    "price": "Chưa ghi",
-   "level": 2,
+   "level": 3,
    "note": "販売 抽選情報・販売方法▼ ・ NEIGHBORHOOD 1/2 12:00",
    "resale": "",
    "url": "https://www.fullress.com/neighborhood-seasons-greetings-2027/",
@@ -9483,7 +9869,7 @@
      "date": "2027-01-02",
      "time": "",
      "kind": "release",
-     "what": "【2027年 初売り】NEIGHBORHOOD SEASON’S GREETINGSが新年 1/2から発売 (ネイバーフッド)"
+     "what": "【2027年 初売り】NEIGHBORHOOD × NANGA & SUBU コラボアイテムが新年 1/2から発売 (ネイバーフッド ナンガ スブ)"
     },
     {
      "date": "2027-01-02",
@@ -9508,7 +9894,7 @@
      "date": "2027-01-02",
      "time": "",
      "kind": "release",
-     "what": "Next 2026-12-26 【2027年 初売り】NEIGHBORHOOD SEASON’S GREETINGSが新年 1/2から発売 (ネイバーフッド)"
+     "what": "Next 2026-12-26 【2027年 初売り】NEIGHBORHOOD × NANGA & SUBU コラボアイテムが新年 1/2から発売 (ネイバーフッド ナンガ スブ)"
     }
    ]
   },
@@ -9747,44 +10133,6 @@
    ]
   },
   {
-   "id": "nike-moon-shoe-reflective-metallic-silver-ix4828-001",
-   "name": "【2027年 発売予定】NIKE MOON SHOE “Reflective/Metallic Silver” (ナイキ ムーンシューズ “リフレクティブ/メタリックシルバー″) [IX4828-001]",
-   "short": "【2027年 発売予定】NIKE M",
-   "price": "Chưa ghi",
-   "level": 1,
-   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
-   "resale": "",
-   "url": "https://www.fullress.com/nike-moon-shoe-reflective-metallic-silver-ix4828-001/",
-   "q": "【2027年 発売予定】NIKE M",
-   "events": [
-    {
-     "date": "2027-01-02",
-     "time": "",
-     "kind": "release",
-     "what": "Prev 2026-12-26 ジョジョの奇妙な冒険 for ADAM ET ROPÉ コラボ PARCOタイアップアイテムが2027年 1/2 発売 (JOJO アダム エ ロぺ"
-    }
-   ]
-  },
-  {
-   "id": "jojo-for-adam-et-rope-parco-2027",
-   "name": "ジョジョの奇妙な冒険 for ADAM ET ROPÉ コラボ PARCOタイアップアイテムが2027年 1/2 発売 (JOJO アダム エ ロぺ)",
-   "short": "ジョジョの奇妙な冒険 for ADA",
-   "price": "¥10,780 – ¥41,800",
-   "level": 2,
-   "note": "販売 抽選情報・販売方法▼ ・取扱店舗 渋谷 PARCO、心斎橋 PARCO、福岡 PARCO、広島 PARCO",
-   "resale": "",
-   "url": "https://www.fullress.com/jojo-for-adam-et-rope-parco-2027/",
-   "q": "ジョジョの奇妙な冒険 for ADA",
-   "events": [
-    {
-     "date": "2027-01-02",
-     "time": "",
-     "kind": "release",
-     "what": "ジョジョの奇妙な冒険 for ADAM ET ROPÉ コラボ PARCOタイアップアイテムが2027年 1/2 発売 (JOJO アダム エ ロぺ)"
-    }
-   ]
-  },
-  {
    "id": "atmos-adidas-originals-knit-collection",
    "name": "atmos × adidas Originals “Knit Collection”が近日発売 (アトモス アディダス オリジナルス “ニット コレクション”)",
    "short": "atmos × adidas Ori",
@@ -9842,6 +10190,151 @@
    ]
   },
   {
+   "id": "jojo-x-adam-et-rope",
+   "name": "ジョジョの奇妙な冒険 x ADAM ET ROPÉ コラボコレクションが国内1月2日／2月1日より発売",
+   "short": "ジョジョの奇妙な冒険 x ADAM ",
+   "price": "¥19,800 – ¥41,800",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/jojo-x-adam-et-rope/",
+   "q": "ジョジョの奇妙な冒険 x ADAM ",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "ジョジョの奇妙な冒険 x ADAM ET ROPÉ コラボコレクションが国内1月2日／2月1日より発売"
+    }
+   ]
+  },
+  {
+   "id": "gregory-x-beams-50th-anniversary",
+   "name": "GREGORY x BEAMS ビームス創業50周年を記念した別注コレクションが国内1月2日より発売",
+   "short": "GREGORY x BEAMS ビー",
+   "price": "¥7,150 – ¥8,800",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/gregory-x-beams-50th-anniversary/",
+   "q": "GREGORY x BEAMS ビー",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "GREGORY x BEAMS ビームス創業50周年を記念した別注コレクションが国内1月2日より発売"
+    }
+   ]
+  },
+  {
+   "id": "neighborhood-x-nanga",
+   "name": "NEIGHBORHOOD x NANGA コラボコレクションが国内1月2日より発売",
+   "short": "NEIGHBORHOOD x NAN",
+   "price": "¥22,000 – ¥79,200",
+   "level": 3,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/neighborhood-x-nanga/",
+   "q": "NEIGHBORHOOD x NAN",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "NEIGHBORHOOD x NANGA コラボコレクションが国内1月2日より発売"
+    }
+   ]
+  },
+  {
+   "id": "neighborhood-x-nanga-x-subu",
+   "name": "NEIGHBORHOOD x NANGA x SUBU コラボサンダルが国内1月2日より発売",
+   "short": "NEIGHBORHOOD x NAN",
+   "price": "¥15,400",
+   "level": 3,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/neighborhood-x-nanga-x-subu/",
+   "q": "NEIGHBORHOOD x NAN",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "NEIGHBORHOOD x NANGA x SUBU コラボサンダルが国内1月2日より発売"
+    }
+   ]
+  },
+  {
+   "id": "new-balance-u2002-1cn-u20021cn-brown-white",
+   "name": "【2027年 1/8 発売】New Balance U2002 1CN “BROWN/WHITE” (ニューバランス) [U20021CN]",
+   "short": "【2027年 1/8 発売】New ",
+   "price": "¥22,000",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ BILLY’S ENT 1/8 00:00 (発売前まで予約可能)",
+   "resale": "",
+   "url": "https://www.fullress.com/new-balance-u2002-1cn-u20021cn-brown-white/",
+   "q": "【2027年 1/8 発売】New ",
+   "events": [
+    {
+     "date": "2027-01-08",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 1/8 発売】New Balance U2002 1CN “BROWN/WHITE” (ニューバランス) [U20021CN]"
+    },
+    {
+     "date": "2027-01-08",
+     "time": "00:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報/RAFFLE・販売方法▼ ・ BILLY’S ENT 1/8 00:00 (発売前まで予約可能)"
+    },
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-28 【2027年 初売り】Apple ハート目だるまAirTagとケースが1/2 から発売 (アップル エアタグ)"
+    }
+   ]
+  },
+  {
+   "id": "journal-standard-relume-2026-fw-3way-bdu-large-short-jkt-wit",
+   "name": "JOURNAL STANDARD relume 2026 FW “3WAY BDU ラージショート ミリタリージャケット”が発売 (ジャーナルスタンダード 中綿ライナー付き)",
+   "short": "JOURNAL STANDARD r",
+   "price": "¥27,500",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ Rakuten Fashion",
+   "resale": "",
+   "url": "https://www.fullress.com/journal-standard-relume-2026-fw-3way-bdu-large-short-jkt-with-liner/",
+   "q": "JOURNAL STANDARD r",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-27 GDC x テーラー東洋 コラボ第2弾リバーシブルスカジャンが2027年 1/2 発売 (ジーディーシー TAILOR TOYO)"
+    }
+   ]
+  },
+  {
+   "id": "mizuno-x-beams-morelia-ls-beams",
+   "name": "MIZUNO x BEAMS よりコラボレーションモデル MORELIA LS BEAMS が登場",
+   "short": "MIZUNO x BEAMS よりコ",
+   "price": "¥26,400",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/mizuno-x-beams-morelia-ls-beams",
+   "q": "MIZUNO x BEAMS よりコ",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "なお、2027年1月2日（土）より『BEAMS JAPAN 新宿』『BEAMS JAPAN 渋谷』『BEAMS JAPAN 京都』で先行発売される。"
+    }
+   ]
+  },
+  {
    "id": "converse-timeline-all-star-j-vtg-50-hi-black",
    "name": "CONVERSE TimeLine ALL STAR J VTG 50 HI “Black” が発売予定",
    "short": "CONVERSE TimeLine ",
@@ -9869,6 +10362,31 @@
      "time": "",
      "kind": "release",
      "what": "CONVERSE × Netflix『ALL STAR AGED HI』が1月23日(金)発売"
+    }
+   ]
+  },
+  {
+   "id": "wacko-maria-x-minedenim-x-stie-lo-new-year-item",
+   "name": "WACKO MARIA × MINEDENIM × Stie-lo の2027年初売りアイテム",
+   "short": "WACKO MARIA × MINE",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/wacko-maria-x-minedenim-x-stie-lo-new-year-item/",
+   "q": "WACKO MARIA × MINE",
+   "events": [
+    {
+     "date": "2027-01-03",
+     "time": "",
+     "kind": "release",
+     "what": "通常の⽜スウェードレザーよりも⽑⽻⽴ちを敢えて強く残すことで、荒々しい表情を演出。無⾻な⾵合いながら、レザーは柔らかく、⾝体に馴染むレザージャケット。 発売は、2027年1月3日（"
+    },
+    {
+     "date": "2027-02-28",
+     "time": "",
+     "kind": "release",
+     "what": "おすすめ記事 WACKO MARIA 2026年春夏コレクション 3rdデリバリーが2月28日(土)に発売予定"
     }
    ]
   },
