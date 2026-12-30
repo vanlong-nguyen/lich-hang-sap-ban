@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 13:26",
+ "updated": "2026-12-30 12:03",
  "items": [
   {
    "id": "verdy-holidays-at-dsm",
@@ -311,55 +311,6 @@
     }
    ],
    "manual": true
-  },
-  {
-   "id": "kyle-wilson-x-nike-sb-air-max-95-hf7545-003",
-   "name": "Kyle Wilson x Nike SB Air Max 95 が国内12月15日より発売［HF7545-003］",
-   "short": "Kyle Wilson x Nike",
-   "price": "¥6,930 – ¥24,200",
-   "level": 2,
-   "note": "ジャックオーシャンスポーツ 店舗抽選 12/10〜12/13 19:00 / Lacquerオンライン WEB抽選 12/10〜12/14 18:00 / Tactics Japan WEB抽選 12/10〜12/13 23:59",
-   "resale": "",
-   "url": "https://uptodate.tokyo/kyle-wilson-x-nike-sb-air-max-95-hf7545-003/",
-   "q": "Kyle Wilson x Nike",
-   "events": [
-    {
-     "date": "2026-12-15",
-     "time": "",
-     "kind": "release",
-     "what": "Kyle Wilson x Nike SB Air Max 95 が国内12月15日より発売［HF7545-003］"
-    },
-    {
-     "date": "2026-12-13",
-     "time": "19:00",
-     "kind": "lottery",
-     "what": "HOMEBASE熊本 ジャックオーシャンスポーツ 店舗抽選 12/10〜12/13 19:00"
-    },
-    {
-     "date": "2026-12-14",
-     "time": "18:00",
-     "kind": "lottery",
-     "what": "Lacquerオンライン WEB抽選 12/10〜12/14 18:00"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "10:00",
-     "kind": "lottery",
-     "what": "Latitude WEB抽選 12/10〜12/15 10:00"
-    },
-    {
-     "date": "2026-12-12",
-     "time": "",
-     "kind": "lottery",
-     "what": "grande福岡 店頭＆メール抽選 12/12〜"
-    },
-    {
-     "date": "2026-12-11",
-     "time": "",
-     "kind": "lottery",
-     "what": "instant 各店頭＆WEB応募抽選 12/10〜12/11"
-    }
-   ]
   },
   {
    "id": "warehouse-co-beams-plus-2026-fw-1924-sweat-shirt",
@@ -1333,25 +1284,6 @@
    ]
   },
   {
-   "id": "y-3-mercedes-amg-petronas-f1-team-999-limited-champion-jacke",
-   "name": "Y-3 x Mercedes-AMG PETRONAS F1 Team が世界 999 着限定のチャンピオンジャケットを発売",
-   "short": "Y-3 x Mercedes-AMG",
-   "price": "¥29,700",
-   "level": 2,
-   "note": "",
-   "resale": "",
-   "url": "https://hypebeast.com/jp/2026/12/y-3-mercedes-amg-petronas-f1-team-999-limited-champion-jacket-info",
-   "q": "Y-3 x Mercedes-AMG",
-   "events": [
-    {
-     "date": "2026-12-15",
-     "time": "18:00",
-     "kind": "release",
-     "what": "また同パートナーシップからは、キャップ Y-3 MERCEDES-AMG PETRONAS FORMULA 1 TEAM WORLD CHAMPIONS CAPも登場。ジャケットと"
-    }
-   ]
-  },
-  {
    "id": "pharrell-x-adidas-adistar-jellyfish-crystal-sand-kh6729",
    "name": "Pharrell x adidas『Adistar Jellyfish “Crystal Sand”』が国内12月16日に再販［KH6729］",
    "short": "Pharrell x adidas",
@@ -1398,25 +1330,6 @@
      "time": "23:59",
      "kind": "lottery",
      "what": "KITH APP WEB抽選 12/15 23:59まで"
-    }
-   ]
-  },
-  {
-   "id": "new-balance-made-in-japan-991jp",
-   "name": "New Balance『991v1 Lost Proto Made in Japan』が国内12月15日より発売 ［M9915ZP］",
-   "short": "New Balance",
-   "price": "¥86,900",
-   "level": 3,
-   "note": "",
-   "resale": "",
-   "url": "https://uptodate.tokyo/new-balance-made-in-japan-991jp/",
-   "q": "New Balance",
-   "events": [
-    {
-     "date": "2026-12-15",
-     "time": "",
-     "kind": "release",
-     "what": "New Balance『991v1 Lost Proto Made in Japan』が国内12月15日より発売 ［M9915ZP］"
     }
    ]
   },
@@ -1520,82 +1433,6 @@
    ]
   },
   {
-   "id": "linkin-park-x-dickies",
-   "name": "LINKIN PARK x Dickies® コラボコレクションが国内発売開始",
-   "short": "LINKIN PARK x Dick",
-   "price": "Chưa ghi",
-   "level": 2,
-   "note": "",
-   "resale": "",
-   "url": "https://uptodate.tokyo/linkin-park-x-dickies/",
-   "q": "LINKIN PARK x Dick",
-   "events": [
-    {
-     "date": "2026-12-15",
-     "time": "",
-     "kind": "release",
-     "what": "リンキン・パーク x ディッキーズ 音楽とワークウェアが交差するコラボアイテムが登場。 世界的ロックバンド「 LINKIN PARK（リンキン・パーク）」 と、ワークウエアの代名詞"
-    }
-   ]
-  },
-  {
-   "id": "levis-vintage-clothing-s506xx-1944-jacket-0039s0000",
-   "name": "Levi’s® Vintage Clothing『S506XX 1944 JACKET 大戦モデル』の公式WEB再抽選が開始",
-   "short": "Levi’s® Vintage Cl",
-   "price": "¥56,100",
-   "level": 2,
-   "note": "Levi’s® Vintage Clothing『S506XX 1944 JACKET 大戦モデル』の公式WEB再抽選が開始 / Levi’s® Vintage Clothing『S506XX 1944 JACKET 大戦モデル』の公式WEB再抽選が開始 / ・Levi’s® [WEB抽選 12/14 11:00～12/15 11:00]",
-   "resale": "",
-   "url": "https://yakkun-fashion.jp/levis-vintage-clothing-s506xx-1944-jacket-0039s0000/",
-   "q": "Levi’s® Vintage Cl",
-   "events": [
-    {
-     "date": "2026-12-15",
-     "time": "11:00",
-     "kind": "lottery",
-     "what": "販売店舗、オンライン一覧 ・Levi’s® [WEB抽選 12/14 11:00～12/15 11:00]"
-    }
-   ]
-  },
-  {
-   "id": "linkin-park-dickies-collaboration-hybrid-theory",
-   "name": "LINKIN PARK x Dickies が初のコラボコレクションを発表 ── 『Hybrid Theory』の時代から続くワードローブ",
-   "short": "LINKIN PARK x Dick",
-   "price": "Chưa ghi",
-   "level": 2,
-   "note": "",
-   "resale": "",
-   "url": "https://hypebeast.com/jp/2026/12/linkin-park-dickies-collaboration-hybrid-theory",
-   "q": "LINKIN PARK x Dick",
-   "events": [
-    {
-     "date": "2026-12-15",
-     "time": "12:00",
-     "kind": "release",
-     "what": "コラボについて、バンドメンバーのMike ShinodaとJoe Hahnは、〈Dickies〉が『Hybrid Theory』の頃からバンドの定番ワードローブだったことに触れ、長"
-    }
-   ]
-  },
-  {
-   "id": "adidas-basketball-yuki-kawamura-crazy-energy-japan-pe-info",
-   "name": "河村勇輝の初プレーヤーエディションが adidas から登場 ── 高校時代のチームカラーをまとった Crazy Energy Japan PE",
-   "short": "河村勇輝の初プレーヤーエディションが",
-   "price": "¥16,500",
-   "level": 1,
-   "note": "",
-   "resale": "",
-   "url": "https://hypebeast.com/jp/2026/12/adidas-basketball-yuki-kawamura-crazy-energy-japan-pe-info",
-   "q": "河村勇輝の初プレーヤーエディションが",
-   "events": [
-    {
-     "date": "2026-12-15",
-     "time": "",
-     "kind": "release",
-     "what": "シューズの機能面では、日本のプレーヤー向けに開発されたジャパンマイクロフィットラストが足全体のフィット感をサポート。フルレングスのトルションプレートが安定性と推進力をもたらし、高反"
-    }
-   ]
-  },
-  {
    "id": "aime-leon-dore-x-new-balance-993-horween-leather-brown-u9938",
    "name": "Aimé Leon Dore x New Balance『993 “Horween Leather” Brown & Black』が国内12月18日に発売 ［U9938EE / U993359］",
    "short": "Aimé Leon Dore x N",
@@ -1617,25 +1454,6 @@
      "time": "",
      "kind": "release",
      "what": "エメレオンドレ（ALD） x ニューバランス 2026年秋冬「993 “ホーウィンレザー” ブラウン & ブラック」が登場。［U9938EE / U993359］ アメリカ NY "
-    }
-   ]
-  },
-  {
-   "id": "marmot-alwayth-2026-fw-alwayth-equalizer-parka",
-   "name": "Marmot × ALWAYTH 2026 FW “Alwayth Equalizer Parka”が12/15 発売 (マーモット オルウェイズ イコライザー)",
-   "short": "Marmot × ALWAYTH 2",
-   "price": "¥46,200",
-   "level": 2,
-   "note": "販売 抽選情報・販売方法▼ ・ BEAMS オンライン",
-   "resale": "",
-   "url": "https://www.fullress.com/marmot-alwayth-2026-fw-alwayth-equalizer-parka/",
-   "q": "Marmot × ALWAYTH 2",
-   "events": [
-    {
-     "date": "2026-12-15",
-     "time": "",
-     "kind": "release",
-     "what": "Marmot × ALWAYTH 2026 FW “Alwayth Equalizer Parka”が12/15 発売 (マーモット オルウェイズ イコライザー)"
     }
    ]
   },
@@ -8765,6 +8583,25 @@
    ]
   },
   {
+   "id": "sp5der-x-adidas-superstar-python",
+   "name": "SP5DER x adidas Superstar “Python” が発売開始",
+   "short": "SP5DER x adidas Su",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/sp5der-x-adidas-superstar-python/",
+   "q": "SP5DER x adidas Su",
+   "events": [
+    {
+     "date": "2026-12-28",
+     "time": "",
+     "kind": "release",
+     "what": "ヤング・サグ スパイダー x アディダス スネークスキンの新作コラボスニーカー『スーパースター “パイソン”』が登場。 Young Thug（ヤング・サグ）の手がけるブランド『SP"
+    }
+   ]
+  },
+  {
    "id": "crocs-2027-happy-bag",
    "name": "【Crocs 2027 福袋】対象商品から3足以上で40％OFFになる、昨年大好評の「選べる福袋」が今年も発売 (クロックス Happy Bag)",
    "short": "【Crocs 2027 福袋】対象商",
@@ -9054,6 +8891,75 @@
      "time": "9:00",
      "kind": "release",
      "what": "今回登場する新色は、ブラックのアッパーに“University Red”のアクセントを加えたカラーリング。特徴的なShoxユニットにもレッドを取り入れ、シックな配色のなかに存在感を"
+    }
+   ]
+  },
+  {
+   "id": "otw-by-vans-satoshi-nakamoto-era-95-tropical-orange",
+   "name": "【2027年 春 発売予定】OTW by VANS x SATOSHI NAKAMOTO ERA 95 “Tropical Orange” (バンズ サトシ・ナカモト エラ)",
+   "short": "【2027年 春 発売予定】OTW ",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ ABC-MART",
+   "resale": "",
+   "url": "https://www.fullress.com/otw-by-vans-satoshi-nakamoto-era-95-tropical-orange/",
+   "q": "【2027年 春 発売予定】OTW ",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-30 アディダス オリジナルス レディース アパレル最新アイテムが2026年 12/30 発売 (adidas Originals WMNS)"
+    },
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-30 【2027年 初売り】Kith for OLDPARKが1/2 から発売 (キス オールドパーク)"
+    }
+   ]
+  },
+  {
+   "id": "adidas-originals-womens-apparel-2026-1230",
+   "name": "アディダス オリジナルス レディース アパレル最新アイテムが2026年 12/30 発売 (adidas Originals WMNS)",
+   "short": "アディダス オリジナルス レディース",
+   "price": "¥13,200 – ¥26,400",
+   "level": 1,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ アディダスオンラインショップ 12/30 10:00",
+   "resale": "",
+   "url": "https://www.fullress.com/adidas-originals-womens-apparel-2026-1230/",
+   "q": "アディダス オリジナルス レディース",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "time": "",
+     "kind": "release",
+     "what": "アディダス オリジナルス レディース アパレル最新アイテムが2026年 12/30 発売 (adidas Originals WMNS)"
+    },
+    {
+     "date": "2026-12-30",
+     "time": "10:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報/RAFFLE・販売方法▼ ・ アディダスオンラインショップ 12/30 10:00"
+    }
+   ]
+  },
+  {
+   "id": "nike-air-max-90-dalmatian-ja7462-001",
+   "name": "【2027年 春 発売予定】NIKE AIR MAX 90 “Dalmatian” (ナイキ エア マックス “ダルメシアン”) [JA7462-001]",
+   "short": "【2027年 春 発売予定】NIKE",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-air-max-90-dalmatian-ja7462-001/",
+   "q": "【2027年 春 発売予定】NIKE",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-30 アディダス オリジナルス レディース アパレル最新アイテムが2026年 12/30 発売 (adidas Originals WMNS)"
     }
    ]
   },
@@ -9953,6 +9859,287 @@
      "time": "",
      "kind": "release",
      "what": "コメントする 2027年1月1日（金）より、 NIGO®（ニゴ） が手掛けるライフスタイルブランド HUMAN MADE®（ヒューマン メイド） シグネチャーアイテムのひとつ「HU"
+    }
+   ]
+  },
+  {
+   "id": "nike-sb-x-air-force-1-low-triple-black-hm8517-002",
+   "name": "Nike SB x Air Force 1 Low “Triple Black”が1月8日より発売［HM8517-002］",
+   "short": "Nike SB x Air Forc",
+   "price": "¥17,380",
+   "level": 2,
+   "note": "Latitude WEB抽選 / FILE-STORE佐賀 WEB抽選 / grande福岡 店頭＆メール抽選",
+   "resale": "",
+   "url": "https://uptodate.tokyo/nike-sb-x-air-force-1-low-triple-black-hm8517-002/",
+   "q": "Nike SB x Air Forc",
+   "events": [
+    {
+     "date": "2027-01-08",
+     "time": "",
+     "kind": "release",
+     "what": "Nike SB x Air Force 1 Low “Triple Black”が1月8日より発売［HM8517-002］"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-29 【2027年 1/1 発売】VANS PREMIUM OLD SKOOL 36 “BLACK/MARSHMAL & TRIPLE BLACK” (バ"
+    }
+   ]
+  },
+  {
+   "id": "nike-meets-emmi-triax-fire-pale-ivory-ja8093-100",
+   "name": "【2027年 初売り】NIKE meets emmi TRIAX FIRE “Pale Ivory”が1/1 発売 (エミ ナイキ トライアックス ファイヤー “ペールアイボリー”) [JA8093-100]",
+   "short": "【2027年 初売り】NIKE me",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ USAGI ONLINE 1/1 00:00",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-meets-emmi-triax-fire-pale-ivory-ja8093-100/",
+   "q": "【2027年 初売り】NIKE me",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 初売り】NIKE meets emmi TRIAX FIRE “Pale Ivory”が1/1 発売 (エミ ナイキ トライアックス ファイヤー “ペールアイボリー”"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "00:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ USAGI ONLINE 1/1 00:00"
+    },
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-30 【2027年 初売り】Kith for OLDPARKが1/2 から発売 (キス オールドパーク)"
+    }
+   ]
+  },
+  {
+   "id": "kith-for-oldpark-2027",
+   "name": "【2027年 初売り】Kith for OLDPARKが1/2 から発売 (キス オールドパーク)",
+   "short": "【2027年 初売り】Kith fo",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ KITH JAPAN",
+   "resale": "",
+   "url": "https://www.fullress.com/kith-for-oldpark-2027/",
+   "q": "【2027年 初売り】Kith fo",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 初売り】Kith for OLDPARKが1/2 から発売 (キス オールドパーク)"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-30 【2027年 初売り】NIKE meets emmi TRIAX FIRE “Pale Ivory”が1/1 発売 (エミ ナイキ トライアックス "
+    }
+   ]
+  },
+  {
+   "id": "sugarhill-beams-2027-ss-crazy-rigid-denim-jacket-pants",
+   "name": "SUGARHILL × BEAMS 2027 SS “CRAZY RIGID DENIM JACKET & PANTS”が1/2 発売 (シュガーヒル ビームス)",
+   "short": "SUGARHILL × BEAMS ",
+   "price": "¥55,000 – ¥71,500",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ BEAMS オンライン",
+   "resale": "",
+   "url": "https://www.fullress.com/sugarhill-beams-2027-ss-crazy-rigid-denim-jacket-pants/",
+   "q": "SUGARHILL × BEAMS ",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "SUGARHILL × BEAMS 2027 SS “CRAZY RIGID DENIM JACKET & PANTS”が1/2 発売 (シュガーヒル ビームス)"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "12:00",
+     "kind": "release",
+     "what": "Prev 2026-12-29 NITRO MICROPHONE UNDERGROUND “NEW YEAR BOX” 2027が1/1 12:00 発売 (ニトロ・マイクロフォン"
+    }
+   ]
+  },
+  {
+   "id": "nitro-microphone-underground-new-year-box-2027",
+   "name": "NITRO MICROPHONE UNDERGROUND “NEW YEAR BOX” 2027が1/1 12:00 発売 (ニトロ・マイクロフォン・アンダーグラウンド 福袋)",
+   "short": "NITRO MICROPHONE U",
+   "price": "¥33,000",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ NITRO MICROPHONE UNDERGROUND",
+   "resale": "",
+   "url": "https://www.fullress.com/nitro-microphone-underground-new-year-box-2027/",
+   "q": "NITRO MICROPHONE U",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "12:00",
+     "kind": "release",
+     "what": "NITRO MICROPHONE UNDERGROUND “NEW YEAR BOX” 2027が1/1 12:00 発売 (ニトロ・マイクロフォン・アンダーグラウンド 福袋)"
+    },
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-30 SUGARHILL × BEAMS 2027 SS “CRAZY RIGID DENIM JACKET & PANTS”が1/2 発売 (シュガーヒ"
+    }
+   ]
+  },
+  {
+   "id": "vans-premium-old-skool-36-black-marshmal-triple-black-vn000e",
+   "name": "【2027年 1/1 発売】VANS PREMIUM OLD SKOOL 36 “BLACK/MARSHMAL & TRIPLE BLACK” (バンズ プレミアム オールドスクール) [VN000E8VBPT/VN000E8VGDY]",
+   "short": "【2027年 1/1 発売】VANS",
+   "price": "¥14,410",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ BILLY’S ENT 1/1 00:00 (発売前まで予約可能)",
+   "resale": "",
+   "url": "https://www.fullress.com/vans-premium-old-skool-36-black-marshmal-triple-black-vn000e8vbpt-vn000e8vgdy/",
+   "q": "【2027年 1/1 発売】VANS",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 1/1 発売】VANS PREMIUM OLD SKOOL 36 “BLACK/MARSHMAL & TRIPLE BLACK” (バンズ プレミアム オールドスクー"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "00:00",
+     "kind": "lottery",
+     "what": "“BLACK/MARSHMAL [VN000E8VBPT]“TRIPLE BLACK” [VN000E8VGDY] [取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ BIL"
+    },
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-29 Futura × STUSSY × Maharishi × Carhartt “Exclusive Hoodie”が2027年 1/2 発売 (フュ"
+    },
+    {
+     "date": "2027-01-08",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-29 【2027年 1/8 発売予定】NIKE SB × AIR FORCE 1 LOW SP “Black/Anthracite” (ナイキ SB エア"
+    }
+   ]
+  },
+  {
+   "id": "futura-stussy-maharishi-carhartt-exclusive-hoodie",
+   "name": "Futura × STUSSY × Maharishi × Carhartt “Exclusive Hoodie”が2027年 1/2 発売 (フューチュラ ステューシー マハリシ カーハート)",
+   "short": "Futura × STUSSY × ",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://www.fullress.com/futura-stussy-maharishi-carhartt-exclusive-hoodie/",
+   "q": "Futura × STUSSY × ",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "Futura × STUSSY × Maharishi × Carhartt “Exclusive Hoodie”が2027年 1/2 発売 (フューチュラ ステューシー マハリシ"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-29 New Era × Saturdays NYC コラボアイテムが2027年 1/1 & 1/2 発売 (ニューエラ サタデーズ ニューヨークシティ)"
+    }
+   ]
+  },
+  {
+   "id": "new-era-saturdays-nyc-2027-new-year",
+   "name": "New Era × Saturdays NYC コラボアイテムが2027年 1/1 & 1/2 発売 (ニューエラ サタデーズ ニューヨークシティ)",
+   "short": "New Era × Saturday",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ Saturdays NYC",
+   "resale": "",
+   "url": "https://www.fullress.com/new-era-saturdays-nyc-2027-new-year/",
+   "q": "New Era × Saturday",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "New Era × Saturdays NYC コラボアイテムが2027年 1/1 & 1/2 発売 (ニューエラ サタデーズ ニューヨークシティ)"
+    },
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-29 Futura × STUSSY × Maharishi × Carhartt “Exclusive Hoodie”が2027年 1/2 発売 (フュ"
+    }
+   ]
+  },
+  {
+   "id": "evisu-year-of-the-goat-2027",
+   "name": "EVISU “Year of the Goat”が2027年 発売予定 (エヴィス “イヤー・オブ・ザ・ゴート”)",
+   "short": "EVISU “Year of the",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ EVISU",
+   "resale": "",
+   "url": "https://www.fullress.com/evisu-year-of-the-goat-2027/",
+   "q": "EVISU “Year of the",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-29 New Era × Saturdays NYC コラボアイテムが2027年 1/1 & 1/2 発売 (ニューエラ サタデーズ ニューヨークシティ)"
+    }
+   ]
+  },
+  {
+   "id": "edifice-levis-2027-ss-568-natural",
+   "name": "EDIFICE × Levi’s 2027 SS 別注 568 “Natural”が4月上旬 発売 (エディフィス リーバイス)",
+   "short": "EDIFICE × Levi’s 2",
+   "price": "¥15,400",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ Rakuten Fashion",
+   "resale": "",
+   "url": "https://www.fullress.com/edifice-levis-2027-ss-568-natural/",
+   "q": "EDIFICE × Levi’s 2",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-29 【2027年 1/1 発売】VANS PREMIUM CLASSIC SLIP-ON 98 “GRADIENT PARISIAN NIGHT” (バ"
+    }
+   ]
+  },
+  {
+   "id": "vans-premium-classic-slip-on-98-gradient-parisian-night-vn00",
+   "name": "【2027年 1/1 発売】VANS PREMIUM CLASSIC SLIP-ON 98 “GRADIENT PARISIAN NIGHT” (バンズ プレミアム クラシック スリッポン) [VN000Z2GJDU]",
+   "short": "【2027年 1/1 発売】VANS",
+   "price": "¥13,640",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ BILLY’S ENT 1/1 00:00",
+   "resale": "",
+   "url": "https://www.fullress.com/vans-premium-classic-slip-on-98-gradient-parisian-night-vn000z2gjdu/",
+   "q": "【2027年 1/1 発売】VANS",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 1/1 発売】VANS PREMIUM CLASSIC SLIP-ON 98 “GRADIENT PARISIAN NIGHT” (バンズ プレミアム クラシック ス"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "00:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ BILLY’S ENT 1/1 00:00"
     }
    ]
   },
@@ -11097,6 +11284,94 @@
    ]
   },
   {
+   "id": "futura-x-stussy-x-mhi-by-maharishi-x-carhartt-fukuoka-chapte",
+   "name": "Futura x Stussy x MHI by Maharishi x Carhartt 超限定コラボフーディーが国内1月2日に発売",
+   "short": "Futura x Stussy x ",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/futura-x-stussy-x-mhi-by-maharishi-x-carhartt-fukuoka-chapter-exclusive-hoodie/",
+   "q": "Futura x Stussy x ",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "Futura x Stussy x MHI by Maharishi x Carhartt 超限定コラボフーディーが国内1月2日に発売"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "",
+     "kind": "release",
+     "what": "販売価格: -円（税込） 2006年にStussy福岡チャプト限定でリリースされたこの超限定ジップフーディーは、随所に4者のロゴがあしらわれた現在では入手困難な名作アーカイブ。なお"
+    }
+   ]
+  },
+  {
+   "id": "yoke-2nd-delivery-27ss",
+   "name": "YOKE 2027年春夏コレクション 2nd Deliveryが国内1月2日／1月3日より発売 【27SS】",
+   "short": "YOKE 2027年春夏コレクション",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/yoke-2nd-delivery-27ss/",
+   "q": "YOKE 2027年春夏コレクション",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "YOKE 2027年春夏コレクション 2nd Deliveryが国内1月2日／1月3日より発売 【27SS】"
+    },
+    {
+     "date": "2027-01-03",
+     "time": "12:00",
+     "kind": "release",
+     "what": "販売店舗・オンラインリンク・発売時間（随時更新） YOKEオンライン 1/3 12:00"
+    }
+   ]
+  },
+  {
+   "id": "nike-air-max-95-big-bubble-iridescent-black-ja7696-920",
+   "name": "【2027年 春 発売予定】NIKE AIR MAX 95 BIG BUBBLE “Iridescent/Black” (ナイキ エア マックス ビッグバブル “イリディセント/ブラック”) [JA7696-920]",
+   "short": "【2027年 春 発売予定】NIKE",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-air-max-95-big-bubble-iridescent-black-ja7696-920/",
+   "q": "【2027年 春 発売予定】NIKE",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-30 SUGARHILL × BEAMS 2027 SS “CRAZY RIGID DENIM JACKET & PANTS”が1/2 発売 (シュガーヒ"
+    }
+   ]
+  },
+  {
+   "id": "kith-x-oldpark-kith-for-oldpark-2027",
+   "name": "Kith x OLDPARK がコラボレーション Kith for OLDPARK 2027を発表",
+   "short": "Kith x OLDPARK がコラ",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://hypebeast.com/jp/2026/12/kith-x-oldpark-kith-for-oldpark-2027",
+   "q": "Kith x OLDPARK がコラ",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "カラーは“Black/Navy/Blue”、“Olive/Green/Beige”、“Brown/Red/Pink”、“Beige/Off White”の全4種類。素材の組み合わせ"
+    }
+   ]
+  },
+  {
    "id": "converse-timeline-all-star-j-vtg-50-hi-black",
    "name": "CONVERSE TimeLine ALL STAR J VTG 50 HI “Black” が発売予定",
    "short": "CONVERSE TimeLine ",
@@ -11376,6 +11651,44 @@
      "time": "",
      "kind": "release",
      "what": "アッパーには、前回に続いてエイジド加工を施したリップストップキャンバスを採用。ネイビーを基調としたボディに、存在感のあるロゴデザインを落とし込み、タンラベルとインソールには新たなダ"
+    }
+   ]
+  },
+  {
+   "id": "levis-for-journal-standard-type1-trucker-selvedge-indigo-rig",
+   "name": "【先行予約受付中】Levi’s®︎ for JOURNAL STANDARD『TYPE1 TRUCKER Selvedge INDIGO RIGID』が国内1月9日に再販 ［27011610005510］",
+   "short": "【先行予約受付中】Levi’s®︎ ",
+   "price": "¥23,100",
+   "level": 3,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/levis-for-journal-standard-type1-trucker-selvedge-indigo-rigid/",
+   "q": "【先行予約受付中】Levi’s®︎ ",
+   "events": [
+    {
+     "date": "2027-01-09",
+     "time": "",
+     "kind": "release",
+     "what": "リーバイス x JS（ジャーナルスタンダード）タイプ1 トラッカージャケット セルビッジ インディゴ リジッドがリストック。【27011610005510】 アメリカ発のキング・オ"
+    }
+   ]
+  },
+  {
+   "id": "refomed-x-dickies-486",
+   "name": "refomed x Dickies『FRESH MAN WORK PANTS 486』が国内1月9日より発売",
+   "short": "refomed x Dickies",
+   "price": "¥30,800",
+   "level": 2,
+   "note": "販売店舗・オンラインリンク・抽選ページ（随時更新）",
+   "resale": "",
+   "url": "https://uptodate.tokyo/refomed-x-dickies-486/",
+   "q": "refomed x Dickies",
+   "events": [
+    {
+     "date": "2027-01-09",
+     "time": "",
+     "kind": "release",
+     "what": "refomed x Dickies『FRESH MAN WORK PANTS 486』が国内1月9日より発売"
     }
    ]
   },
@@ -11760,6 +12073,56 @@
    ]
   },
   {
+   "id": "nike-air-jordan-4-retro-musik-ja8136-200",
+   "name": "Nike Air Jordan 4 Retro “Musik” が1月30日より発売予定 ［JA8136-200］",
+   "short": "Nike Air Jordan 4 ",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/nike-air-jordan-4-retro-musik-ja8136-200/",
+   "q": "Nike Air Jordan 4 ",
+   "events": [
+    {
+     "date": "2027-01-30",
+     "time": "",
+     "kind": "release",
+     "what": "Nike Air Jordan 4 Retro “Musik” が1月30日より発売予定 ［JA8136-200］"
+    }
+   ]
+  },
+  {
+   "id": "nike-air-jordan-4-musik-pack-khaki-team-red",
+   "name": "NIKE AIR JORDAN 4 “Musik” Pack が公開",
+   "short": "NIKE AIR JORDAN 4 ",
+   "price": "Chưa ghi",
+   "level": 3,
+   "note": "NIKE AIR JORDAN 4 “Musik” Pack の抽選・販売店舗・オンラインまとめ（随時更新）",
+   "resale": "",
+   "url": "https://yakkun-fashion.jp/nike-air-jordan-4-musik-pack-khaki-team-red/",
+   "q": "NIKE AIR JORDAN 4 ",
+   "events": [
+    {
+     "date": "2027-01-30",
+     "time": "",
+     "kind": "release",
+     "what": "どちらのモデルも、左右のヒールタブには通常のロゴではなく背番号「23」と『Tha Carter II / III』を掛け合わせたローマ数字の 「II」「III」 が刻まれ、タブの裏"
+    },
+    {
+     "date": "2027-03-07",
+     "time": "",
+     "kind": "release",
+     "what": "おすすめ記事 NIKE AIR JORDAN 4 RETRO “Lakeshow” が3月7日(土)にグローバルリリース予定"
+    },
+    {
+     "date": "2027-04-15",
+     "time": "",
+     "kind": "release",
+     "what": "NIKE AIR JORDAN 4 RETRO OG “Bred” 2026 のリテーラールックが公開 NIKE AIR JORDAN 4 OG “Jackie Robinson”"
+    }
+   ]
+  },
+  {
    "id": "beyonce-perform-with-jay-z-super-bowl-lxi-halftime-show-repo",
    "name": "ビヨンセが第61回 NFL スーパーボウルのハーフタイムショーでジェイ・Zと共演との噂",
    "short": "ビヨンセが第61回 NFL スーパー",
@@ -11963,6 +12326,25 @@
      "time": "",
      "kind": "release",
      "what": "販売価格: $215 / -円（税込） 発売予定日: 2027年5月15日"
+    }
+   ]
+  },
+  {
+   "id": "nike-jordan-four-derby-mid-brown",
+   "name": "Nike Jordan Four Derby Mid “Brown” が3月6日より発売予定",
+   "short": "Nike Jordan Four D",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/nike-jordan-four-derby-mid-brown/",
+   "q": "Nike Jordan Four D",
+   "events": [
+    {
+     "date": "2027-03-06",
+     "time": "",
+     "kind": "release",
+     "what": "Nike Jordan Four Derby Mid “Brown” が3月6日より発売予定"
     }
    ]
   },
