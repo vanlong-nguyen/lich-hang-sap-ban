@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 12:03",
+ "updated": "2026-12-31 12:07",
  "items": [
   {
    "id": "verdy-holidays-at-dsm",
@@ -101,86 +101,6 @@
    ]
   },
   {
-   "id": "timberland-x-fragment-6inch-premium-boots",
-   "name": "Timberland x FRAGMENT 初コラボ『6inch Premium Boots & 3-Eye Classic Lug』が国内12月10日／12月14日／12月16日より発売 ［TB0A5RNWEQ4 / TB0A5RNW07F / TB0A5N5UW02］",
-   "short": "Timberland x FRAGM",
-   "price": "¥41,800",
-   "level": 3,
-   "note": "Timberland 公式オンラインストア（WEB抽選 12/14 10:00〜12/16 9:59） / COVERCHORD Nakameguro（ ブーツ / シューズ ） WEB抽選 12/12 11:00〜12/12 23:59 / Kith Tokyo／ KITH APP WEB抽選 12/13 23:59まで",
-   "resale": "",
-   "url": "https://uptodate.tokyo/timberland-x-fragment-6inch-premium-boots/",
-   "q": "Timberland x FRAGM",
-   "events": [
-    {
-     "date": "2026-12-10",
-     "time": "",
-     "kind": "release",
-     "what": "Timberland x FRAGMENT 初コラボ『6inch Premium Boots & 3-Eye Classic Lug』が国内12月10日／12月14日／12月16日"
-    },
-    {
-     "date": "2026-12-16",
-     "time": "",
-     "kind": "release",
-     "what": "12月16日（水）発売： V.A. OSAKA"
-    },
-    {
-     "date": "2026-12-14",
-     "time": "",
-     "kind": "release",
-     "what": "12月14日（月）一般発売："
-    },
-    {
-     "date": "2026-12-16",
-     "time": "9:59",
-     "kind": "lottery",
-     "what": "Timberland 公式オンラインストア（WEB抽選 12/14 10:00〜12/16 9:59）"
-    },
-    {
-     "date": "2026-12-12",
-     "time": "23:59",
-     "kind": "lottery",
-     "what": "Timberland一部直営店（各店整理券配布時間記載 / 事前会員登録必須） COVERCHORD Nakameguro（ ブーツ / シューズ ） WEB抽選 12/12 11"
-    },
-    {
-     "date": "2026-12-13",
-     "time": "23:59",
-     "kind": "lottery",
-     "what": "Kith Tokyo／ KITH APP WEB抽選 12/13 23:59まで"
-    }
-   ]
-  },
-  {
-   "id": "action-bronson-x-new-balance-2811-raindance-juice-juice-u281",
-   "name": "Action Bronson BAKLAVA x New Balance『2811 “Raindance” & “Juice Juice”』が国内12月16日より発売［U28111IV / U28118NQ］",
-   "short": "Action Bronson BAK",
-   "price": "¥26,950",
-   "level": 3,
-   "note": "KITH APP WEB抽選 12/15 23:59まで",
-   "resale": "",
-   "url": "https://uptodate.tokyo/action-bronson-x-new-balance-2811-raindance-juice-juice-u28111iv-u28118nq/",
-   "q": "Action Bronson BAK",
-   "events": [
-    {
-     "date": "2026-12-16",
-     "time": "",
-     "kind": "release",
-     "what": "Action Bronson BAKLAVA x New Balance『2811 “Raindance” & “Juice Juice”』が国内12月16日より発売［U28111"
-    },
-    {
-     "date": "2026-12-10",
-     "time": "",
-     "kind": "release",
-     "what": "アクション・ブロンソン バクラヴァ x ニューバランス コラボスニーカー『2811』に新色“レインダンス” & “ジュースジュース”が登場。［U28111IV / U28118NQ"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "23:59",
-     "kind": "lottery",
-     "what": "KITH APP WEB抽選 12/15 23:59まで"
-    }
-   ]
-  },
-  {
    "id": "edifice-x-converse-26fw-skidgrip",
    "name": "ÉDIFICE × CONVERSE 26FW『SKIDGRIP』がオンライン発売開始",
    "short": "ÉDIFICE × CONVERSE",
@@ -231,37 +151,6 @@
    ]
   },
   {
-   "id": "timberland-frgmt-hiroshi-fujiwara-interview",
-   "name": "Timberland x FRGMT、約1年越しの発売 ── 藤原ヒロシがスリーアイに込めた“ミリ単位の美学” | Interviews",
-   "short": "Timberland x FRGMT",
-   "price": "¥41,800",
-   "level": 2,
-   "note": "",
-   "resale": "",
-   "url": "https://hypebeast.com/jp/2026/12/timberland-frgmt-hiroshi-fujiwara-interview",
-   "q": "Timberland x FRGMT",
-   "events": [
-    {
-     "date": "2026-12-10",
-     "time": "",
-     "kind": "release",
-     "what": "発売スケジュール： 12月10日（木）先行発売： Timberland Boutique Tokyo、V.A. TOKYO"
-    },
-    {
-     "date": "2026-12-14",
-     "time": "",
-     "kind": "release",
-     "what": "12月14日（月）一般発売： Timberland 公式オンラインストア、一部直営店、Coverchord、Kith Tokyo、Dover Street Market Ginza"
-    },
-    {
-     "date": "2026-12-16",
-     "time": "",
-     "kind": "release",
-     "what": "12月16日（水）発売： V.A. OSAKA"
-    }
-   ]
-  },
-  {
    "id": "guns-n-roses-monkey-time-2026-2027-print-sweat-shirts",
    "name": "Guns N’ Roses  × monkey time 2026-2027 別注 “プリント スウェット”が1月中旬 発売 (ガンズ・アンド・ローゼズ モンキータイム)",
    "short": "Guns N’ Roses  × m",
@@ -285,32 +174,6 @@
      "what": "Next 2026-12-10 ジョジョの奇妙な冒険 × BEAUTY&YOUTHの日本カルチャー提案プロジェクト「UACG」とのコラボアイテムが2027年 1/2 から順次発売 "
     }
    ]
-  },
-  {
-   "id": "denim-tears-x-timberland-26fw-6-inch-boot-field-boot-denim",
-   "name": "Denim Tears x Timberland 26FW",
-   "short": "Denim Tears Timb",
-   "price": "¥37,400 – ¥41,800",
-   "level": 2,
-   "note": "Boot 6 inch ¥41,800, Field Boot ¥37,400. Màu Wheat chỉ bán ở Denim Tears.",
-   "resale": "Chưa có giá. Đoán: màu Wheat là món lời.",
-   "url": "https://uptodate.tokyo/denim-tears-x-timberland-26fw-6-inch-boot-field-boot-denim/",
-   "q": "デニムティアーズ ティンバーランド",
-   "events": [
-    {
-     "date": "2026-12-11",
-     "time": "12:00",
-     "kind": "release",
-     "what": "Pop-up Denim Tears (TRES Omotesando), web Denim Tears, DSM Ginza"
-    },
-    {
-     "date": "2026-12-16",
-     "time": "",
-     "kind": "release",
-     "what": "Timberland online và cửa hàng (màu Black, Field Boot)"
-    }
-   ],
-   "manual": true
   },
   {
    "id": "warehouse-co-beams-plus-2026-fw-1924-sweat-shirt",
@@ -452,62 +315,6 @@
      "time": "10:00",
      "kind": "release",
      "what": "Next 2026-12-11 NEEDLES × STUDIOUS 2026 FW 別注 “H.D. Track Pant – Poly Smooth”が12/12 10:00 "
-    }
-   ]
-  },
-  {
-   "id": "fragment-ys-2026-fw",
-   "name": "FRAGMENT × Y’s コラボレーションアイテムが2026年 12/16 発売 (フラグメント 藤原ヒロシ ワイズ ヨウジヤマモト)",
-   "short": "FRAGMENT × Y’s コラボ",
-   "price": "Chưa ghi",
-   "level": 2,
-   "note": "販売 抽選情報・販売方法▼ 展開：日本国内一部ストア（Y’s表参道、Y’s伊勢丹新宿店、Y’s / Y’s for men / LIMI feu 渋谷PARCO、Y’s / Y’s for men 池袋PARCO 、Y’s SUPER POSITION OKAYAMA）、 THE SHOP YOHJI YAMAMOTO 、およびV.A. TOKYO、V.A. OSAKA、 V.A ONLINE S",
-   "resale": "",
-   "url": "https://www.fullress.com/fragment-ys-2026-fw/",
-   "q": "FRAGMENT × Y’s コラボ",
-   "events": [
-    {
-     "date": "2026-12-16",
-     "time": "",
-     "kind": "release",
-     "what": "FRAGMENT × Y’s コラボレーションアイテムが2026年 12/16 発売 (フラグメント 藤原ヒロシ ワイズ ヨウジヤマモト)"
-    },
-    {
-     "date": "2026-12-11",
-     "time": "",
-     "kind": "release",
-     "what": "Next 2026-12-11 【2026年 12/11 発売】OTW by VANS HALF CAB SP BOOT VIBRAM (バンズ ハーフキャブ ブーツ ヴィブラム)"
-    }
-   ]
-  },
-  {
-   "id": "otw-by-vans-half-cab-sp-boot-vibram-vn00115figo-vn00115fgbg-",
-   "name": "【2026年 12/11 発売】OTW by VANS HALF CAB SP BOOT VIBRAM (バンズ ハーフキャブ ブーツ ヴィブラム) [VN00115FIGO/VN00115FGBG/VN00115FBLK]",
-   "short": "【2026年 12/11 発売】OT",
-   "price": "Chưa ghi",
-   "level": 1,
-   "note": "販売 抽選情報・販売方法▼ ・ BILLY’S ENT 12/11",
-   "resale": "",
-   "url": "https://www.fullress.com/otw-by-vans-half-cab-sp-boot-vibram-vn00115figo-vn00115fgbg-vn00115fblk/",
-   "q": "【2026年 12/11 発売】OT",
-   "events": [
-    {
-     "date": "2026-12-11",
-     "time": "",
-     "kind": "release",
-     "what": "【2026年 12/11 発売】OTW by VANS HALF CAB SP BOOT VIBRAM (バンズ ハーフキャブ ブーツ ヴィブラム) [VN00115FIGO/VN"
-    },
-    {
-     "date": "2026-12-11",
-     "time": "",
-     "kind": "lottery",
-     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ BILLY’S ENT 12/11"
-    },
-    {
-     "date": "2026-12-16",
-     "time": "",
-     "kind": "release",
-     "what": "Prev 2026-12-11 FRAGMENT × Y’s コラボレーションアイテムが2026年 12/16 発売 (フラグメント 藤原ヒロシ ワイズ ヨウジヤマモト)"
     }
    ]
   },
@@ -701,31 +508,6 @@
      "time": "",
      "kind": "lottery",
      "what": "おすすめ記事 野村訓市 TRIPSTER × Dickies によるコラボコレクション第8弾のWEB抽選が1月5日(月)開催"
-    }
-   ]
-  },
-  {
-   "id": "peaceminusone-x-drmartens",
-   "name": "PEACEMINUSONE × Dr.Martens『SIANO』の公式抽選方法が発表",
-   "short": "PEACEMINUSONE × Dr",
-   "price": "Chưa ghi",
-   "level": 3,
-   "note": "PEACEMINUSONE × Dr.Martens『SIANO』の公式抽選方法が発表 / PEACEMINUSONE × Dr.Martens『SIANO』の公式抽選方法が発表 / その後、12月15日（火）～12月16日（水）の期間『 Dr.Martens 韓国 公式オンラインストア 』にて数量限定の抽選販売が行われます。",
-   "resale": "",
-   "url": "https://yakkun-fashion.jp/peaceminusone-x-drmartens/",
-   "q": "PEACEMINUSONE × Dr",
-   "events": [
-    {
-     "date": "2026-12-11",
-     "time": "",
-     "kind": "release",
-     "what": "また、イエローウェルトステッチやシューレース部分のシルバーのデイジーパーツ、両ブランドロゴ入りのインソール・ボックスを採用しています。 PEACEMINUSONE × Dr.Mar"
-    },
-    {
-     "date": "2026-12-16",
-     "time": "",
-     "kind": "lottery",
-     "what": "その後、12月15日（火）～12月16日（水）の期間『 Dr.Martens 韓国 公式オンラインストア 』にて数量限定の抽選販売が行われます。"
     }
    ]
   },
@@ -1103,31 +885,6 @@
    ]
   },
   {
-   "id": "uniqlo-ut-harry-potter-2026-fw",
-   "name": "UNIQLO UT × Harry Potter コラボが海外 2026年 12/14 発売 (ユニクロ ハリーポッター)",
-   "short": "UNIQLO UT × Harry ",
-   "price": "Chưa ghi",
-   "level": 3,
-   "note": "販売 抽選情報・販売方法▼ ・ UNIQLO",
-   "resale": "",
-   "url": "https://www.fullress.com/uniqlo-ut-harry-potter-2026-fw/",
-   "q": "UNIQLO UT × Harry ",
-   "events": [
-    {
-     "date": "2026-12-14",
-     "time": "",
-     "kind": "release",
-     "what": "UNIQLO UT × Harry Potter コラボが海外 2026年 12/14 発売 (ユニクロ ハリーポッター)"
-    },
-    {
-     "date": "2026-12-16",
-     "time": "",
-     "kind": "release",
-     "what": "Next 2026-12-13 Black Eye Patch x カップヌードル コラボアイテムが2026年 12/16 発売 (ブラック アイ パッチ Cup Noodle)"
-    }
-   ]
-  },
-  {
    "id": "kith-for-the-lord-of-the-rings-collection-kithmas-2026",
    "name": "KITH for The Lord of the Rings Collection “Kithmas 2026”が2026年 12/21 発売 (キス ロード・オブ・ザ・リング コレクション)",
    "short": "KITH for The Lord ",
@@ -1280,56 +1037,6 @@
      "time": "",
      "kind": "release",
      "what": "キココスタディノフ x クロックス 2026年秋冬コラボシューズ「ヴァールス 2」が登場。 ブルガリア人デザイナー キコ・コスタディノフ（Kiko Kostadinov）が手掛ける"
-    }
-   ]
-  },
-  {
-   "id": "pharrell-x-adidas-adistar-jellyfish-crystal-sand-kh6729",
-   "name": "Pharrell x adidas『Adistar Jellyfish “Crystal Sand”』が国内12月16日に再販［KH6729］",
-   "short": "Pharrell x adidas",
-   "price": "¥49,500",
-   "level": 2,
-   "note": "*国内2026年12月16日（水）に各店で再販。以下掲載店舗にて事前WEB抽選を実施。 / adidas公式オンライン CONFIRMED APP抽選 12/12〜12/16 9:30 / atmosオンライン WEB抽選 12/12 10:00〜12/15 8:59",
-   "resale": "",
-   "url": "https://uptodate.tokyo/pharrell-x-adidas-adistar-jellyfish-crystal-sand-kh6729/",
-   "q": "Pharrell x adidas",
-   "events": [
-    {
-     "date": "2026-12-16",
-     "time": "",
-     "kind": "lottery",
-     "what": "*国内2026年12月16日（水）に各店で再販。以下掲載店舗にて事前WEB抽選を実施。"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "8:59",
-     "kind": "lottery",
-     "what": "atmosオンライン WEB抽選 12/12 10:00〜12/15 8:59"
-    }
-   ]
-  },
-  {
-   "id": "lil-yachty-x-nike-us-force-1-mid-concrete-boys-ja6675-700",
-   "name": "Lil Yachty x Nike US Force 1 Mid “Forever I Love Atlanta”が国内12月16日より発売［IW9834-600］",
-   "short": "Lil Yachty x Nike ",
-   "price": "¥21,230",
-   "level": 2,
-   "note": "KITH APP WEB抽選 12/15 23:59まで / atmosオンライン WEB抽選 12/11 12:00〜12/15 8:59",
-   "resale": "",
-   "url": "https://uptodate.tokyo/lil-yachty-x-nike-us-force-1-mid-concrete-boys-ja6675-700/",
-   "q": "Lil Yachty x Nike ",
-   "events": [
-    {
-     "date": "2026-12-16",
-     "time": "",
-     "kind": "release",
-     "what": "Lil Yachty x Nike US Force 1 Mid “Forever I Love Atlanta”が国内12月16日より発売［IW9834-600］"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "23:59",
-     "kind": "lottery",
-     "what": "KITH APP WEB抽選 12/15 23:59まで"
     }
    ]
   },
@@ -1688,63 +1395,6 @@
    ]
   },
   {
-   "id": "awich-kohjiya-t-pablow-bigger-than-big-new-music-release",
-   "name": "Awich、Kohjiya、T-Pablow による新曲 “Bigger Than Big” が12月16日にリリース",
-   "short": "Awich、Kohjiya、T-Pa",
-   "price": "Chưa ghi",
-   "level": 1,
-   "note": "",
-   "resale": "",
-   "url": "https://hypebeast.com/jp/2026/12/awich-kohjiya-t-pablow-bigger-than-big-new-music-release",
-   "q": "Awich、Kohjiya、T-Pa",
-   "events": [
-    {
-     "date": "2026-12-16",
-     "time": "",
-     "kind": "release",
-     "what": "Awich、Kohjiya、T-Pablow による新曲 “Bigger Than Big” が12月16日にリリース"
-    }
-   ]
-  },
-  {
-   "id": "lil-yachty-nike-us-force-1-mid-forever-i-love-atlanta-iw9834",
-   "name": "Lil Yachty と Nike が再タッグ ── “Forever I Love Atlanta” と名付けられた Us Force 1 Mid が登場",
-   "short": "Lil Yachty と Nike ",
-   "price": "¥21,230",
-   "level": 1,
-   "note": "",
-   "resale": "",
-   "url": "https://hypebeast.com/jp/2026/12/lil-yachty-nike-us-force-1-mid-forever-i-love-atlanta-iw9834-600-release-info",
-   "q": "Lil Yachty と Nike ",
-   "events": [
-    {
-     "date": "2026-12-16",
-     "time": "",
-     "kind": "release",
-     "what": "概要 リル・ヨッティ（Lil Yachty）と〈Nike（ナイキ）〉によるコラボシューズ US Force 1 Mid “Concrete Boys/Blue/Red” が、202"
-    }
-   ]
-  },
-  {
-   "id": "sandy-liang-x-subu-rabbit-bear-slippers",
-   "name": "Sandy Liang x SUBU『BUNNY & BEAR SLIPPERS』が国内12月16日より発売",
-   "short": "Sandy Liang x SUBU",
-   "price": "¥25,300",
-   "level": 2,
-   "note": "販売店舗・オンラインリンク・抽選ページ（随時更新）",
-   "resale": "",
-   "url": "https://uptodate.tokyo/sandy-liang-x-subu-rabbit-bear-slippers/",
-   "q": "Sandy Liang x SUBU",
-   "events": [
-    {
-     "date": "2026-12-16",
-     "time": "",
-     "kind": "release",
-     "what": "Sandy Liang x SUBU『BUNNY & BEAR SLIPPERS』が国内12月16日より発売"
-    }
-   ]
-  },
-  {
    "id": "vans-x-lil-uzi-vert-authentic-44-lx-old-skool-36-lx",
    "name": "Vans x Lil Uzi Vert 『Authentic 44 LX & Old Skool 36 LX』が国内12月17日より発売 ［VN0010WY3TD / VN0010X23TG］",
    "short": "Vans x Lil Uzi Ver",
@@ -1890,120 +1540,6 @@
      "time": "",
      "kind": "release",
      "what": "Next 2026-12-14 V.A. × Carhartt WIP コラボコレクションが2026年 12/16 発売 (ヴィエー カーハート)"
-    }
-   ]
-  },
-  {
-   "id": "carhartt-wip-v-a-collaboration-michigan-coat-active-jacket-r",
-   "name": "Carhartt WIP の定番ジャケットに『V.A.』独自のアレンジを加えた初コラボコレクションが発売",
-   "short": "Carhartt WIP の定番ジャ",
-   "price": "¥12,100 – ¥57,200",
-   "level": 1,
-   "note": "",
-   "resale": "",
-   "url": "https://hypebeast.com/jp/2026/12/carhartt-wip-v-a-collaboration-michigan-coat-active-jacket-release-info",
-   "q": "Carhartt WIP の定番ジャ",
-   "events": [
-    {
-     "date": "2026-12-16",
-     "time": "",
-     "kind": "release",
-     "what": "また、すべてのアイテムのバックには、コラボレーションのコンセプト「close to superstar」のタイトルグラフィックと、特別仕様の「Carhartt VA WIP」ロゴを"
-    }
-   ]
-  },
-  {
-   "id": "nike-air-force-1-low-protro-lenticular-snakeskin-release-inf",
-   "name": "Nike からスネークスキン調のアッパーを採用した Air Force 1 Low Protro “Lenticular Snakeskin” が登場",
-   "short": "Nike からスネークスキン調のアッ",
-   "price": "Chưa ghi",
-   "level": 1,
-   "note": "",
-   "resale": "",
-   "url": "https://hypebeast.com/jp/2026/12/nike-air-force-1-low-protro-lenticular-snakeskin-release-info",
-   "q": "Nike からスネークスキン調のアッ",
-   "events": [
-    {
-     "date": "2026-12-16",
-     "time": "",
-     "kind": "release",
-     "what": "機能面では、通気性に優れたニット素材と合成皮革を組み合わせたアッパーに加え、ドロップイン式のReactXフォームミッドソールとNike Airクッショニングを搭載。クラシックなAi"
-    }
-   ]
-  },
-  {
-   "id": "pearly-gates-x-adidas-coursecup-le",
-   "name": "PEARLY GATES x adidas 12星座の世界を纏ったゴルフシューズ『Coursecup LE』が国内発売開始 ［LB8588］",
-   "short": "PEARLY GATES x adi",
-   "price": "¥41,800",
-   "level": 2,
-   "note": "",
-   "resale": "",
-   "url": "https://uptodate.tokyo/pearly-gates-x-adidas-coursecup-le/",
-   "q": "PEARLY GATES x adi",
-   "events": [
-    {
-     "date": "2026-12-16",
-     "time": "",
-     "kind": "release",
-     "what": "パーリーゲイツ x アディダス 新作コラボゴルフシューズ『コースカップ LE』が登場。［LB8588］ 「もっと気軽にもっと楽しくゴルフをしよう」をコンセプトに、トレンド感と機能性"
-    }
-   ]
-  },
-  {
-   "id": "journal-standard-26fw-lamb-dad-leather-jacket",
-   "name": "JOURNAL STANDARD 26FW『ラム ダッド レザー ジャケット』がオンライン販売開始",
-   "short": "JOURNAL STANDARD 2",
-   "price": "¥49,500",
-   "level": 1,
-   "note": "",
-   "resale": "",
-   "url": "https://yakkun-fashion.jp/journal-standard-26fw-lamb-dad-leather-jacket/",
-   "q": "JOURNAL STANDARD 2",
-   "events": [
-    {
-     "date": "2026-12-16",
-     "time": "",
-     "kind": "release",
-     "what": "スタイルコード：26011600206030 発売日：2026年12月16日（水）"
-    }
-   ]
-  },
-  {
-   "id": "journal-standard-relume-26fw-wool-mix-tweed-bal-collar-coat",
-   "name": "JOURNAL STANDARD relume 26FW『ウールミックス ツイード バルカラーコート』がオンライン販売開始",
-   "short": "JOURNAL STANDARD r",
-   "price": "¥30,800",
-   "level": 1,
-   "note": "",
-   "resale": "",
-   "url": "https://yakkun-fashion.jp/journal-standard-relume-26fw-wool-mix-tweed-bal-collar-coat/",
-   "q": "JOURNAL STANDARD r",
-   "events": [
-    {
-     "date": "2026-12-16",
-     "time": "",
-     "kind": "release",
-     "what": "スタイルコード：26020464012040 発売日：2026年12月16日（水）"
-    }
-   ]
-  },
-  {
-   "id": "guess-jeans-guns-n-roses-appetite-for-destruction-collaborat",
-   "name": "GUESS JEANS が伝説的ロックバンド Guns N' Roses とタッグ ── サンセット・ストリップの反骨精神を映したカプセルコレクション",
-   "short": "GUESS JEANS が伝説的ロッ",
-   "price": "¥5,390 – ¥39,490",
-   "level": 1,
-   "note": "",
-   "resale": "",
-   "url": "https://hypebeast.com/jp/2026/12/guess-jeans-guns-n-roses-appetite-for-destruction-collaboration-collection-info",
-   "q": "GUESS JEANS が伝説的ロッ",
-   "events": [
-    {
-     "date": "2026-12-16",
-     "time": "11:00",
-     "kind": "release",
-     "what": "さらに、下げ札とラベルには、〈GUESS JEANS〉のトライアングルロゴとGuns N' Rosesの弾丸ロゴを組み合わせたコラボレーション限定デザインを採用。バンドのアーカイブ"
     }
    ]
   },
@@ -8964,6 +8500,25 @@
    ]
   },
   {
+   "id": "pharrell-x-adidas-adistar-jellyfish-v2-carbon-aurora-black",
+   "name": "Pharrell x adidas『Adistar Jellyfish V2 “Carbon/Aurora Black”』が発売",
+   "short": "Pharrell x adidas",
+   "price": "¥49,500",
+   "level": 2,
+   "note": "adidas公式オンライン CONFIRMED APP抽選",
+   "resale": "",
+   "url": "https://uptodate.tokyo/pharrell-x-adidas-adistar-jellyfish-v2-carbon-aurora-black/",
+   "q": "Pharrell x adidas",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "time": "",
+     "kind": "release",
+     "what": "ファレル・ウィリアムス x アディダス 新作コラボスニーカー『アディスター ジェリーフィッシュ V2 “カーボン/オーロラブラック”』が登場。 カリスマ音楽プロデューサー Phar"
+    }
+   ]
+  },
+  {
    "id": "gdc-tailor-toyo-polar-bear-tiger-souvenir-jacket-release-inf",
    "name": "GDC x TAILOR TOYO が白熊と虎を刺繍したリバーシブルスカジャンを発売",
    "short": "GDC x TAILOR TOYO ",
@@ -10144,6 +9699,232 @@
    ]
   },
   {
+   "id": "puma-x-journal-standard-relume-27ss-arizona-suede",
+   "name": "PUMA x JOURNAL STANDARD relume 27SS 別注『ARIZONA SUEDE』が国内1月1日より発売［27093465000510 / 27093463001010］",
+   "short": "PUMA x JOURNAL STA",
+   "price": "¥15,950",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/puma-x-journal-standard-relume-27ss-arizona-suede/",
+   "q": "PUMA x JOURNAL STA",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "PUMA x JOURNAL STANDARD relume 27SS 別注『ARIZONA SUEDE』が国内1月1日より発売［27093465000510 / 27093463"
+    }
+   ]
+  },
+  {
+   "id": "nike-apex-black-bright-crimson",
+   "name": "Nike史上最速レース用シューズ『Apex “Black/Bright Crimson”』が国内1月1日／1月7日より発売 ［IU2397-001 / IU2396-001］",
+   "short": "Nike史上最速レース用シューズ",
+   "price": "¥55,000",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/nike-apex-black-bright-crimson/",
+   "q": "Nike史上最速レース用シューズ",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "Nike史上最速レース用シューズ『Apex “Black/Bright Crimson”』が国内1月1日／1月7日より発売 ［IU2397-001 / IU2396-001］"
+    }
+   ]
+  },
+  {
+   "id": "vans-premium-classic-slip-on-98-gradient-checkerboard-vn000z",
+   "name": "Vans Premium Classic Slip-On 98 “Gradient Checkerboard”が国内1月1日より発売 ［VN000Z2GJDU］",
+   "short": "Vans Premium Class",
+   "price": "¥13,640",
+   "level": 1,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/vans-premium-classic-slip-on-98-gradient-checkerboard-vn000z2gjdu/",
+   "q": "Vans Premium Class",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "Vans Premium Classic Slip-On 98 “Gradient Checkerboard”が国内1月1日より発売 ［VN000Z2GJDU］"
+    }
+   ]
+  },
+  {
+   "id": "levis-2027-luckybag",
+   "name": "Levi’s 2027年新春 福袋『LUCKYBAG』が国内1月1日より発売",
+   "short": "Levi’s 2027年新春 福袋",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "",
+   "resale": "",
+   "url": "https://uptodate.tokyo/levis-2027-luckybag/",
+   "q": "Levi’s 2027年新春 福袋",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "Levi’s 2027年新春 福袋『LUCKYBAG』が国内1月1日より発売"
+    }
+   ]
+  },
+  {
+   "id": "nike-dunk-low-premium-basketball-gym-blue-pale-ivory-ir3564-",
+   "name": "【2027年 2月 発売予定】NIKE DUNK LOW PREMIUM “Basketball/Gym Blue/Pale Ivory” (ナイキ ダンク ロー プレミアム “バスケットボール/ジムブルー/ペールアイボリー”) [IR3564-400]",
+   "short": "【2027年 2月 発売予定】NIK",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報/RAFFLE・販売方法▼ ・ ナイキオンラインストア",
+   "resale": "",
+   "url": "https://www.fullress.com/nike-dunk-low-premium-basketball-gym-blue-pale-ivory-ir3564-400/",
+   "q": "【2027年 2月 発売予定】NIK",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-30 【2027年 1/1 発売】VANS PREMIUM AUTHENTIC 44 “RAW EDGE BLACK/RAW EDGE WHITE” (バ"
+    }
+   ]
+  },
+  {
+   "id": "vans-premium-authentic-44-raw-edge-black-raw-edge-white-vn00",
+   "name": "【2027年 1/1 発売】VANS PREMIUM AUTHENTIC 44 “RAW EDGE BLACK/RAW EDGE WHITE” (バンズ プレミアム オールドスクール) [VN000Z2HBLA/VN000Z2HCJA]",
+   "short": "【2027年 1/1 発売】VANS",
+   "price": "¥12,870",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ BILLY’S ENT 1/1 00:00 (発売前まで予約可能)",
+   "resale": "",
+   "url": "https://www.fullress.com/vans-premium-authentic-44-raw-edge-black-raw-edge-white-vn000z2hbla-vn000z2hcja/",
+   "q": "【2027年 1/1 発売】VANS",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 1/1 発売】VANS PREMIUM AUTHENTIC 44 “RAW EDGE BLACK/RAW EDGE WHITE” (バンズ プレミアム オールドスクー"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "00:00",
+     "kind": "lottery",
+     "what": "“RAW EDGE BLACK” [VN000Z2HBLA]“RAW EDGE WHITE” [VN000Z2HCJA] [取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ "
+    }
+   ]
+  },
+  {
+   "id": "dover-street-market-ginza-a-bathing-ape-limited-items-202701",
+   "name": "【2027年 初売り】DOVER STREET MARKET GINZA × A BATHING APE コラボコレクションが1/2 発売 (ドーバー ストリート マーケット DSM ア ベイシング エイプ)",
+   "short": "【2027年 初売り】DOVER S",
+   "price": "Chưa ghi",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ BAPE.COM",
+   "resale": "",
+   "url": "https://www.fullress.com/dover-street-market-ginza-a-bathing-ape-limited-items-20270102/",
+   "q": "【2027年 初売り】DOVER S",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 初売り】DOVER STREET MARKET GINZA × A BATHING APE コラボコレクションが1/2 発売 (ドーバー ストリート マーケット DS"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-30 【2027年 1/1 発売予定】ASICS GEL-KAYANO 14 “BLACK/SILVER” (アシックス ゲルカヤノ) [1203A537"
+    }
+   ]
+  },
+  {
+   "id": "asics-gel-kayano-14-black-silver-1203a537-004",
+   "name": "【2027年 1/1 発売予定】ASICS GEL-KAYANO 14 “BLACK/SILVER” (アシックス ゲルカヤノ) [1203A537.004]",
+   "short": "【2027年 1/1 発売予定】AS",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ アシックス公式オンライン",
+   "resale": "",
+   "url": "https://www.fullress.com/asics-gel-kayano-14-black-silver-1203a537-004/",
+   "q": "【2027年 1/1 発売予定】AS",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 1/1 発売予定】ASICS GEL-KAYANO 14 “BLACK/SILVER” (アシックス ゲルカヤノ) [1203A537.004]"
+    },
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "Next 2026-12-30 【2027年 初売り】DOVER STREET MARKET GINZA × A BATHING APE コラボコレクションが1/2 発売 (ドーバ"
+    }
+   ]
+  },
+  {
+   "id": "levis-happy-bag-2027",
+   "name": "【2027年 福袋】リーバイスオンラインにて「2027 LUCKYBAG」が2027年 1/1 11:00 発売 (Levi’s Happy Bag 2027)",
+   "short": "【2027年 福袋】リーバイスオンラ",
+   "price": "Chưa ghi",
+   "level": 1,
+   "note": "販売 抽選情報・販売方法▼ ・ リーバイスオンライン 1/1 11:00",
+   "resale": "",
+   "url": "https://www.fullress.com/levis-happy-bag-2027/",
+   "q": "【2027年 福袋】リーバイスオンラ",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "11:00",
+     "kind": "release",
+     "what": "【2027年 福袋】リーバイスオンラインにて「2027 LUCKYBAG」が2027年 1/1 11:00 発売 (Levi’s Happy Bag 2027)"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "11:00",
+     "kind": "lottery",
+     "what": "[取り扱い店舗][PR] 販売 抽選情報・販売方法▼ ・ リーバイスオンライン 1/1 11:00"
+    },
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-30 【2027年 初売り】FRAGMENT / ARTIST PROOF × nonnative “TROOPER COAT & RAMIDUS TOT"
+    }
+   ]
+  },
+  {
+   "id": "fragment-artist-proof-nonnative-trooper-coat-ramidus-tote-ba",
+   "name": "【2027年 初売り】FRAGMENT / ARTIST PROOF × nonnative “TROOPER COAT & RAMIDUS TOTE BAG”が1/2 発売 (アーティストプルーフ フラグメント ノンネイティブ 藤原ヒロシ)",
+   "short": "【2027年 初売り】FRAGMEN",
+   "price": "¥34,000",
+   "level": 2,
+   "note": "販売 抽選情報・販売方法▼ ・ nonnative",
+   "resale": "",
+   "url": "https://www.fullress.com/fragment-artist-proof-nonnative-trooper-coat-ramidus-tote-bag/",
+   "q": "【2027年 初売り】FRAGMEN",
+   "events": [
+    {
+     "date": "2027-01-02",
+     "time": "",
+     "kind": "release",
+     "what": "【2027年 初売り】FRAGMENT / ARTIST PROOF × nonnative “TROOPER COAT & RAMIDUS TOTE BAG”が1/2 発売 (ア"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "kind": "release",
+     "what": "Prev 2026-12-30 【2027年 初売り】NIKE meets emmi TRIAX FIRE “Pale Ivory”が1/1 発売 (エミ ナイキ トライアックス "
+    }
+   ]
+  },
+  {
    "id": "kith-x-marvel-avengers-doomsday",
    "name": "KITH × MARVEL Avengers: Doomsday コレクションが登場",
    "short": "KITH × MARVEL Aven",
@@ -10892,7 +10673,7 @@
    "id": "sugarhill-x-beams-50th-anniversary",
    "name": "SUGARHILL x BEAMS ビームス50周年記念コラボコレクションが国内1月2日に発売",
    "short": "SUGARHILL x BEAMS ",
-   "price": "Chưa ghi",
+   "price": "¥55,000 – ¥71,500",
    "level": 2,
    "note": "",
    "resale": "",
